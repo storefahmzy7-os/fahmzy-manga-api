@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 import hashlib
+import html as htmllib
 import json
 import os
 import re
 import shutil
 import time
-import urllib.parse
 import urllib.request
 
 BASE_WEBTOON = "https://m.webtoons.com/id"
@@ -33,13 +33,7 @@ def log(step, msg):
 
 def clean_text(raw):
     txt = re.sub(r"<[^>]+>", " ", raw)
-    txt = (
-        txt.replace("&amp;", "&")
-        .replace("&quot;", '"')
-        .replace("&#39;", "'")
-        .replace("&lt;", "<")
-        .replace("&gt;", ">")
-    )
+    txt = htmllib.unescape(txt)
     return re.sub(r"\s+", " ", txt).strip()
 
 
@@ -50,21 +44,17 @@ def slugify(title, tid):
 
 def detect_region(title, desc, url):
     blob = f"{title} {desc} {url}".lower()
-    if any(k in blob for k in ("indonesia", "nusantara", "jakarta", "bandung", "warkop", "pocong", "kuntilanak", "silat", "lokal")):
+    if any(k in blob for k in ("indonesia", "nusantara", "jakarta", "bandung", "warkop", "pocong", "kuntilanak", "silat", "lokal", "si juki", "tahilalats", "bima")):
         return "indo"
-    if any(k in blob for k in ("murim", "hunter", "dungeon", "tower", "gate", "seoul", "chaebol", "manhwa", "reincarnat", "regres")):
+    if any(k in blob for k in ("murim", "hunter", "dungeon", "tower", "gate", "seoul", "chaebol", "manhwa", "reincarnat", "regres", "solo leveling", "lookism")):
         return "korea"
-    if any(k in blob for k in ("shonen", "shounen", "isekai", "manga", "tokyo", "sensei", "samurai", "shinobi", "otaku", "senpai")):
+    if any(k in blob for k in ("shonen", "shounen", "isekai", "manga", "tokyo", "sensei", "samurai", "shinobi", "otaku", "senpai", "demon", "titan")):
         return "jepang"
-    if any(k in blob for k in ("cultivat", "immortal", "sect", "martial", "dao", "jianghu", "xianxia", "wuxia", "emperor", "manhua")):
+    if any(k in blob for k in ("cultivat", "immortal", "sect", "martial", "dao", "jianghu", "xianxia", "wuxia", "emperor", "manhua", "tian", "soul land")):
         return "china"
-    # Default katalog Webtoon ID yang didominasi komik Indonesia & Korea
-    return "korea" if int(tid_digits(url) or "0") % 2 == 0 else "indo"
-
-
-def tid_digits(u):
-    m = re.search(r"title_no=(\d+)", u)
-    return m.group(1) if m else "0"
+    m = re.search(r"title_no=(\d+)", url)
+    num = int(m.group(1)) if m else 0
+    return "korea" if num % 2 == 0 else "indo"
 
 
 def fetch(url, referer=BASE_WEBTOON + "/"):
@@ -106,7 +96,29 @@ def sync_profile_image():
             shutil.copy2(src, target)
             log("PROFIL", f"Gambar profil disalin dari {src}")
             return "api/img/fahmzy_profile.png"
-    log("PROFIL", "File profil lokal tidak ditemukan, melewati salinan profil")
+    log("PROFIL", "File profil lokal tidak ditemukan")
+    return ""
+
+
+def extract_title_for_tid(html, tid, fallback_html):
+    # Cari blok sekitar title_no=<tid> dan ambil <p class="subj"> atau alt gambar
+    idx = html.find(f"title_no={tid}")
+    if idx != -1:
+        chunk = html[max(0, idx - 300): min(len(html), idx + 1200)]
+        for pat in (
+            r'<p[^>]*class="[^"]*subj[^"]*"[^>]*>(.*?)</p>',
+            r'<strong[^>]*class="[^"]*title[^"]*"[^>]*>(.*?)</strong>',
+            r'<img[^>]+alt="([^"]{2,100})"',
+        ):
+            m = re.search(pat, chunk, re.I | re.S)
+            if m:
+                cand = clean_text(m.group(1))
+                if cand.upper() not in ("UP", "BARU", "NEW", ""):
+                    return cand
+
+    fb_clean = clean_text(fallback_html)
+    if fb_clean.upper() not in ("UP", "BARU", "NEW", ""):
+        return fb_clean
     return ""
 
 
@@ -115,7 +127,7 @@ def collect_series():
     seen = set()
     candidates = []
 
-    for sub in ("/update", "/ranking", "/genre"):
+    for sub in ("/ranking", "/genre", "/originals"):
         try:
             _, raw = fetch(BASE_WEBTOON + sub)
             html = raw.decode("utf-8", errors="ignore")
@@ -124,31 +136,34 @@ def collect_series():
                 html,
                 re.I | re.S,
             ):
-                list_url = m.group(1).replace("&amp;", "&")
+                list_url = htmllib.unescape(m.group(1))
                 tid = m.group(2)
-                title = clean_text(m.group(3))
-                if not title or len(title) < 2 or tid in seen:
+                if tid in seen:
+                    continue
+
+                title = extract_title_for_tid(html, tid, m.group(3))
+                if not title or len(title) < 2:
                     continue
                 seen.add(tid)
 
                 cover_url = ""
                 tm = re.search(
-                    r"title_no=" + re.escape(tid) + r'[^>]*>[\s\S]{0,750}?<img[^>]+src="([^"]+)"',
+                    r"title_no=" + re.escape(tid) + r'[^>]*>[\s\S]{0,800}?<img[^>]+src="([^"]+)"',
                     html,
                     re.I,
                 )
                 if tm:
-                    cover_url = tm.group(1).replace("&amp;", "&")
+                    cover_url = htmllib.unescape(tm.group(1))
 
                 candidates.append((tid, title, list_url, cover_url))
                 if len(candidates) >= 16:
                     break
         except Exception as e:
-            log("WARN", f"Gagal memuat {sub}: {e}")
+            log("WARN", f"Lewati {sub}: {e}")
         if len(candidates) >= 16:
             break
 
-    log("1/4", f"Ditemukan {len(candidates)} judul unik dari Webtoon")
+    log("1/4", f"Ditemukan {len(candidates)} judul komik dari Webtoon")
     return candidates
 
 
@@ -165,13 +180,20 @@ def run():
             _, lraw = fetch(list_url)
             lhtml = lraw.decode("utf-8", errors="ignore")
 
+            # Judul resmi dari <h1 class="subj"> atau <meta property="og:title"> bila tersedia
+            h1_m = re.search(r'<h1[^>]*class="[^"]*subj[^"]*"[^>]*>(.*?)</h1>', lhtml, re.I | re.S)
+            if h1_m:
+                h1_txt = clean_text(h1_m.group(1))
+                if h1_txt:
+                    title = h1_txt
+
             desc_m = re.search(r'<meta\s+name="description"\s+content="([^"]+)"', lhtml, re.I)
             desc = clean_text(desc_m.group(1)) if desc_m else ""
 
             if not cover_url:
                 og_m = re.search(r'<meta\s+property="og:image"\s+content="([^"]+)"', lhtml, re.I)
                 if og_m:
-                    cover_url = og_m.group(1).replace("&amp;", "&")
+                    cover_url = htmllib.unescape(og_m.group(1))
 
             cover_rel = ""
             if cover_url:
@@ -185,16 +207,18 @@ def run():
 
             eps = []
             for em in re.finditer(
-                r'href="(https://m\.webtoons\.com/id/[^"]*/viewer\?[^"]*title_no='
-                + re.escape(tid)
-                + r'[^"]*episode_no=(\d+)[^"]*)"[^>]*>([\s\S]*?)</a>',
+                r'href="([^"]*viewer\?[^"]*title_no=' + re.escape(tid) + r'[^"]*episode_no=(\d+)[^"]*)"[^>]*>([\s\S]*?)</a>',
                 lhtml,
                 re.I,
             ):
-                v_url = em.group(1).replace("&amp;", "&")
+                v_url = htmllib.unescape(em.group(1))
+                if v_url.startswith("/"):
+                    v_url = "https://m.webtoons.com" + v_url
                 ep_no = int(em.group(2))
                 cid = f"{tid}-{ep_no}"
-                label = clean_text(em.group(3)) or f"Episode {ep_no}"
+                label = clean_text(em.group(3))
+                if not label or label.upper() in ("UP", "BARU", "NEW"):
+                    label = f"Episode {ep_no}"
                 if any(x["chapter_id"] == cid for x in eps):
                     continue
                 eps.append({
@@ -203,7 +227,6 @@ def run():
                     "title": label,
                 })
 
-                # Ambil panel gambar untuk 2 episode pertama saja agar proses cepat & ringan
                 chap_file = os.path.join(CHAP_DIR, f"{cid}.json")
                 if len(eps) <= 2 and not os.path.isfile(chap_file):
                     try:
@@ -211,7 +234,7 @@ def run():
                         vhtml = vraw.decode("utf-8", errors="ignore")
                         pages = []
                         for im in re.finditer(r'data-url="(https://[^"\s]+pstatic\.net[^"\s]+)"', vhtml, re.I):
-                            p_url = im.group(1).replace("&amp;", "&")
+                            p_url = htmllib.unescape(im.group(1))
                             try:
                                 pages.append(save_image(p_url, v_url))
                             except Exception:
@@ -256,7 +279,7 @@ def run():
 
             all_series.append(entry)
             by_region[region].append(entry)
-            log("ITEM", f"[{idx}/{len(candidates)}] {title} -> negara: {region.upper()} | ep: {len(eps)}")
+            log("ITEM", f"[{idx}/{len(candidates)}] {title} -> {region.upper()} | ep: {len(eps)}")
         except Exception as e:
             log("SKIP", f"Lewati {title} ({tid}): {e}")
 
