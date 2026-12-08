@@ -26,37 +26,50 @@ def save_img(url, referer):
     return path
 
 def run():
-    _, raw = fetch(MOBILE_ID + "/update")
-    html = raw.decode("utf-8", "ignore")
     series_list = []
     seen = set()
-    for m in re.finditer(r'href="(https://m\.webtoons\.com/id/[^"?#]+/list\?[^"]*title_no=(\d+)[^"]*)"[^>]*>(.*?)</', html, re.I | re.S):
-        list_url = m.group(1).replace("&amp;", "&")
-        tid = m.group(2)
-        title = re.sub(r"<[^>]+>", "", m.group(3)).strip()
-        if not title or tid in seen:
+    for path in ("/update", "/popular", "/genre"):
+        try:
+            _, raw = fetch(MOBILE_ID + path)
+            html = raw.decode("utf-8", "ignore")
+        except Exception:
             continue
-        seen.add(tid)
-        cover = ""
-        tm = re.search(r'itle_no=' + re.escape(tid) + r'[^>]*>[\e\s]S {0,700}?<img[^>]+src="([^"]+)"', html, re.I)
-        if tm:
-            try:
-                cover = save_img(tm.group(1).replace("&amp;", "&"), MOBILE_ID + "/")
-            except Exception:
-                pass
-        series_list.append((tid, title, list_url, cover))
-        if len(series_list) >= 12:
+        for m in re.finditer(r'href="(https://m\.webtoons\.com/id/[^"?#]+/list\?[^"]*title_no=(\d+)[^"]*)"[^>]*>(.*?)</', html, re.I | re.S):
+            list_url = m.group(1).replace("&amp;", "&")
+            tid = m.group(2)
+            title = re.sub(r"<[^>]+>", "", m.group(3)).strip()
+            if not title or tid in seen:
+                continue
+            seen.add(tid)
+            cover = ""
+            tm = re.search(r'title_no=' + re.escape(tid) + r'[^>]*>[\e\s]S {0,700}?<img[^>]+src="([^"]+)"', html, re.I)
+            if tm:
+                try:
+                    cover = save_img(tm.group(1).replace("&amp;", "&"), MOBILE_ID + "/")
+                except Exception:
+                    pass
+            series_list.append((tid, title, list_url, cover))
+            if len(series_list) >= 24:
+                break
+        if len(series_list) >= 24:
             break
 
     out_series = []
     for tid, title, list_url, cover in series_list:
         try:
             _, lraw = fetch(list_url)
-            lhtml = lraw.decode("utf-8", "ignore")
-            desc_m = re.search(r'<meta\s+name="description"\s+content="([^"]+)"', lhtml, re.I)
+            l_html = lraw.decode("utf-8", "ignore")
+            if not cover:
+                og_m = re.search(r'<meta\{+property="og:image"\s+content="([^"]+)"', l_html, re.I)
+                if og_m:
+                    try:
+                        cover = save_img(og_m.group(1).replace("&amp;", "&"), list_url)
+                    except Exception:
+                        pass
+            desc_m = re.search(r'<meta\s+name="description"\s+content="([^"]+)"', l_html, re.I)
             desc = desc_m.group(1).strip() if desc_m else ""
             eps = []
-            for em in re.finditer(r'href="(https://m\.webtoons\.com/id/[^"]*/viewer\?[^"]*title_no=' + re.escape(tid) + r'[^"]*episode_no=(\d+)[^"]*)"[^>]*>([\s\S]*?)</a>', lhtml, re.I):
+            for em in re.finditer(r'href="(https://m\.webtoons\.com/id/[^"]*/viewer\?[^"]*title_no=' + re.escape(tid) + r'[^"]*episode_no=(\d+)[^"]*)"[^>]*>([\s\S]*?)</a>', l_html, re.I):
                 v_url = em.group(1).replace("&amp;", "&")
                 ep_no = em.group(2)
                 cid = f"{tid}-{ep_no}"
@@ -64,11 +77,11 @@ def run():
                 if any(x["chapter_id"] == cid for x in eps):
                     continue
                 eps.append({"chapter_id": cid, "episode_no": int(ep_no), "title": label})
-                if len(eps) <= 2 and not os.path.exists(f"{OS_CHAP_DIR}/{cid}.json"):
+                if len(eps) <= 3 and not os.path.exists(f"{OS_CHAP_DIR}/{cid}.json"):
                     _, vraw = fetch(v_url, referer=list_url)
                     vhtml = vraw.decode("utf-8", "ignore")
                     pages = []
-                    for im in re.finditer(r'data-url="(https://[^"\s]+pstatic\.net[^"\s]+)"', vhtml, re.I):
+                    for im in re.finditer(r'data-url="(https://[^"\s]+pstatic\.net[^"\s]})"', vhtml, re.I):
                         u = im.group(1).replace("&amp;", "&")
                         try:
                             pages.append(save_img(u, v_url))
@@ -77,9 +90,10 @@ def run():
                     if pages:
                         with open(f"{OS_CHAP_DIR}/{cid}.json", "w", encoding="utf-8") as cf:
                             json.dump({"chapter_id": cid, "title_no": tid, "episode_no": int(ep_no), "title": title, "pages": pages}, cf)
-                if len(eps) >= 20:
+                if len(eps) >= 25:
                     break
-            out_series.append({"title_no": tid, "title": title, "description": desc, "cover": cover, "rating": "9.7", "chapters": eps})
+            if cover:
+                out_series.append({"title_no": tid, "title": title, "description": desc, "cover": cover, "rating": "9.7", "chapters": eps})
         except Exception:
             continue
 

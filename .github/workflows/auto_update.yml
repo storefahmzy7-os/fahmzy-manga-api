@@ -1,11 +1,9 @@
-name: Auto Update Fahmzy Manga
+name: Fill Fahmzy Manga Gallery
 on:
-  schedule:
-    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 jobs:
-  sync:
+  fill:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,5 +15,5 @@ jobs:
           git config user.name "fahmzy-bot"
           git config user.email "bot@fahmzy.store"
           git add api/
-          git commit -m "Auto update chapter & gambar" || exit 0
+          git commit -m "Fill covers & chapters" || exit 0
           git push
