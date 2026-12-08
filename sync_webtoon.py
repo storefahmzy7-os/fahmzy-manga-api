@@ -77,6 +77,8 @@ def save_image(url, referer):
         if os.path.isfile(existing):
             return f"api/img/{digest}{ext}"
     ctype, data = fetch(url, referer=referer)
+    if len(data) < 200:
+        raise ValueError("Gambar terlalu kecil / kosong")
     if "png" in ctype.lower():
         ext = ".png"
     elif "webp" in ctype.lower():
@@ -96,12 +98,10 @@ def sync_profile_image():
             shutil.copy2(src, target)
             log("PROFIL", f"Gambar profil disalin dari {src}")
             return "api/img/fahmzy_profile.png"
-    log("PROFIL", "File profil lokal tidak ditemukan")
     return ""
 
 
 def extract_title_for_tid(html, tid, fallback_html):
-    # Cari blok sekitar title_no=<tid> dan ambil <p class="subj"> atau alt gambar
     idx = html.find(f"title_no={tid}")
     if idx != -1:
         chunk = html[max(0, idx - 300): min(len(html), idx + 1200)]
@@ -123,7 +123,7 @@ def extract_title_for_tid(html, tid, fallback_html):
 
 
 def collect_series():
-    log("1/4", "Mengambil daftar komik dari Webtoon Indonesia...")
+    log("1/4", "Mengambil katalog komik dari Webtoon Indonesia...")
     seen = set()
     candidates = []
 
@@ -132,11 +132,18 @@ def collect_series():
             _, raw = fetch(BASE_WEBTOON + sub)
             html = raw.decode("utf-8", errors="ignore")
             for m in re.finditer(
-                r'href="(https://m\.webtoons\.com/id/[^"?#]+/list\?[^"]*title_no=(\d+)[^"]*)"[^>]*>(.*?)</',
+                r'href="([^"]*?/list\?[^"]*title_no=(\d+)[^"]*)"[^>]*>(.*?)</',
                 html,
                 re.I | re.S,
             ):
-                list_url = htmllib.unescape(m.group(1))
+                raw_url = htmllib.unescape(m.group(1))
+                if raw_url.startswith("/"):
+                    list_url = "https://m.webtoons.com" + raw_url
+                elif raw_url.startswith("http"):
+                    list_url = raw_url
+                else:
+                    continue
+
                 tid = m.group(2)
                 if tid in seen:
                     continue
@@ -156,15 +163,59 @@ def collect_series():
                     cover_url = htmllib.unescape(tm.group(1))
 
                 candidates.append((tid, title, list_url, cover_url))
-                if len(candidates) >= 16:
+                if len(candidates) >= 36:
                     break
         except Exception as e:
             log("WARN", f"Lewati {sub}: {e}")
-        if len(candidates) >= 16:
+        if len(candidates) >= 36:
             break
 
-    log("1/4", f"Ditemukan {len(candidates)} judul komik dari Webtoon")
+    log("1/4", f"Terkumpul {len(candidates)} judul komik")
     return candidates
+
+
+def extract_episodes(lhtml, tid):
+    eps = []
+    seen_ep = set()
+    # Tangkap semua link viewer yang memiliki episode_no= (baik absolut maupun relatif)
+    for em in re.finditer(
+        r'href="([^"]*viewer\?[^"]*episode_no=(\d+)[^"]*)"[^>]*>([\s\S]*?)</a>',
+        lhtml,
+        re.I,
+    ):
+        v_url = htmllib.unescape(em.group(1))
+        if v_url.startswith("/"):
+            v_url = "https://m.webtoons.com" + v_url
+        if "title_no=" in v_url and f"title_no={tid}" not in v_url:
+            continue
+        ep_no = int(em.group(2))
+        if ep_no in seen_ep:
+            continue
+        seen_ep.add(ep_no)
+        cid = f"{tid}-{ep_no}"
+        label = clean_text(em.group(3))
+        if not label or label.upper() in ("UP", "BARU", "NEW"):
+            label = f"Episode {ep_no}"
+        eps.append({
+            "chapter_id": cid,
+            "episode_no": ep_no,
+            "title": label,
+            "_v_url": v_url,
+        })
+    return eps
+
+
+def extract_pages(vhtml):
+    urls = []
+    for im in re.finditer(
+        r'(?:data-url|src)="(https://[^"\s]+(?:pstatic\.net|webtoon-phinf)[^"\s]+)"',
+        vhtml,
+        re.I,
+    ):
+        u = htmllib.unescape(im.group(1))
+        if u not in urls:
+            urls.append(u)
+    return urls
 
 
 def run():
@@ -174,13 +225,12 @@ def run():
     by_region = {"indo": [], "korea": [], "jepang": [], "china": []}
     all_series = []
 
-    log("2/4", "Memproses detail judul, negara, cover, dan episode...")
+    log("2/4", "Memproses semua judul, negara, cover, episode, dan panel...")
     for idx, (tid, title, list_url, cover_url) in enumerate(candidates, start=1):
         try:
             _, lraw = fetch(list_url)
             lhtml = lraw.decode("utf-8", errors="ignore")
 
-            # Judul resmi dari <h1 class="subj"> atau <meta property="og:title"> bila tersedia
             h1_m = re.search(r'<h1[^>]*class="[^"]*subj[^"]*"[^>]*>(.*?)</h1>', lhtml, re.I | re.S)
             if h1_m:
                 h1_txt = clean_text(h1_m.group(1))
@@ -205,41 +255,34 @@ def run():
             region = detect_region(title, desc, list_url)
             slug = slugify(title, tid)
 
-            eps = []
-            for em in re.finditer(
-                r'href="([^"]*viewer\?[^"]*title_no=' + re.escape(tid) + r'[^"]*episode_no=(\d+)[^"]*)"[^>]*>([\s\S]*?)</a>',
-                lhtml,
-                re.I,
-            ):
-                v_url = htmllib.unescape(em.group(1))
-                if v_url.startswith("/"):
-                    v_url = "https://m.webtoons.com" + v_url
-                ep_no = int(em.group(2))
-                cid = f"{tid}-{ep_no}"
-                label = clean_text(em.group(3))
-                if not label or label.upper() in ("UP", "BARU", "NEW"):
-                    label = f"Episode {ep_no}"
-                if any(x["chapter_id"] == cid for x in eps):
-                    continue
-                eps.append({
+            raw_eps = extract_episodes(lhtml, tid)
+            clean_eps = []
+            saved_panels = 0
+
+            for e_idx, ep in enumerate(raw_eps[:30], start=1):
+                cid = ep["chapter_id"]
+                ep_no = ep["episode_no"]
+                label = ep["title"]
+                v_url = ep["_v_url"]
+                clean_eps.append({
                     "chapter_id": cid,
                     "episode_no": ep_no,
                     "title": label,
                 })
 
                 chap_file = os.path.join(CHAP_DIR, f"{cid}.json")
-                if len(eps) <= 2 and not os.path.isfile(chap_file):
+                if e_idx <= 3 and not os.path.isfile(chap_file):
                     try:
                         _, vraw = fetch(v_url, referer=list_url)
                         vhtml = vraw.decode("utf-8", errors="ignore")
                         pages = []
-                        for im in re.finditer(r'data-url="(https://[^"\s]+pstatic\.net[^"\s]+)"', vhtml, re.I):
-                            p_url = htmllib.unescape(im.group(1))
+                        for p_url in extract_pages(vhtml)[:25]:
                             try:
                                 pages.append(save_image(p_url, v_url))
                             except Exception:
                                 pass
                         if pages:
+                            saved_panels += len(pages)
                             with open(chap_file, "w", encoding="utf-8") as cf:
                                 json.dump(
                                     {
@@ -258,9 +301,6 @@ def run():
                     except Exception:
                         pass
 
-                if len(eps) >= 15:
-                    break
-
             entry = {
                 "title_no": tid,
                 "slug": slug,
@@ -269,7 +309,7 @@ def run():
                 "description": desc,
                 "cover": cover_rel,
                 "rating": "9.8",
-                "chapters": eps,
+                "chapters": clean_eps,
             }
 
             series_folder = os.path.join(SERIES_DIR, slug)
@@ -279,7 +319,7 @@ def run():
 
             all_series.append(entry)
             by_region[region].append(entry)
-            log("ITEM", f"[{idx}/{len(candidates)}] {title} -> {region.upper()} | ep: {len(eps)}")
+            log("ITEM", f"[{idx}/{len(candidates)}] {title} -> {region.upper()} | ep: {len(clean_eps)} | panel: {saved_panels}")
         except Exception as e:
             log("SKIP", f"Lewati {title} ({tid}): {e}")
 
