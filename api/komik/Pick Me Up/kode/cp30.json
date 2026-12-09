@@ -1,0 +1,27 @@
+{
+  "chapter_id": "d5220f1b-485a-48af-837a-b7080cb4629a",
+  "manga_id": "f96af365-8bf3-4b23-ab53-7bb6994a375d",
+  "komik": "Pick Me Up",
+  "folder_chapter": "cp30",
+  "chapter_number": 30,
+  "label": "Chapter 30",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Pick Me Up/Chapter/cp30/001.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/002.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/003.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/004.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/005.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/006.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/007.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/008.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/009.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/010.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/011.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/012.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/013.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/014.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/015.jpg",
+    "api/komik/Pick Me Up/Chapter/cp30/016.png"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "chapter_id": "964cb82e-710c-483b-8ddc-9d312456ca14",
+  "manga_id": "f96af365-8bf3-4b23-ab53-7bb6994a375d",
+  "komik": "Pick Me Up",
+  "folder_chapter": "cp100",
+  "chapter_number": 100,
+  "label": "Chapter 100",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Pick Me Up/Chapter/cp100/001.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/002.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/003.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/004.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/005.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/006.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/007.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/008.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/009.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/010.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/011.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/012.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/013.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/014.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/015.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/016.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/017.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/018.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/019.jpg",
+    "api/komik/Pick Me Up/Chapter/cp100/020.jpg"
+  ]
+}

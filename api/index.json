@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 4,
+  "total_komik": 5,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -33,6 +33,14 @@
       "folder": "Revenge Of The Iron-Blooded Sword Hound",
       "cover": "api/komik/Revenge Of The Iron-Blooded Sword Hound/Label/cover.jpg",
       "rating": "9.7",
+      "total_chapters": 100
+    },
+    {
+      "manga_id": "f96af365-8bf3-4b23-ab53-7bb6994a375d",
+      "title": "Pick Me Up",
+      "folder": "Pick Me Up",
+      "cover": "api/komik/Pick Me Up/Label/cover.jpg",
+      "rating": "9.2",
       "total_chapters": 100
     }
   ]
