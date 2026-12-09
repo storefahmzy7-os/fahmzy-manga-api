@@ -1,21 +1,29 @@
-name: Fill Fahmzy Manga Gallery
+name: Fetch Full Chapters To GitHub
 
 on:
   workflow_dispatch:
     inputs:
-      batch_limit:
-        description: "Batas jumlah judul/chapter per run (kosongkan atau isi angka, misal 25)"
-        required: false
-        default: ""
+      judul:
+        description: "Nama folder judul komik di api/komik/"
+        required: true
+        type: string
+      start_cp:
+        description: "Chapter awal (contoh: 1)"
+        required: true
+        default: "1"
+        type: string
+      end_cp:
+        description: "Batas chapter akhir (contoh: 9999 untuk full sampai habis)"
+        required: true
+        default: "9999"
         type: string
 
 permissions:
   contents: write
 
 jobs:
-  fill:
+  fetch-chapters:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,29 +33,135 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
-      - name: Install dependencies if present
-        run: |
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt
-          fi
-
-      - name: Run sync_webtoon.py
+      - name: Download full chapters & push in batches
         env:
-          BATCH_LIMIT: ${{ inputs.batch_limit }}
-        run: python sync_webtoon.py
-
-      - name: Commit and push api/
+          JUDUL: ${{ inputs.judul }}
+          START_CP: ${{ inputs.start_cp }}
+          END_CP: ${{ inputs.end_cp }}
+          CHAPTER_SOURCE_URL: ${{ vars.CHAPTER_SOURCE_URL }}
+          SOURCE_API_KEY: ${{ secrets.SOURCE_API_KEY }}
         run: |
-          git config user.name "fahmzy-bot"
-          git config user.email "bot@fahmzy.store"
-          git add api/
-          if ! git diff --cached --quiet; then
-            git commit -m "Fill covers & chapters"
-            git pull --rebase origin main
-            git push origin main
-          else
-            echo "Tidak ada perubahan baru pada api/ untuk di-push."
-          fi
+          python3 - << 'PY'
+          import json
+          import os
+          import subprocess
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+          from pathlib import Path
 
+          judul = os.environ["JUDUL"].strip()
+          start_cp = int(os.environ["START_CP"])
+          end_cp = int(os.environ["END_CP"])
+          base_url = os.environ.get("CHAPTER_SOURCE_URL", "").strip().rstrip("/")
+          api_key = os.environ.get("SOURCE_API_KEY", "").strip()
+
+          if not base_url:
+              raise SystemExit(
+                  "Set repository variable CHAPTER_SOURCE_URL terlebih dahulu "
+                  "(contoh format: https://domain-sumber.example/api/chapter?title={title}&cp={cp})."
+              )
+
+          repo_dir = Path.cwd()
+          komik_dir = repo_dir / "api" / "komik" / judul
+          chap_root = komik_dir / "Chapter"
+          kode_root = komik_dir / "kode"
+          chap_root.mkdir(parents=True, exist_ok=True)
+          kode_root.mkdir(parents=True, exist_ok=True)
+
+          headers = {"User-Agent": "Mozilla/5.0"}
+          if api_key:
+              headers["Authorization"] = f"Bearer {api_key}"
+
+          def fetch_json(url: str):
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          def download_file(url: str, dest: Path):
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=45) as resp:
+                  dest.write_bytes(resp.read())
+
+          def git_push_batch(batch_label: str):
+              subprocess.run(["git", "add", "api/komik"], check=True)
+              status = subprocess.run(
+                  ["git", "diff", "--cached", "--quiet"],
+                  check=False,
+              )
+              if status.returncode != 0:
+                  subprocess.run(
+                      ["git", "commit", "-m", f"feat: full chapter {judul} ({batch_label})"],
+                      check=True,
+                  )
+                  subprocess.run(["git", "push", "origin", "main"], check=True)
+                  print(f"[PUSH OK] {judul} -> {batch_label}")
+
+          empty_streak = 0
+          batch_start = start_cp
+          batch_size = 25
+
+          for cp in range(start_cp, end_cp + 1):
+              encoded_title = urllib.parse.quote(judul)
+              url = (
+                  base_url.replace("{title}", encoded_title).replace("{cp}", str(cp))
+                  if "{title}" in base_url or "{cp}" in base_url
+                  else f"{base_url}?title={encoded_title}&cp={cp}"
+              )
+
+              try:
+                  data = fetch_json(url)
+              except urllib.error.HTTPError as e:
+                  if e.code in (404, 410):
+                      empty_streak += 1
+                      if empty_streak >= 3:
+                          print(f"Berhenti di cp{cp}: chapter tidak ditemukan lagi.")
+                          break
+                      continue
+                  print(f"[WARN] cp{cp} HTTP {e.code}")
+                  continue
+              except Exception as e:
+                  print(f"[WARN] cp{cp} gagal diambil: {e}")
+                  continue
+
+              images = data.get("images") or data.get("pages") or data.get("panels") or []
+              if not images:
+                  empty_streak += 1
+                  if empty_streak >= 3:
+                      print(f"Berhenti di cp{cp}: daftar gambar kosong.")
+                      break
+                  continue
+
+              empty_streak = 0
+              cp_folder = chap_root / f"cp{cp}"
+              cp_folder.mkdir(parents=True, exist_ok=True)
+
+              saved_files = []
+              for idx, img_url in enumerate(images, start=1):
+                  parsed_ext = Path(urllib.parse.urlparse(img_url).path).suffix.lower()
+                  ext = parsed_ext if parsed_ext in {".jpg", ".jpeg", ".png", ".webp"} else ".webp"
+                  fname = f"{idx:03d}{ext}"
+                  target_file = cp_folder / fname
+                  download_file(img_url, target_file)
+                  saved_files.append(f"api/komik/{judul}/Chapter/cp{cp}/{fname}")
+
+              kode_payload = {
+                  "title": judul,
+                  "chapter": f"cp{cp}",
+                  "total_pages": len(saved_files),
+                  "files": saved_files,
+              }
+              (kode_root / f"cp{cp}.json").write_text(
+                  json.dumps(kode_payload, indent=2, ensure_ascii=False),
+                  encoding="utf-8",
+              )
+              print(f"[OK] {judul} cp{cp} ({len(saved_files)} halaman)")
+
+              if (cp - batch_start + 1) >= batch_size:
+                  git_push_batch(f"cp{batch_start}-cp{cp}")
+                  batch_start = cp + 1
+
+          git_push_batch(f"cp{batch_start}-akhir")
+          PY
