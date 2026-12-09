@@ -1,0 +1,82 @@
+{
+  "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
+  "title": "The Heavenly Demon Can’t Live A Normal Life",
+  "folder": "The Heavenly Demon Can’t Live A Normal Life",
+  "cover": "api/komik/The Heavenly Demon Can’t Live A Normal Life/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Heavenly Demon Baek JoongHyuk membuka matanya sebagai putra tertua keluarga Dimitry Dia dikenal sebagai anak bodoh dari keluarga DImitry disudutkan oleh putra kedua Pendapat dunia sungguh tidak bisa diandalkan Heavenly Demon bukan Roman Dimitry tidak bisa menjalani kehidupan yang normal",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "0069b69c-d834-4342-9b6e-998defc8d623",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 43
+    },
+    {
+      "chapter_id": "08762c28-2ab6-48e1-b8cc-de0330b2a3b8",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 43
+    },
+    {
+      "chapter_id": "e8cc847f-f768-433f-b6c3-eb4dea2a979c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "86e8b6f7-f959-42e6-8fd5-3c00af36ceb8",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "08afed34-e56d-4019-a068-d504ae22bc4c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "7549abd3-28c5-4e3f-8c4d-4cab43e3ba90",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "4b0f98f8-dee0-4181-a26c-bb7df6c5cdc7",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "7c719075-9086-4082-beb5-b3839682a87b",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "ab3f175c-105f-4276-8d42-f86675991cdd",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "f56c92c0-0b94-4d3e-a865-52f6473842d7",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 35
+    }
+  ]
+}

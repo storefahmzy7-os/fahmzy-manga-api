@@ -1,0 +1,82 @@
+{
+  "manga_id": "87a629a5-07ad-4ef5-8504-7f46cb15aa31",
+  "title": "Endless Yearning",
+  "folder": "Endless Yearning",
+  "cover": "api/komik/Endless Yearning/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.0",
+  "description": "Chae Do-young telah mengagumi Seo Ki-hyeon di televisi sejak kecil. Ketika mereka bertemu kembali di sekolah menengah, Ki-hyeon ternyata menyembunyikan sifat yang tajam dan penuh perhitungan di balik senyum lembutnya. Orang yang benar-benar dicintainya adalah teman masa kecilnya, Kim Ga-on — dan untuk memenangkan cinta itu, Ki-hyeon menggunakan Do-young sebagai pion. Meskipun dia dimanfaatkan dan disakiti berulang kali, Do-young tidak dapat menghentikan perasaannya terhadap Ki-hyeon.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "aaf7bdcc-9d3e-43f7-b009-e889fa250b82",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "821bee09-278f-4e93-8d2e-3783d4bd5c65",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "c6397e85-8c01-4584-91e3-e523b0e42edf",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "8968c429-2753-40b0-97f6-bed7a2fe0bb8",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "bd05a859-8a25-461f-ab0e-ee526cc303ad",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "dede61a0-cfc0-40b9-80e7-3b1dc8955db6",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "8f2ef7e2-901d-4e0a-b206-783f2a05bc7f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "e6b00c06-c3ec-4eb4-8195-d200fbbe14ed",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "0a00c6cb-823b-469a-b19f-109b8e28fc26",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "97a3dd44-59ec-41b3-8244-53b2a4d1c526",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 18
+    }
+  ]
+}

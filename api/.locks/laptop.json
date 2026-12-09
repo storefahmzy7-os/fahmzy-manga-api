@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796834085,
+  "updated_at": 1796834451,
   "target_chapters": 10,
-  "total_locked": 98,
+  "total_locked": 93,
   "series": [
-    {
-      "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
-      "folder": "Legend Of Heavenly Chaos Demon"
-    },
-    {
-      "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
-      "folder": "The Heavenly Demon Can’t Live A Normal Life"
-    },
-    {
-      "manga_id": "1ab9b3e4-bf99-4a9d-92f6-77570035d7e3",
-      "folder": "I Turn Skills Into Broken Ones With a Single Word"
-    },
-    {
-      "manga_id": "87a629a5-07ad-4ef5-8504-7f46cb15aa31",
-      "folder": "Endless Yearning"
-    },
-    {
-      "manga_id": "9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
-      "folder": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~"
-    },
     {
       "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
       "folder": "The Youngest Hides Way Too Much"

@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 6,
+  "total_komik": 11,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -50,6 +50,46 @@
       "cover": "api/komik/Swordmaster’s Youngest Son/Label/cover.jpg",
       "rating": "9.7",
       "total_chapters": 100
+    },
+    {
+      "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
+      "title": "Legend Of Heavenly Chaos Demon",
+      "folder": "Legend Of Heavenly Chaos Demon",
+      "cover": "api/komik/Legend Of Heavenly Chaos Demon/Label/cover.jpg",
+      "rating": "9.4",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
+      "title": "The Heavenly Demon Can’t Live A Normal Life",
+      "folder": "The Heavenly Demon Can’t Live A Normal Life",
+      "cover": "api/komik/The Heavenly Demon Can’t Live A Normal Life/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "1ab9b3e4-bf99-4a9d-92f6-77570035d7e3",
+      "title": "I Turn Skills Into Broken Ones With a Single Word",
+      "folder": "I Turn Skills Into Broken Ones With a Single Word",
+      "cover": "api/komik/I Turn Skills Into Broken Ones With a Single Word/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "87a629a5-07ad-4ef5-8504-7f46cb15aa31",
+      "title": "Endless Yearning",
+      "folder": "Endless Yearning",
+      "cover": "api/komik/Endless Yearning/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
+      "title": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
+      "folder": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
+      "cover": "api/komik/Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~/Label/cover.webp",
+      "rating": "7.0",
+      "total_chapters": 10
     }
   ]
 }
