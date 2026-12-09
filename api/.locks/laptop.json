@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796834689,
+  "updated_at": 1796835158,
   "target_chapters": 10,
-  "total_locked": 92,
+  "total_locked": 87,
   "series": [
-    {
-      "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
-      "folder": "The Youngest Hides Way Too Much"
-    },
-    {
-      "manga_id": "f8280fcf-a0db-40f1-b7d1-9c0a453e3b42",
-      "folder": "Rainbow Bridge Watchman"
-    },
-    {
-      "manga_id": "68ddf8ef-2d12-4161-a0ba-a556a15d3c6d",
-      "folder": "Brother, Am I Cute"
-    },
-    {
-      "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
-      "folder": "The Demon Slayer’s Restaurant"
-    },
-    {
-      "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
-      "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce"
-    },
     {
       "manga_id": "db8dec25-87f8-4d07-b390-1906a7270a0c",
       "folder": "Godeokchun’s Food Truck"

@@ -1,0 +1,82 @@
+{
+  "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
+  "title": "The Demon Slayer’s Restaurant",
+  "folder": "The Demon Slayer’s Restaurant",
+  "cover": "api/komik/The Demon Slayer’s Restaurant/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Pria terkuat Kang Chulho yang pernah mengalahkan raja iblis di dunia lain kembali ke Bumi setelah 30 tahun Namun Bumi kini telah berubah drastis Chulho yang merasa lelah dengan pertarungan terusmenerus memutuskan untuk meninggalkan kehidupan sebagai pejuang dan membuka restoran Ia berharap dapat menjalani hidup yang tenang dan damai berinteraksi dengan pelanggan dan menikmati ceritacerita kehidupan seharihari",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "89f2b97f-956b-4f9c-a591-e779ffdefaee",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 53
+    },
+    {
+      "chapter_id": "81c3ca23-3797-4492-84d6-fb1f6c0595bf",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "a47c7e43-58ba-41eb-a1ea-b07b04f04a53",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 43
+    },
+    {
+      "chapter_id": "4010f0aa-8aca-434c-888b-22389fb76d20",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 55
+    },
+    {
+      "chapter_id": "8f7c2448-dd4c-4ccd-88ed-c7a508cd8376",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 60
+    },
+    {
+      "chapter_id": "f5b9275b-cff5-4bfe-b647-b71f350a1bc8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 65
+    },
+    {
+      "chapter_id": "e8ed0c9c-7d1f-4830-a61e-d092bb2b0167",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 56
+    },
+    {
+      "chapter_id": "de0e56d0-4748-4893-bf5b-8b3451a5665d",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 54
+    },
+    {
+      "chapter_id": "cfd60197-0143-4792-acb6-09dd72f86735",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 57
+    },
+    {
+      "chapter_id": "c075d34c-9088-4a4d-9058-0b897f55d0bd",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 51
+    }
+  ]
+}

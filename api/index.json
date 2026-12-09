@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 11,
+  "total_komik": 16,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -88,6 +88,46 @@
       "title": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
       "folder": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~",
       "cover": "api/komik/Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~/Label/cover.webp",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
+      "title": "The Youngest Hides Way Too Much",
+      "folder": "The Youngest Hides Way Too Much",
+      "cover": "api/komik/The Youngest Hides Way Too Much/Label/cover.webp",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "f8280fcf-a0db-40f1-b7d1-9c0a453e3b42",
+      "title": "Rainbow Bridge Watchman",
+      "folder": "Rainbow Bridge Watchman",
+      "cover": "api/komik/Rainbow Bridge Watchman/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "68ddf8ef-2d12-4161-a0ba-a556a15d3c6d",
+      "title": "Brother, Am I Cute?",
+      "folder": "Brother, Am I Cute",
+      "cover": "api/komik/Brother, Am I Cute/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
+      "title": "The Demon Slayer’s Restaurant",
+      "folder": "The Demon Slayer’s Restaurant",
+      "cover": "api/komik/The Demon Slayer’s Restaurant/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
+      "title": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
+      "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
+      "cover": "api/komik/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/Label/cover.jpg",
       "rating": "7.0",
       "total_chapters": 10
     }

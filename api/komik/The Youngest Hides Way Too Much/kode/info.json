@@ -1,0 +1,82 @@
+{
+  "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
+  "title": "The Youngest Hides Way Too Much",
+  "folder": "The Youngest Hides Way Too Much",
+  "cover": "api/komik/The Youngest Hides Way Too Much/Label/cover.webp",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Aku hidup sengsara di medan perang sebagai prajurit anak penyihir, sampai suatu hari ingatan kehidupan sebelumnya tiba-tiba balik. Dan parahnya lagi— ternyata dunia ini adalah novel 〈Sword on the Mount〉. Serius deh, kenapa harus masuk ke novel perang yang ujung-ujungnya semua mati?! Kalau mau selamat, cuma ada satu cara: nempel terus sama sang “pahlawan” Leviathan Jevert dan pastiin dia nggak mati. “Om, di rumah masih butuh anak bungsu nggak?” Lewat banyak drama, akhirnya aku berhasil masuk sebagai anak bungsu keluarga Duke Jevert. Masalahnya… aku penyihir (dan Leviathan benci penyihir), aku mantan prajurit anak yang kabur, plus gara-gara salah paham, genderku sampai ketuker. Kalau ketahuan, tamat riwayatku. Jadi aku harus hati-hati banget. Tapi anehnya, keluarga ini nggak pernah membiarkanku diam sebentar pun. Di sela-sela sibuk mikirin cara jaga Leviathan— Yah, makan kue stroberi dulu lah. Hmm… enak. Kisah “Si Bungsu Lucu” dari keluarga Duke Agung Utara, si anak bungsu yang jelas-jelas nyimpen banyak rahasia. 〈Si Bungsu Yang Punya Banyak Rahasia〉",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "9fd26ca8-180f-45e3-8f03-a465c5baac94",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "a8ca2848-afb7-4c7e-b4fe-6e1e4cc2b4e0",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "5ac8e14a-5fd1-4c99-880a-c1b8e7b3f985",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "b25dea44-6b4f-466e-888c-c5345a123a50",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "de3a8da6-ca2d-4108-9de0-937229b209fd",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "e02b6bb4-f4b8-4295-b783-53bf839c3a2c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "27706881-194b-4948-80dc-97bc59d08b36",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "6371d7dc-44bc-4a16-935e-7e4e0d90f19c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "78e4d1ad-5177-4a5b-9fa2-b3acc651568c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "a726db48-fcc5-4956-a200-aee7c673a21a",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 17
+    }
+  ]
+}
