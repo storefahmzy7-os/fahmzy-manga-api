@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796837044,
+  "updated_at": 1796837503,
   "target_chapters": 10,
-  "total_locked": 72,
+  "total_locked": 67,
   "series": [
-    {
-      "manga_id": "d935454d-982a-48d8-b779-2973061e19ac",
-      "folder": "Reincarnator"
-    },
-    {
-      "manga_id": "db64192e-f547-42cf-b302-b40060870ab1",
-      "folder": "What’s Wrong With Being the Villainess"
-    },
-    {
-      "manga_id": "97b9e807-a363-4bba-a5dd-7ec883c18ab7",
-      "folder": "Underworld Monarch I Am the Abyss"
-    },
-    {
-      "manga_id": "aa01aeec-f55b-4754-9818-6c68ba0015ef",
-      "folder": "Unbeknownst to Me, I am Secretly Dating the Emperor"
-    },
-    {
-      "manga_id": "f2d34a9b-09a1-4be7-b61d-66002a464bc2",
-      "folder": "Tsue to Tsurugi no Wistoria"
-    },
     {
       "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
       "folder": "The Villain’s Daughter in law is Inherently Powerful"

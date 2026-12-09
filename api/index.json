@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 31,
+  "total_komik": 36,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -248,6 +248,46 @@
       "title": "King Account At The Start",
       "folder": "King Account At The Start",
       "cover": "api/komik/King Account At The Start/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "d935454d-982a-48d8-b779-2973061e19ac",
+      "title": "Reincarnator",
+      "folder": "Reincarnator",
+      "cover": "api/komik/Reincarnator/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "db64192e-f547-42cf-b302-b40060870ab1",
+      "title": "What’s Wrong With Being the Villainess?",
+      "folder": "What’s Wrong With Being the Villainess",
+      "cover": "api/komik/What’s Wrong With Being the Villainess/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "97b9e807-a363-4bba-a5dd-7ec883c18ab7",
+      "title": "Underworld Monarch: I Am the Abyss",
+      "folder": "Underworld Monarch I Am the Abyss",
+      "cover": "api/komik/Underworld Monarch I Am the Abyss/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "aa01aeec-f55b-4754-9818-6c68ba0015ef",
+      "title": "Unbeknownst to Me, I am Secretly Dating the Emperor",
+      "folder": "Unbeknownst to Me, I am Secretly Dating the Emperor",
+      "cover": "api/komik/Unbeknownst to Me, I am Secretly Dating the Emperor/Label/cover.webp",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "f2d34a9b-09a1-4be7-b61d-66002a464bc2",
+      "title": "Tsue to Tsurugi no Wistoria",
+      "folder": "Tsue to Tsurugi no Wistoria",
+      "cover": "api/komik/Tsue to Tsurugi no Wistoria/Label/cover.png",
       "rating": "9.5",
       "total_chapters": 10
     }
