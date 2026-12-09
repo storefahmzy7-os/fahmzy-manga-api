@@ -1,0 +1,82 @@
+{
+  "manga_id": "db8dec25-87f8-4d07-b390-1906a7270a0c",
+  "title": "Godeokchun’s Food Truck",
+  "folder": "Godeokchun’s Food Truck",
+  "cover": "api/komik/Godeokchun’s Food Truck/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.0",
+  "description": "Jun-ho mewarisi truk makanan milik mendiang pamannya, Deok-chun. Ia pun berkeliling negeri, memasak demi membuat nama “Go Deok-chun” dikenal secara nasional. Perjalanannya dimulai dengan Se-hee, pewaris keluarga konglomerat, dan berlanjut dengan pertemuan Jun-ho bersama para wanita di setiap daerah yang ia singgahi, masing-masing dengan kisahnya sendiri! Mereka semua jatuh hati padanya, namun satu hal yang benar-benar merebut hati Jun-ho… adalah memasak! Ikuti perjalanan romantis Jun-ho yang tak tertahankan bersama truk makanannya keliling negeri—bisnis, dimulai!",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "5f9013a9-4d55-4580-8292-7479a869757a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "863b1dad-ff10-4190-a998-18cf61abe8b7",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "c0d8cb0b-fb19-4bb0-bc1a-31ad10903969",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "4df9a17a-5dda-4d0f-b6ce-dbedaab60825",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "1efa5f77-446f-47e0-9696-b81a6f3b688e",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "93cefa29-bd55-4f0d-ac70-a59fb903e7da",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "b4f4c20b-c9de-419f-9b28-dae55eae7cc6",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "3ebb13ac-3166-4596-9428-4979c2bafb79",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "8761a473-6b62-442e-ab30-0b060ae4ad2d",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "a56ac09f-2db1-436b-a07e-7535ca6d4cfa",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 24
+    }
+  ]
+}

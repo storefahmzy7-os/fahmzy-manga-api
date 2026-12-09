@@ -1,0 +1,82 @@
+{
+  "manga_id": "bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+  "title": "The Academy’s Weapon Replicator",
+  "folder": "The Academy’s Weapon Replicator",
+  "cover": "api/komik/The Academy’s Weapon Replicator/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Dari studio yang mengerjakan The Novel’s Extra dan A Villain's Will to Survive. Sebuah game yang tak seorang pun pernah berhasil menaklukkannya: Etius. \\[GAME OVER] Saat segala strategi yang mungkin dilakukan telah gagal... “Siswa Frondier?” Aku menjadi Frondier, sekadar karakter figuran dalam gim tersebut! \\[Fabrikasi] Menyimpan dan mereplikasi wujud suatu objek. Namun, replika itu hanyalah ilusi. Satu-satunya kemampuanku hanyalah mereplikasi objek menjadi ilusi! \\[Misi Utama: Mengubah Takdir] Kau tahu nasib yang menanti umat manusia... hari di mana kehancuran akan tiba. Selamatkan umat manusia dan ubahlah takdirnya. “Aku harus mengubah takdir dengan kemampuan ini?!” Replikasi segalanya. Ciptakan takdir yang baru!",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "a5e75e01-af19-4082-b488-9f635867430d",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "36e7e206-c5ad-4416-8063-68be16f9bd4d",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "88bf2b65-9833-47b1-8641-61196cd2d1f9",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "87076c16-6e0a-44b8-8db6-24371f7a29d3",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "f7dcd99b-817e-46fe-9072-7f46c45cf038",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "cac22295-bcca-4b83-a41c-38d14c692ad8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "33e90d5a-51d9-4958-b859-71f987eb6b83",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "00c2f045-cd81-444a-9331-9e382268bba0",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "3adcbf8f-2c54-417a-9992-6e9fccccb0e0",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "c2a346b6-2dd4-4130-be34-5c798d1cdd19",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 18
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "manga_id": "935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+  "title": "Solo Leveling : Ragnarok",
+  "folder": "Solo Leveling Ragnarok",
+  "cover": "api/komik/Solo Leveling Ragnarok/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Keberadaan Bumi sekali lagi mendapatkan ancaman ketika Itarim gods dari universe lain ingin mengisi kekosongan yang ditinggalkan oleh Absolute Being. ﻿ Sung Jinwoo tidak memiliki pilihan selain mengirimkan Beru sang Shadow Ant King untuk membangkitkan kekuatan anaknya dan membawanya menuju jalan yang dulu pernah dia tempuh. ﻿ Suho harus menaklukkan Shadow Dungeon dan mendapatkan posisinya di dunia Hunter selagi dia menjalani dunia yang baru melawan kejahatan baru yang berusaha melahap seisi dunia.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "d00fc793-d744-4698-9806-6ca37b5334ff",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 3
+    },
+    {
+      "chapter_id": "1f7176fc-ed77-4172-b7d7-90722e546581",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "90e354ff-6a7c-437a-bae4-5a003a560f55",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "35e22686-dc9a-4ab1-b782-0e23789c07a2",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "622e6906-1087-4977-a86d-57a095d2953c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "43c737a6-31a6-473b-b6d7-451706dffbe1",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "6f95d22b-b3c1-4c5a-a932-4185012a1299",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "2fa726e2-0caf-409c-aa40-f168c82efc2a",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "e3de12ef-bc81-47d5-89e8-ed3ecf0aa118",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "77a54352-b480-4f04-8c1c-a65f21b3b2ee",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 23
+    }
+  ]
+}

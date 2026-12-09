@@ -1,0 +1,82 @@
+{
+  "manga_id": "fc727dec-d1f5-43e8-a77d-37382f636659",
+  "title": "The Return of The Disaster Class Hero",
+  "folder": "The Return of The Disaster Class Hero",
+  "cover": "api/komik/The Return of The Disaster Class Hero/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Manhwa Action Baru Pernah ada seorang pahlawan yang dianggap terkuat di Bumi Tapi dia sudah mati Bagaimana mungkin seseorang yang kita bunuh bisa hidup kembali Ya aku juga ingin melihatnya jika dia bisa hidup kembali Namun 20 tahun kemudian dia benarbenar kembali Kenapa kalian begitu terkejut Apakah kalian melakukan sesuatu yang membuat kalian merasa bersalah Bajinganbajingan ini Aku tidak akan membiarkan mereka begitu saja",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "ccb95c83-f10d-49b5-8c43-6776844ce3e9",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "d898633f-1bb6-4962-ad4a-0aae714087ae",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "659833df-82a3-4164-942d-35caaea9dd85",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 47
+    },
+    {
+      "chapter_id": "7b20ca2f-90c9-4536-a95f-495bc7915b78",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "3006b985-03a4-42ee-ac26-5482c0d73e68",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "5c2ea968-ba58-4569-946d-ab44623523df",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "87834681-afd0-40d1-9ef9-3e33c14c85c4",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "65258eb5-2783-427b-9574-88a4ecfa23ca",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "9f77b71c-32e7-4456-90be-0b00c66b96fa",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "ce113fe0-45ba-4157-a905-2c486fac6878",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 16
+    }
+  ]
+}

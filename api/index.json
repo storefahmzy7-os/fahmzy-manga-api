@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 16,
+  "total_komik": 21,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -129,6 +129,46 @@
       "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce",
       "cover": "api/komik/The Grand Duke’s New Daughter-in-Law Is a Little Fierce/Label/cover.jpg",
       "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "db8dec25-87f8-4d07-b390-1906a7270a0c",
+      "title": "Godeokchun’s Food Truck",
+      "folder": "Godeokchun’s Food Truck",
+      "cover": "api/komik/Godeokchun’s Food Truck/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "3f44620b-53ed-41ca-adf7-10b500ffb5e7",
+      "title": "The Scandal Maker Has Returned",
+      "folder": "The Scandal Maker Has Returned",
+      "cover": "api/komik/The Scandal Maker Has Returned/Label/cover.webp",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+      "title": "The Academy’s Weapon Replicator",
+      "folder": "The Academy’s Weapon Replicator",
+      "cover": "api/komik/The Academy’s Weapon Replicator/Label/cover.jpg",
+      "rating": "8.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+      "title": "Solo Leveling : Ragnarok",
+      "folder": "Solo Leveling Ragnarok",
+      "cover": "api/komik/Solo Leveling Ragnarok/Label/cover.jpg",
+      "rating": "8.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "fc727dec-d1f5-43e8-a77d-37382f636659",
+      "title": "The Return of The Disaster Class Hero",
+      "folder": "The Return of The Disaster Class Hero",
+      "cover": "api/komik/The Return of The Disaster Class Hero/Label/cover.jpg",
+      "rating": "9.5",
       "total_chapters": 10
     }
   ]
