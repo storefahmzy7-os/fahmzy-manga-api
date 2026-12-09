@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 41,
+  "total_komik": 46,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -329,6 +329,46 @@
       "folder": "Money Keeps Piling Up No Matter How Much I Spend",
       "cover": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Label/cover.jpg",
       "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "4541d8fc-02f6-4fbc-9b85-1fe2348717d0",
+      "title": "Is It Bad That the Main Character’s a Roleplayer?",
+      "folder": "Is It Bad That the Main Character’s a Roleplayer",
+      "cover": "api/komik/Is It Bad That the Main Character’s a Roleplayer/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
+      "title": "I Became The Master Of The Weakest Demon King",
+      "folder": "I Became The Master Of The Weakest Demon King",
+      "cover": "api/komik/I Became The Master Of The Weakest Demon King/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "fcb01247-83a3-4c75-9418-d68d59f3c047",
+      "title": "Healing Life Through Camping in Another World",
+      "folder": "Healing Life Through Camping in Another World",
+      "cover": "api/komik/Healing Life Through Camping in Another World/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
+      "title": "Global Superpowers: Awakening the Zixiao Divine Thunder at the Beginning",
+      "folder": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
+      "cover": "api/komik/Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "a805d734-0db7-4a63-bfc9-0dedd690eb4d",
+      "title": "Genius Grandson of the Loan Shark King",
+      "folder": "Genius Grandson of the Loan Shark King",
+      "cover": "api/komik/Genius Grandson of the Loan Shark King/Label/cover.jpg",
+      "rating": "9.5",
       "total_chapters": 10
     }
   ]

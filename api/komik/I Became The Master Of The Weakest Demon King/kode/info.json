@@ -1,0 +1,82 @@
+{
+  "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
+  "title": "I Became The Master Of The Weakest Demon King",
+  "folder": "I Became The Master Of The Weakest Demon King",
+  "cover": "api/komik/I Became The Master Of The Weakest Demon King/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Dari Author \\<Barbarian’s Adventure in a Fantasy World> Sebuah fantasi pertumbuhan di mana protagonis yang terjebak dalam permainan membesarkan anak Raja Iblis terlemah menjadi yang terkuat! Aku dengan hati-hati membesarkan karakter dalam permainan simulasi Evil Queen Maker>, hanya untuk kemudian diculik oleh penjahat terakhir sebagai pengantin. Setelah mengirimkan keluhan panjang tentang akhir cerita… Aku diberitahu,&#x20; “Kalau begitu, buatlah akhir cerita yang lebih baik sendiri.” Dan aku dirasuki oleh Mentor Raja Iblis dalam permainan itu! Untuk keluar dari permainan ini, aku harus membesarkan Raja Iblis dan melihat akhir ceritanya. Tetapi Raja Iblis yang harus kubesarkan.&#x20; Seere, baru berusia 7 tahun dan yang terlemah di dunia. \"Bagaimana cara membesarkan anak?\" Sebuah fantasi tentang pengasuhan anak di mana protagonis harus membesarkan Seere menjadi Raja Iblis terkuat.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "cfb595fa-5494-440b-8d7d-1ba0fd36a81c",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "408ea450-4754-44fe-b3f6-e70b24c9e6d6",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "e5f5708d-185e-42af-8542-694ae70f9dc1",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "3b030a5b-cea6-4f0c-a22e-6fbb7f8e1eee",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "103c728f-fd07-439c-8628-1fea6f20273c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "d5bf3390-9617-4dbd-8439-1d645fca0f93",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "c1c728a5-e3eb-4866-85ab-037ae15f4e96",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "fc05e4b2-7311-407c-85a0-716f781a37c0",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "f2f6bec7-a520-4e60-acad-ba8bdc4d8dd2",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "9f48ee9d-916e-453b-8b2c-7c9e040c0c53",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 28
+    }
+  ]
+}

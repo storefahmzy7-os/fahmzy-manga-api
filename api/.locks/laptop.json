@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796838146,
+  "updated_at": 1796840116,
   "target_chapters": 10,
-  "total_locked": 62,
+  "total_locked": 57,
   "series": [
-    {
-      "manga_id": "4541d8fc-02f6-4fbc-9b85-1fe2348717d0",
-      "folder": "Is It Bad That the Main Character’s a Roleplayer"
-    },
-    {
-      "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
-      "folder": "I Became The Master Of The Weakest Demon King"
-    },
-    {
-      "manga_id": "fcb01247-83a3-4c75-9418-d68d59f3c047",
-      "folder": "Healing Life Through Camping in Another World"
-    },
-    {
-      "manga_id": "f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
-      "folder": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning"
-    },
-    {
-      "manga_id": "a805d734-0db7-4a63-bfc9-0dedd690eb4d",
-      "folder": "Genius Grandson of the Loan Shark King"
-    },
     {
       "manga_id": "ae79b70b-c4fc-4e32-af35-b29e0b1682d0",
       "folder": "Evolution Begins With A Big Tree"

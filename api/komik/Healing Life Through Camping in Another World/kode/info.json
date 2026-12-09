@@ -1,0 +1,82 @@
+{
+  "manga_id": "fcb01247-83a3-4c75-9418-d68d59f3c047",
+  "title": "Healing Life Through Camping in Another World",
+  "folder": "Healing Life Through Camping in Another World",
+  "cover": "api/komik/Healing Life Through Camping in Another World/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Koki bintang KangHyun bersembunyi di pedesaan yang tenang setelah kehilangan indera perasanya di mana dia menemukan jalan ke dunia lain di rumah kakeknya Karena dia dalam pelarian dia berencana untuk menikmati kehidupan perkemahan yang santai tapi umumnya reader membaca komik ini di web mirror namun alangkah baiknya kalian baca di tempat yang garap yaitu mangatale lanjut orangorang di dunia lain terus menaruh minat pada KangHyun Akankah KangHyun benarbenar bisa sembuh dengan menjalani kehidupan slow lifenya",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "91a327fc-be3b-414a-b6de-381bab0de863",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "a1eb11bb-0da7-44e9-b78d-713c10980e25",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "390d2988-bb93-490e-a818-28377f1ba050",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "82a134e6-2ff6-4382-9117-d1f73f3879f2",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "fd87c274-b416-4082-a066-29a081426b32",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "d2a549fb-c4fa-4870-b70e-1d1901af335e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "394b3ef0-e342-4d55-a589-39fc7ac0c466",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "deaccab9-7359-47d9-ad03-688632c88a24",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "643b5e90-b88e-48cb-8a37-68799e319b58",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "489f6967-4d17-4c1a-b2d2-69859835ecde",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 29
+    }
+  ]
+}
