@@ -1,0 +1,85 @@
+{
+  "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+  "title_no": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+  "slug": "nano-machine-d3b05787",
+  "title": "Nano Machine",
+  "region": "korea",
+  "description": "Setelah direndahkan dan menghabiskan hidupnya dalam bahaya seorang yatim piatu dari pemuja iblis YeoWoon mendapatkan kunjungan tak terduga dari keturunannya dari masa depan yang memasukkan sebuah mesin nano ke dalam tubuh CheonWoon yang mengubah hidup Cheon Yeo Woon setelah aktivasi Ikuti Cerita tentang perjalanan Cheon YeoWoon di reaperscansid melewati pemujaan setan dan naik menjadi yang ahli beladiri terbaik baru saja dimulai",
+  "cover": "api/img/dae0800329305b890d52a314.jpg",
+  "rating": "9.4",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "779413b9-4041-46db-9f6c-6d187a81f63a",
+      "chapter_number": 1,
+      "title": "Chapter 1",
+      "release_date": "2024-11-26T02:52:19Z"
+    },
+    {
+      "chapter_id": "14f2ed0e-1296-45ff-86fd-0a2b25544ffa",
+      "chapter_number": 2,
+      "title": "Chapter 2",
+      "release_date": "2024-11-26T02:52:43Z"
+    },
+    {
+      "chapter_id": "804bdc4e-e559-4efa-8d5c-7aa824fd71fc",
+      "chapter_number": 3,
+      "title": "Chapter 3",
+      "release_date": "2024-11-26T02:53:04Z"
+    },
+    {
+      "chapter_id": "d0e209f3-fc16-4ded-b457-0c6a4b00aa0b",
+      "chapter_number": 4,
+      "title": "Chapter 4",
+      "release_date": "2024-11-26T02:53:26Z"
+    },
+    {
+      "chapter_id": "a13aaec1-b08f-476e-8083-4abf7e3964c1",
+      "chapter_number": 5,
+      "title": "Chapter 5",
+      "release_date": "2024-11-26T02:53:50Z"
+    },
+    {
+      "chapter_id": "1ff071e8-86b0-457c-b0fd-7c0fe0a3e721",
+      "chapter_number": 6,
+      "title": "Chapter 6",
+      "release_date": "2024-11-26T02:54:15Z"
+    },
+    {
+      "chapter_id": "c0487e65-ddf5-4432-8ce0-6101c4889e4a",
+      "chapter_number": 7,
+      "title": "Chapter 7",
+      "release_date": "2024-11-26T02:54:45Z"
+    },
+    {
+      "chapter_id": "f0b5fdc9-d58f-4641-b6c0-5c5605668e4e",
+      "chapter_number": 8,
+      "title": "Chapter 8",
+      "release_date": "2024-11-26T02:55:11Z"
+    },
+    {
+      "chapter_id": "fab5e382-adf4-4d2d-a995-6fc298814add",
+      "chapter_number": 9,
+      "title": "Chapter 9",
+      "release_date": "2024-11-26T02:55:31Z"
+    },
+    {
+      "chapter_id": "6f8974c2-f412-4be3-b0c1-8ab700c1de05",
+      "chapter_number": 10,
+      "title": "Chapter 10",
+      "release_date": "2024-11-26T02:56:00Z"
+    },
+    {
+      "chapter_id": "34ca4b32-e267-46ae-806b-699f4059bc1b",
+      "chapter_number": 11,
+      "title": "Chapter 11",
+      "release_date": "2024-11-26T02:56:25Z"
+    },
+    {
+      "chapter_id": "8beaacca-ec78-4504-b578-96a81df67de4",
+      "chapter_number": 12,
+      "title": "Chapter 12",
+      "release_date": "2024-11-26T02:56:52Z"
+    }
+  ]
+}
