@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796837503,
+  "updated_at": 1796838146,
   "target_chapters": 10,
-  "total_locked": 67,
+  "total_locked": 62,
   "series": [
-    {
-      "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
-      "folder": "The Villain’s Daughter in law is Inherently Powerful"
-    },
-    {
-      "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
-      "folder": "The Baby Raises a Villain"
-    },
-    {
-      "manga_id": "14423a1b-8d7e-41e2-af00-ba0ba655d5f9",
-      "folder": "Regressor Instruction Manual"
-    },
-    {
-      "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
-      "folder": "Never Mind the Heir, I’ll Focus On Healing"
-    },
-    {
-      "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
-      "folder": "Money Keeps Piling Up No Matter How Much I Spend"
-    },
     {
       "manga_id": "4541d8fc-02f6-4fbc-9b85-1fe2348717d0",
       "folder": "Is It Bad That the Main Character’s a Roleplayer"

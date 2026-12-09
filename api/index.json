@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 36,
+  "total_komik": 41,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -289,6 +289,46 @@
       "folder": "Tsue to Tsurugi no Wistoria",
       "cover": "api/komik/Tsue to Tsurugi no Wistoria/Label/cover.png",
       "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
+      "title": "The Villain’s Daughter in law is Inherently Powerful",
+      "folder": "The Villain’s Daughter in law is Inherently Powerful",
+      "cover": "api/komik/The Villain’s Daughter in law is Inherently Powerful/Label/cover.png",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
+      "title": "The Baby Raises a Villain",
+      "folder": "The Baby Raises a Villain",
+      "cover": "api/komik/The Baby Raises a Villain/Label/cover.webp",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "14423a1b-8d7e-41e2-af00-ba0ba655d5f9",
+      "title": "Regressor Instruction Manual",
+      "folder": "Regressor Instruction Manual",
+      "cover": "api/komik/Regressor Instruction Manual/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
+      "title": "Never Mind the Heir, I’ll Focus On Healing",
+      "folder": "Never Mind the Heir, I’ll Focus On Healing",
+      "cover": "api/komik/Never Mind the Heir, I’ll Focus On Healing/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
+      "title": "Money Keeps Piling Up No Matter How Much I Spend",
+      "folder": "Money Keeps Piling Up No Matter How Much I Spend",
+      "cover": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Label/cover.jpg",
+      "rating": "7.5",
       "total_chapters": 10
     }
   ]

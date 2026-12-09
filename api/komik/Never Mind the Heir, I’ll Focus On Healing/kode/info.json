@@ -1,0 +1,82 @@
+{
+  "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
+  "title": "Never Mind the Heir, I’ll Focus On Healing",
+  "folder": "Never Mind the Heir, I’ll Focus On Healing",
+  "cover": "api/komik/Never Mind the Heir, I’ll Focus On Healing/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Aku sengaja main game buat healing setelah keluar dari perusahaan yang toksik. Tapi, aku malah masuk dan terjebak di dalam dunia game itu! Kocaknya lagi, aku bukan masuk ke tubuh mage terkuat di game itu—yang bahkan Kaisar pun gak berani macem-macem sama dia. Aku malah masuk ke tubuh cucu pertamanya yang penyakitan, namanya ‘Lion Asteria’. Parahnya, dia udah kena mana shock sampai tiga kali tapi belum juga bisa awakening. Benar-benar dianggap beban keluarga. “Kalau begini terus, bukankah Tuan Muda Kedua yang benar-benar akan menjadi Kepala Keluarga?” “Ssst! Jaga bicaramu! Bagaimana kalau ada yang dengar?” Tapi bagiku, ini malah bagus! Biarin aja mereka ngomong apa. Lagian, begitu masuk ke tubuh tuan muda kaya raya yang pengangguran begini, aku sama sekali gak tertarik sama yang namanya takhta penerus keluarga. Pokoknya di kehidupan kali ini, aku cuma mau santai, leha-leha, dan menikmati hidup yang tenang!",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "2b76dec0-bcb1-4b4e-b6f8-a38fee24cd49",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "22ae8ca3-6c2a-48fb-b561-79ee4814bcc6",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "61c1b95e-a0ea-41c2-af0b-69fb30fc6c76",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "0b8e7e8c-c01b-4589-8bdb-736920f090ee",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "c83fa93d-81b2-4151-9f5b-fd4fe077d657",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "b6338db2-88db-4eca-9a26-b6b5a729b382",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "1a401bc0-ac38-49f8-b272-108ebaedd782",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "4ea9c1f2-5b3c-4229-b433-7f4614dbd196",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "33a4b367-9334-4a5c-a380-cec5ef764bb7",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "ba265c0a-4289-4763-9763-db15c4521d93",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 14
+    }
+  ]
+}

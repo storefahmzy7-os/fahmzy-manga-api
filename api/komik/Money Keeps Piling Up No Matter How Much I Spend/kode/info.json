@@ -1,0 +1,82 @@
+{
+  "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
+  "title": "Money Keeps Piling Up No Matter How Much I Spend",
+  "folder": "Money Keeps Piling Up No Matter How Much I Spend",
+  "cover": "api/komik/Money Keeps Piling Up No Matter How Much I Spend/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Di era di mana angka pengangguran mencapai satu juta orang, Jung Jinho hanyalah seorang pengangguran tanpa kualifikasi. “Kau, masuklah ke perusahaanku.” Berawal dari tawaran sang CEO sebuah perusahaan sekuritas—yang ternyata adalah Guild Master-nya di gim yang sama—dia pun tiba-tiba terjun ke dunia kerja! Di sanalah kemampuan istimewa Jung Jinho mulai bangkit. Hanya dengan sekali ‘klik’ pada mouse-nya, uang senilai ratusan juta won langsung bergerak. Legenda si jenius saham gila yang menyapu bersih uang di bursa efek pun dimulai!",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "9ab0eb30-deb5-49fb-bda0-6ff28f0dbd4e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "761d7996-98e4-495b-9855-ae372d25a41b",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "3584e7cf-ff00-4a91-935d-1d70c3bb1328",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "d49ba054-dde0-49d3-a0a1-9ec76277afbd",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "73bbf4ea-249d-4be5-b822-0a2ec8e5d9f5",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "e6e9afea-f097-4adf-b558-fcd17217b43f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "910c635d-7cf5-4b91-ba1e-33bf8263d47c",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "94e180cf-008d-4e2a-9e48-4ccd81b27281",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "f42eb21e-7263-4014-b60b-f09e16f22297",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "1c5c307e-d3ee-42bf-b2a5-87c1ce48b079",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 15
+    }
+  ]
+}

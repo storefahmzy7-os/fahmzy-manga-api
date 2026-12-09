@@ -1,0 +1,82 @@
+{
+  "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
+  "title": "The Villain’s Daughter in law is Inherently Powerful",
+  "folder": "The Villain’s Daughter in law is Inherently Powerful",
+  "cover": "api/komik/The Villain’s Daughter in law is Inherently Powerful/Label/cover.png",
+  "country_id": "KR",
+  "rating": "7.0",
+  "description": "Aku bereinkarnasi ke dalam novel 19+ bertema reverse harem dunia manusia-hewan… Tapi alih-alih menjadi tokoh utama, aku malah jadi… pohon milik nyonya bangsawan?! Setelah bereinkarnasi menjadi serangga air, ubur-ubur, bahkan kenari, akhirnya di kehidupan ke-7 aku berhasil menjadi cerpelai manusia-hewan. Sayangnya, peranku tetap menyedihkan: pembersih cerobong asap, mata-mata dari negeri suci, dan yang paling parah… aku albino yang tak bisa berubah wujud! Saat hampir menyerah dan ingin mati lagi, tiba-tiba… “Maukah kau jadi menantuku?” Tokoh penjahat paling ditakuti di dunia ini menawariku menjadi bagian dari keluarganya. Di antara intrik, bahaya, dan cinta yang tak terduga, bisakah aku bertahan hidup sebagai menantu perempuan keluarga penjahat?",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "4fe3f692-5f0a-4ab2-aad4-9588058d6ba5",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "392c8a3f-44ee-429b-bcf2-fa8b924b7d08",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 156
+    },
+    {
+      "chapter_id": "e23662b8-af63-4df4-8d90-5e172dcba293",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 164
+    },
+    {
+      "chapter_id": "13d9c095-3b35-4f44-86c3-6389974cf25c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 185
+    },
+    {
+      "chapter_id": "9c983771-2ba7-4d80-990a-e72503da68b9",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 179
+    },
+    {
+      "chapter_id": "d9d193ef-54b8-436b-8552-2637a61d61d2",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 71
+    },
+    {
+      "chapter_id": "789fecf6-f514-41ab-b8d2-f7e6a1b51db4",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 53
+    },
+    {
+      "chapter_id": "9652374c-352e-48de-98e2-4f0ce8be7ac5",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 57
+    },
+    {
+      "chapter_id": "1d3fba20-de59-44b8-af3b-b27ed31a8b5f",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 62
+    },
+    {
+      "chapter_id": "e5176a9b-2a97-4a35-a97c-b5759a45bd3d",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 62
+    }
+  ]
+}

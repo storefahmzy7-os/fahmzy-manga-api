@@ -1,0 +1,82 @@
+{
+  "manga_id": "14423a1b-8d7e-41e2-af00-ba0ba655d5f9",
+  "title": "Regressor Instruction Manual",
+  "folder": "Regressor Instruction Manual",
+  "cover": "api/komik/Regressor Instruction Manual/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Suatu hari Aku dipanggil ke dunia ini Para Beast berkeliaran seakan dunia sudah tamat Dan jeleknya talenta ku sungguh lemah Tingkat skill player berada di titik terendah Hampir semua Point tidak ada harapan Apa kau harus menjadi warrior atau wizard Apa kau telah kembali ke masa lalu Kau harus memanfaatkan segalanya untuk bertahan hidup Bagaimana dengan itu aku terpaksa akan menggunakan semua yang saya miliki untuk bertahan hidup",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "ed04ad3f-f0f4-4fe2-9c1e-2592e4f8bfe5",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "0256d7c0-106e-4066-9f84-229cd7c39c25",
+      "chapter_number": 0.1,
+      "label": "Chapter 0.1",
+      "folder": "cp0_1",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "d8957c41-7e3c-4962-bc30-4e1e9517b281",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "2003e623-6fe4-467b-8ea1-ece18a829b53",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "cb010c39-7eb8-4b33-b115-77ba5b9c2c0c",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "305590f8-3c2e-46de-8224-cee0a3806293",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "aa3c5b55-de67-46a2-8c4a-2df7d09aaa56",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "ea38658d-64ae-4da3-bbb8-9101286db5b1",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 57
+    },
+    {
+      "chapter_id": "01f08e67-748e-42dd-83d8-7f0ffc95711e",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "12eeaaa0-220c-4e66-9ed9-35426b87b5c0",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 34
+    }
+  ]
+}
