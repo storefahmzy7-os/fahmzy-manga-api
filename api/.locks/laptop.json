@@ -1,13 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796843476,
+  "updated_at": 1796843564,
   "target_chapters": 10,
-  "total_locked": 92,
+  "total_locked": 91,
   "series": [
-    {
-      "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
-      "folder": "Ranker's Return (Remake)"
-    },
     {
       "manga_id": "6c767153-d1ed-44e2-8804-0cb32030ff01",
       "folder": "Return Of The Apocalypse-Class Death Knight"
