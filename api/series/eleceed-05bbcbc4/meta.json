@@ -1,0 +1,85 @@
+{
+  "manga_id": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
+  "title_no": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
+  "slug": "eleceed-05bbcbc4",
+  "title": "Eleceed",
+  "region": "korea",
+  "description": "Kaiden Pengguna kemampuan misterius yang bersembunyi di dalam tubuh kucing jalanan Dia kemudian dijemput oleh Jiwoo setelah terluka setelah berkelahi dengan pengguna kemampuan lain Ia memiliki kepribadian yang keras kepala dan suka memerintah Jiwoo anak SMA yang energik dan banyak bicara yang suka kucing Ia sangat baik dan juga tampaknya memiliki kemampuan khusus",
+  "cover": "api/img/6bfd5dfe709a3220cd944ea5.jpg",
+  "rating": "8.7",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "4bcc90c7-6007-4ab3-8c29-7eec1df0e3bd",
+      "chapter_number": 1,
+      "title": "Chapter 1",
+      "release_date": "2024-11-23T12:53:03Z"
+    },
+    {
+      "chapter_id": "6d6542b6-2bff-4381-8112-ec49ab54d910",
+      "chapter_number": 2,
+      "title": "Chapter 2",
+      "release_date": "2024-11-23T12:53:30Z"
+    },
+    {
+      "chapter_id": "3b75701b-30a8-47d7-9487-e8099ebbe07f",
+      "chapter_number": 3,
+      "title": "Chapter 3",
+      "release_date": "2024-11-28T04:00:10Z"
+    },
+    {
+      "chapter_id": "8d2ebe35-4e92-4b74-b2d8-e52922fd7041",
+      "chapter_number": 4,
+      "title": "Chapter 4",
+      "release_date": "2024-11-23T12:54:34Z"
+    },
+    {
+      "chapter_id": "7092a87f-a3cc-4f45-8ff8-a05db058b69a",
+      "chapter_number": 5,
+      "title": "Chapter 5",
+      "release_date": "2024-11-28T04:00:14Z"
+    },
+    {
+      "chapter_id": "f5ecabaa-c13c-4d03-8ac9-d57a88eec773",
+      "chapter_number": 6,
+      "title": "Chapter 6",
+      "release_date": "2024-11-23T12:55:35Z"
+    },
+    {
+      "chapter_id": "2b276654-21e0-4217-9da6-26011ccf947d",
+      "chapter_number": 7,
+      "title": "Chapter 7",
+      "release_date": "2024-11-23T12:56:06Z"
+    },
+    {
+      "chapter_id": "9cff6f8f-128b-4de0-95e9-bef5094bb72f",
+      "chapter_number": 8,
+      "title": "Chapter 8",
+      "release_date": "2024-11-23T12:56:22Z"
+    },
+    {
+      "chapter_id": "320c7a2d-1ab9-4c91-a8a5-15e5e6f8fe6f",
+      "chapter_number": 9,
+      "title": "Chapter 9",
+      "release_date": "2024-11-28T04:00:18Z"
+    },
+    {
+      "chapter_id": "57eb4e80-4a1f-4be1-b9f1-3589164879ac",
+      "chapter_number": 10,
+      "title": "Chapter 10",
+      "release_date": "2024-11-23T12:57:33Z"
+    },
+    {
+      "chapter_id": "954efbb5-1a39-4792-a70f-37ca43018bce",
+      "chapter_number": 11,
+      "title": "Chapter 11",
+      "release_date": "2024-11-28T04:00:21Z"
+    },
+    {
+      "chapter_id": "649ba634-f13b-4b75-949c-33944cad4ac8",
+      "chapter_number": 12,
+      "title": "Chapter 12",
+      "release_date": "2024-11-28T04:00:26Z"
+    }
+  ]
+}
