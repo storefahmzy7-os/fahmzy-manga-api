@@ -1,6 +1,15 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 0,
-  "komik": []
+  "total_komik": 1,
+  "komik": [
+    {
+      "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+      "title": "Demonic Emperor",
+      "folder": "Demonic Emperor",
+      "cover": "api/komik/Demonic Emperor/Label/cover.jpg",
+      "rating": "8.6",
+      "total_chapters": 100
+    }
+  ]
 }
