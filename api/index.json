@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 5,
+  "total_komik": 6,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -41,6 +41,14 @@
       "folder": "Pick Me Up",
       "cover": "api/komik/Pick Me Up/Label/cover.jpg",
       "rating": "9.2",
+      "total_chapters": 100
+    },
+    {
+      "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
+      "title": "Swordmaster’s Youngest Son",
+      "folder": "Swordmaster’s Youngest Son",
+      "cover": "api/komik/Swordmaster’s Youngest Son/Label/cover.jpg",
+      "rating": "9.7",
       "total_chapters": 100
     }
   ]
