@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 56,
+  "total_komik": 59,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -449,6 +449,30 @@
       "folder": "The Regressed Mercenary’s Machinations",
       "cover": "api/komik/The Regressed Mercenary’s Machinations/Label/cover.jpg",
       "rating": "9.7",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
+      "title": "Talent Swallowing Magician",
+      "folder": "Talent Swallowing Magician",
+      "cover": "api/komik/Talent Swallowing Magician/Label/cover.jpg",
+      "rating": "8.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
+      "title": "Ranker's Return (Remake)",
+      "folder": "Ranker's Return (Remake)",
+      "cover": "api/komik/Ranker's Return (Remake)/Label/cover.jpg",
+      "rating": "8.7",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "6c767153-d1ed-44e2-8804-0cb32030ff01",
+      "title": "Return Of The Apocalypse-Class Death Knight",
+      "folder": "Return Of The Apocalypse-Class Death Knight",
+      "cover": "api/komik/Return Of The Apocalypse-Class Death Knight/Label/cover.jpg",
+      "rating": "8.5",
       "total_chapters": 10
     }
   ]

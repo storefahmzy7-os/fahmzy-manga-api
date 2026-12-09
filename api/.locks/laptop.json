@@ -1,13 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796843268,
+  "updated_at": 1796843476,
   "target_chapters": 10,
-  "total_locked": 93,
+  "total_locked": 92,
   "series": [
-    {
-      "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
-      "folder": "Talent Swallowing Magician"
-    },
     {
       "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
       "folder": "Ranker's Return (Remake)"
