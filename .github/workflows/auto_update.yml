@@ -1,19 +1,53 @@
 name: Fill Fahmzy Manga Gallery
+
 on:
   workflow_dispatch:
+    inputs:
+      batch_limit:
+        description: "Batas jumlah judul/chapter per run (kosongkan atau isi angka, misal 25)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
 
 jobs:
   fill:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python sync_webtoon.py
-      - run: |
+
+      - name: Install dependencies if present
+        run: |
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
+
+      - name: Run sync_webtoon.py
+        env:
+          BATCH_LIMIT: ${{ inputs.batch_limit }}
+        run: python sync_webtoon.py
+
+      - name: Commit and push api/
+        run: |
           git config user.name "fahmzy-bot"
           git config user.email "bot@fahmzy.store"
           git add api/
-          git commit -m "Fill covers & chapters" || exit 0
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Fill covers & chapters"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "Tidak ada perubahan baru pada api/ untuk di-push."
+          fi
+
