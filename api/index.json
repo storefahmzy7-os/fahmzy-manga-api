@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 2,
+  "total_komik": 3,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -17,6 +17,14 @@
       "folder": "Nano Machine",
       "cover": "api/komik/Nano Machine/Label/cover.jpg",
       "rating": "9.4",
+      "total_chapters": 100
+    },
+    {
+      "manga_id": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
+      "title": "Eleceed",
+      "folder": "Eleceed",
+      "cover": "api/komik/Eleceed/Label/cover.jpg",
+      "rating": "8.7",
       "total_chapters": 100
     }
   ]
