@@ -1,8 +1,8 @@
 {
   "device": "laptop",
-  "updated_at": 1796834451,
+  "updated_at": 1796834689,
   "target_chapters": 10,
-  "total_locked": 93,
+  "total_locked": 92,
   "series": [
     {
       "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
@@ -371,10 +371,6 @@
     {
       "manga_id": "a0ebc4cb-b9c5-4b71-a1c9-41193d2d67be",
       "folder": "Murim’s Debt King"
-    },
-    {
-      "manga_id": "7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
-      "folder": "Surviving As A Genius On Borrowed Time"
     }
   ]
 }
