@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796836414,
+  "updated_at": 1796837044,
   "target_chapters": 10,
-  "total_locked": 77,
+  "total_locked": 72,
   "series": [
-    {
-      "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
-      "folder": "Archmage Restaurant"
-    },
-    {
-      "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
-      "folder": "The Magic Tower's Problem Child"
-    },
-    {
-      "manga_id": "460c343b-a875-4d54-b442-ba79051a824d",
-      "folder": "Infinite Evolution Starting From Zero"
-    },
-    {
-      "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
-      "folder": "Looking for the Villainess’s Contract Husband"
-    },
-    {
-      "manga_id": "f2b5a913-8ea1-4f5b-b37e-a8c4831b1222",
-      "folder": "King Account At The Start"
-    },
     {
       "manga_id": "d935454d-982a-48d8-b779-2973061e19ac",
       "folder": "Reincarnator"

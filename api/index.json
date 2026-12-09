@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 26,
+  "total_komik": 31,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -209,6 +209,46 @@
       "folder": "Unveiling the Emperor’s Secret",
       "cover": "api/komik/Unveiling the Emperor’s Secret/Label/cover.jpg",
       "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
+      "title": "Archmage Restaurant",
+      "folder": "Archmage Restaurant",
+      "cover": "api/komik/Archmage Restaurant/Label/cover.png",
+      "rating": "8.2",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
+      "title": "The Magic Tower's Problem Child",
+      "folder": "The Magic Tower's Problem Child",
+      "cover": "api/komik/The Magic Tower's Problem Child/Label/cover.jpg",
+      "rating": "8.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "460c343b-a875-4d54-b442-ba79051a824d",
+      "title": "Infinite Evolution Starting From Zero",
+      "folder": "Infinite Evolution Starting From Zero",
+      "cover": "api/komik/Infinite Evolution Starting From Zero/Label/cover.webp",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
+      "title": "Looking for the Villainess’s Contract Husband",
+      "folder": "Looking for the Villainess’s Contract Husband",
+      "cover": "api/komik/Looking for the Villainess’s Contract Husband/Label/cover.jpg",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "f2b5a913-8ea1-4f5b-b37e-a8c4831b1222",
+      "title": "King Account At The Start",
+      "folder": "King Account At The Start",
+      "cover": "api/komik/King Account At The Start/Label/cover.jpg",
+      "rating": "9.5",
       "total_chapters": 10
     }
   ]

@@ -1,0 +1,82 @@
+{
+  "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
+  "title": "Archmage Restaurant",
+  "folder": "Archmage Restaurant",
+  "cover": "api/komik/Archmage Restaurant/Label/cover.png",
+  "country_id": "KR",
+  "rating": "8.2",
+  "description": "Aku selalu bermimpi untuk menjadi koki terkenal tapi aku malah dikirim ke dunia lain setelah mengalami kecelakaan Dunia ini dipenuhi monster dan sihir tapi tidak ada yang tidak bisa kulakukan kalau aku membuka restoran kan Namun aku malah langsung didaftarkan sebagai anggota militer setelah sampai ke dunia ini karena perang Akhirnya aku bisa membangun restoranku sendiri setelah berjuang selama 15 tahun Perjalanan hidup seorang archmage sebagai pemilik restoran",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "5e88e1fa-0644-4524-afbe-d96c6b8c4f0a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "8e835eef-900c-40bc-bc55-586e6ef9eaa3",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "c05ef913-c0be-4e59-b79f-919d062fd46e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "dcd1cee7-4fc7-42fc-a628-32b269cd3ce4",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "7ff80d62-202a-4346-9273-2f96f2930210",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "998d6a68-0cd6-4a54-bcb3-a4746a3270ac",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "c548caef-cd6a-4123-9ddd-fad7df025a77",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "39f2d10d-22f1-4b69-a03d-c88d04392286",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "301d4b0d-8b0d-4216-809d-431156419017",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "82ea83ee-5bbf-4913-b662-8aec4865897f",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 19
+    }
+  ]
+}
