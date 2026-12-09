@@ -1,0 +1,20 @@
+{
+  "chapter_id": "e4e8dd3e-39b0-498c-b0a3-e65df760938c",
+  "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+  "komik": "Nano Machine",
+  "folder_chapter": "cp32",
+  "chapter_number": 32,
+  "label": "Chapter 32",
+  "pages": [
+    "api/komik/Nano Machine/Chapter/cp32/001.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/002.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/003.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/004.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/005.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/006.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/007.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/008.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/009.jpg",
+    "api/komik/Nano Machine/Chapter/cp32/010.jpg"
+  ]
+}

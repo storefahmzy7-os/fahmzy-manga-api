@@ -1,0 +1,96 @@
+{
+  "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
+  "title": "Swordmaster’s Youngest Son",
+  "folder": "Swordmaster’s Youngest Son",
+  "cover": "api/komik/Swordmaster’s Youngest Son/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.7",
+  "description": "Jin Runcandel adalah putra bungsu dari Swordmaster terhebat Setelah dia ditendang keluar dari klan dia mengalami nasib yang tragis Tapi sebelum dia mati seorang Dewa memberinya kesempatan kedua Sekarang dia harus menggunakan kekuatan barunya untuk kebaikan Akankah Jin menjadi Swordmaster terkuat di dunia dan memenuhi potensi terbesarnya",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "cad22d69-59fe-4907-bd37-cc435513b095",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "b84d8fd9-4423-4103-a584-73e31e8e8b0b",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "45f63132-dac2-44a5-8782-8ec31c29e382",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "84f14892-e454-44cd-9a6f-6075639c232e",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "1fd96197-4d0e-4b3a-b78b-9eb329bc7ccf",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "2a593787-32c6-4594-a2cc-2bc7bfcd7306",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "fc5ea166-2196-49e0-bc2d-b8a7147b7c83",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ab995df6-4d40-48e8-8496-4a9217e3c66d",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "cb9faa7e-8e75-4057-a9c3-b5a33d509665",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "ffbef30c-a0de-4207-8617-77ac7e0a942e",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "4c89ba42-6e92-4bd4-857a-7c0ed4e8ef9d",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "total_pages": 0
+    },
+    {
+      "chapter_id": "e7464b81-950d-4aae-98af-f3b99cb167ad",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "total_pages": 0
+    }
+  ]
+}
