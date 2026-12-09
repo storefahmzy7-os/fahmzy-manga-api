@@ -1,13 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796843564,
+  "updated_at": 1796843708,
   "target_chapters": 10,
-  "total_locked": 91,
+  "total_locked": 90,
   "series": [
-    {
-      "manga_id": "6c767153-d1ed-44e2-8804-0cb32030ff01",
-      "folder": "Return Of The Apocalypse-Class Death Knight"
-    },
     {
       "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
       "folder": "Omniscient Reader’s Viewpoint"

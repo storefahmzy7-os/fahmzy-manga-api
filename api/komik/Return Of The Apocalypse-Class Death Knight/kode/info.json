@@ -1,0 +1,82 @@
+{
+  "manga_id": "6c767153-d1ed-44e2-8804-0cb32030ff01",
+  "title": "Return Of The Apocalypse-Class Death Knight",
+  "folder": "Return Of The Apocalypse-Class Death Knight",
+  "cover": "api/komik/Return Of The Apocalypse-Class Death Knight/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Dari studio yang mengerjakan Solo Leveling, Martial God Who Regressed To Level 2!! Damian Haxen adalah seorang pria yang lahir dengan bakat yang ditakdirkan untuk tercatat dalam sejarah. Namun, ia diubah menjadi Death Knight oleh seorang penyihir hitam, Archlich Dorgo, dan dipaksa hidup seperti budak. Atas perintah sang archlich, ia membantai keluarganya sendiri dengan tangannya dan membawa kehancuran ke setiap kerajaan. Tepat ketika seluruh dunia hampir jatuh ke dalam kendali sang archlich, Damian mendapatkan kembali kesadarannya... Namun semua sudah terlambat. Saat ia sudah siap untuk menyerah dan kehilangan segalanya, keajaiban pun terjadi. Regresi. Kini kembali ke masa sebelum semuanya dimulai, tujuannya sudah jelas. \" Kali ini, aku akan hidup hanya demi kebahagiaan dan masa depan keluargaku. Tentu saja... \" Ia akan melenyapkan semua jejak penyihir hitam itu dan membuatnya merasakan neraka terlebih dahulu!",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "3cdf13d4-0b5f-4c4b-a27d-5f113e9c7844",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 39
+    },
+    {
+      "chapter_id": "61f904e9-148d-4c5b-9be6-0d20f2053aae",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "308c8fec-b089-47a5-a413-2851f961c9d6",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "e1044002-3096-4de6-99ed-298e7f26c742",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "3e85fe85-502c-484c-b658-328a255642a0",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "fd28cdba-51a9-4981-a137-d288323bf204",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "d3e1afd8-563c-4851-982d-947fe14bf33b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "68a9d53e-b801-4def-83ab-9f5e971bf17c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "d085d9af-0e5a-4fd9-8f86-efbff064a71e",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "5131cfb9-666b-4a65-b3f8-0a6dcef50bc4",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 23
+    }
+  ]
+}
