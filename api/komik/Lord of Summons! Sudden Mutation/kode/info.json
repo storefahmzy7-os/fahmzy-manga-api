@@ -1,0 +1,82 @@
+{
+  "manga_id": "34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
+  "title": "Lord of Summons! Sudden Mutation",
+  "folder": "Lord of Summons! Sudden Mutation",
+  "cover": "api/komik/Lord of Summons! Sudden Mutation/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "7.5",
+  "description": "Kiamat pun datang. Monster-monster di dalam game menerobos penghalang dimensi dan memulai pembantaian, mendorong peradaban manusia di Planet Biru ke ambang kehancuran. Di saat-saat terakhir kehancuran, waktunya tiba-tiba diputar kembali ke saat game pertama kali muncul. Sekarang dia mendedikasikan dirinya untuk mencari tahu siapa dalang di balik semua ini, melindungi rumahnya, dan mencegah tragedi itu terjadi lagi. Maka, permainan balas dendam pun dimulai, berpacu dengan waktu…",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "7cf82b90-e9e7-4f82-a366-0b4f240ad556",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "aa44da12-e83a-4bd4-8a4a-5781db155bd4",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "d7ca27d0-83f8-455b-946f-d98c51ae21a0",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "17f39f15-1119-45a6-a95a-7c10a277ded1",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "05e4fbbe-ab46-45ba-b467-bb083224a631",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "6264aea4-efb6-465e-8149-eb67f76d7d07",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "55e1e7e2-24ac-4478-8517-a5499e509398",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "2570303e-696e-4b0f-b68a-422767674362",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "3f47a754-7d49-4851-92f0-7d44cab1c190",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "8040fb77-2b93-47b1-8d03-d36c0f5ba9ad",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 15
+    }
+  ]
+}

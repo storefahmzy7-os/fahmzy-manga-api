@@ -1,0 +1,82 @@
+{
+  "manga_id": "c09e113a-bbf8-423a-b1eb-71613049dcd4",
+  "title": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+  "folder": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+  "cover": "api/komik/The Terminally Ill Baby Healer Doesn’t Hide Her Genius/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Ini adalah kehidupan ketigaku. Di kehidupan sebelumnya, aku mencapai puncak sebagai tabib terbaik kekaisaran. Namun aku mati karena dikhianati, lalu terlahir kembali. Dan kembali mati. Aku lelah mengulang kegagalan yang sama. Masalahnya bukan pada kemampuanku, melainkan pada fakta bahwa aku selalu sendirian. Tidak ada satu pun orang yang berdiri di pihakku saat segalanya runtuh. Kali ini, aku terlahir di keluarga yang hancur. Ayahku adalah pendekar terkuat kekaisaran yang terbuang karena penyakit tak tersembuhkan. Seorang pria yang bahkan tidak pernah mencariku. Namun justru itu satu-satunya jalan yang tersisa. Jika aku menyembuhkannya, aku akan mendapatkan perlindungan. Jika aku menyelamatkannya, aku akan punya masa depan. Ini bukan permohonan. Ini kontrak. Aku akan menyembuhkan ayahku. Sebagai gantinya, dia akan menjadi pelindungku. Di kehidupan ketigaku ini, akankah aku akhirnya bisa kembali ke dunia yang seharusnya?",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "90ba89ed-75f0-4b61-83b6-77780b7bcdae",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "2805b708-0ac6-4cf2-9894-c3e5af7f716b",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "7acb161b-8705-473a-be50-bc40d2b8c381",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "17644a83-8b7e-421f-b08a-4dff199ede02",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "ff08130b-b977-4f0c-b86b-9f88b6e751cd",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "dd38beb1-fdb1-4f3c-b53a-215ea2b03e0c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "269c56a5-6163-44a3-b536-33640268797b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "8cc6b6f3-11a3-4fb9-952c-60d2559575d0",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "25460cb0-8cc8-40ad-ae35-9e5b9f1bed07",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "689f8422-364a-4909-a830-c88caacf944a",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 16
+    }
+  ]
+}

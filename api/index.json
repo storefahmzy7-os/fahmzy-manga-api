@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 21,
+  "total_komik": 26,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -169,6 +169,46 @@
       "folder": "The Return of The Disaster Class Hero",
       "cover": "api/komik/The Return of The Disaster Class Hero/Label/cover.jpg",
       "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
+      "title": "The Forgotten Field",
+      "folder": "The Forgotten Field",
+      "cover": "api/komik/The Forgotten Field/Label/cover.webp",
+      "rating": "7.0",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "18bca7dc-f463-40bf-b4fb-75d3d45f315e",
+      "title": "Genius Hitter Hits Fastball",
+      "folder": "Genius Hitter Hits Fastball",
+      "cover": "api/komik/Genius Hitter Hits Fastball/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "c09e113a-bbf8-423a-b1eb-71613049dcd4",
+      "title": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+      "folder": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius",
+      "cover": "api/komik/The Terminally Ill Baby Healer Doesn’t Hide Her Genius/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
+      "title": "Lord of Summons! Sudden Mutation",
+      "folder": "Lord of Summons! Sudden Mutation",
+      "cover": "api/komik/Lord of Summons! Sudden Mutation/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "bbc375cf-0de8-42f6-a889-833d9e872e39",
+      "title": "Unveiling the Emperor’s Secret",
+      "folder": "Unveiling the Emperor’s Secret",
+      "cover": "api/komik/Unveiling the Emperor’s Secret/Label/cover.jpg",
+      "rating": "7.5",
       "total_chapters": 10
     }
   ]

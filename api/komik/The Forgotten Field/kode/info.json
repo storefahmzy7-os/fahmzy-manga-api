@@ -1,0 +1,82 @@
+{
+  "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
+  "title": "The Forgotten Field",
+  "folder": "The Forgotten Field",
+  "cover": "api/komik/The Forgotten Field/Label/cover.webp",
+  "country_id": "KR",
+  "rating": "7.0",
+  "description": "\"Aku berdoa setiap hari agar cinta ini lenyap, agar aku hanya mencintaimu hingga hari ini, dan agar besok cinta ini sudah mati.\" Thalia Roem Grta, sang putri malang yang lahir dari sebuah perselingkuhan. Ia tumbuh dengan jiwa yang terbelah di tengah orang tua yang acuh tak acuh, saudara tiri yang memusuhi, dan para pelayan yang membencinya. Thalia melindungi dirinya dengan mengacungkan duri-durinya kepada siapa pun yang mendekat. Namun, bahkan dia pun menjadi tak berdaya di hadapan satu orang. Dia tak lain adalah Pangeran Timur, Barkas Raedgo Sheerkan. Dipaksa untuk menjadi sempurna sebagai pengikut istana kekaisaran dan pewaris Grand Duke, ia tumbuh dengan sebagian besar emosinya mati rasa di bawah disiplin yang mendekati penyiksaan. Seorang pria yang hidup semata-mata demi kehormatan dan kewajiban keluarganya. Untuk menepati janji yang dibuat kepada mendiang Permaisuri, ia menikahi saudara tiri Thalia, Ayla, dan Thalia, yang tenggelam dalam keputusasaan, perlahan-lahan hancur. Namun, cintanya, yang ditakdirkan untuk mati, menghadapi titik balik yang tak terduga....",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "933a1bfe-1a4d-495f-bc27-6fdd0c20ab88",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "e404741d-7b60-4c79-9590-d8a8a37f85fc",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "be48012d-8339-44d5-99d7-29cffa49a00d",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "64c98d9e-88d5-4fe9-95f4-46108f402704",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "67dd25ec-4dda-417d-ba4d-ba4f88f6ac83",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "15aa5efb-3451-41de-af3b-e3491b0c4795",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "9a57f076-5c9e-4e83-a2f8-af7a809c8035",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "8d5b9ad0-2683-4cf8-bc5e-86f7a9bb4714",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "a9dd0cff-6a82-466c-b33b-798beecc853e",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "7ba30488-a505-4a92-94ba-5edf519d2694",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 15
+    }
+  ]
+}

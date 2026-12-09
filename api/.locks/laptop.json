@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796835811,
+  "updated_at": 1796836414,
   "target_chapters": 10,
-  "total_locked": 82,
+  "total_locked": 77,
   "series": [
-    {
-      "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
-      "folder": "The Forgotten Field"
-    },
-    {
-      "manga_id": "18bca7dc-f463-40bf-b4fb-75d3d45f315e",
-      "folder": "Genius Hitter Hits Fastball"
-    },
-    {
-      "manga_id": "c09e113a-bbf8-423a-b1eb-71613049dcd4",
-      "folder": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius"
-    },
-    {
-      "manga_id": "34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
-      "folder": "Lord of Summons! Sudden Mutation"
-    },
-    {
-      "manga_id": "bbc375cf-0de8-42f6-a889-833d9e872e39",
-      "folder": "Unveiling the Emperor’s Secret"
-    },
     {
       "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
       "folder": "Archmage Restaurant"
