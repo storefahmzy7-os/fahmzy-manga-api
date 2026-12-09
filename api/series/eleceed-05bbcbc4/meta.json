@@ -7,7 +7,7 @@
   "description": "Kaiden Pengguna kemampuan misterius yang bersembunyi di dalam tubuh kucing jalanan Dia kemudian dijemput oleh Jiwoo setelah terluka setelah berkelahi dengan pengguna kemampuan lain Ia memiliki kepribadian yang keras kepala dan suka memerintah Jiwoo anak SMA yang energik dan banyak bicara yang suka kucing Ia sangat baik dan juga tampaknya memiliki kemampuan khusus",
   "cover": "api/img/6bfd5dfe709a3220cd944ea5.jpg",
   "rating": "8.7",
-  "total_chapters": 12,
+  "total_chapters": 100,
   "chapters": [
     {
       "chapter_id": "4bcc90c7-6007-4ab3-8c29-7eec1df0e3bd",
@@ -80,6 +80,534 @@
       "chapter_number": 12,
       "title": "Chapter 12",
       "release_date": "2024-11-28T04:00:26Z"
+    },
+    {
+      "chapter_id": "7d3ec59d-6519-41c1-ae16-af028bc96a1f",
+      "chapter_number": 13,
+      "title": "Chapter 13",
+      "release_date": "2024-11-28T04:00:29Z"
+    },
+    {
+      "chapter_id": "6693ca5c-240e-4f2b-b5cb-3ca509bebd4e",
+      "chapter_number": 14,
+      "title": "Chapter 14",
+      "release_date": "2024-11-28T04:00:33Z"
+    },
+    {
+      "chapter_id": "3d098245-5bb4-47b9-9af2-8b8f655e5a5a",
+      "chapter_number": 15,
+      "title": "Chapter 15",
+      "release_date": "2024-11-28T04:00:36Z"
+    },
+    {
+      "chapter_id": "01fc6a05-d961-4457-aa45-8490c1ca9afd",
+      "chapter_number": 16,
+      "title": "Chapter 16",
+      "release_date": "2024-11-23T13:00:43Z"
+    },
+    {
+      "chapter_id": "e27d2a84-b743-4896-a40c-fed9bb395ca7",
+      "chapter_number": 17,
+      "title": "Chapter 17",
+      "release_date": "2024-11-23T13:01:01Z"
+    },
+    {
+      "chapter_id": "dbed7dd7-c36e-4782-b275-aece930974e2",
+      "chapter_number": 18,
+      "title": "Chapter 18",
+      "release_date": "2024-11-28T04:00:40Z"
+    },
+    {
+      "chapter_id": "1ca4cbe7-2d3a-4d24-b688-177d3ed9d45c",
+      "chapter_number": 19,
+      "title": "Chapter 19",
+      "release_date": "2024-11-23T13:01:59Z"
+    },
+    {
+      "chapter_id": "9771915f-acc6-4e9c-adb5-7e0020e63304",
+      "chapter_number": 20,
+      "title": "Chapter 20",
+      "release_date": "2024-11-28T04:00:43Z"
+    },
+    {
+      "chapter_id": "03574cd5-c966-4635-a701-bd5f315e7a93",
+      "chapter_number": 21,
+      "title": "Chapter 21",
+      "release_date": "2024-11-23T13:03:01Z"
+    },
+    {
+      "chapter_id": "402825b9-657b-4819-b3f2-1df14626d117",
+      "chapter_number": 22,
+      "title": "Chapter 22",
+      "release_date": "2024-11-28T04:00:46Z"
+    },
+    {
+      "chapter_id": "5b078f84-fe5b-4487-a953-e8e1d1921121",
+      "chapter_number": 23,
+      "title": "Chapter 23",
+      "release_date": "2024-11-23T13:03:59Z"
+    },
+    {
+      "chapter_id": "7ef2b5c7-3726-4bea-a0ea-50c5c3d5c30c",
+      "chapter_number": 24,
+      "title": "Chapter 24",
+      "release_date": "2024-11-23T13:04:28Z"
+    },
+    {
+      "chapter_id": "f403f9c7-fde7-4bb4-97c7-a919c1f1319e",
+      "chapter_number": 25,
+      "title": "Chapter 25",
+      "release_date": "2024-11-23T13:04:48Z"
+    },
+    {
+      "chapter_id": "74f7ef1c-7000-4ce9-93c2-cccaf2a605ad",
+      "chapter_number": 26,
+      "title": "Chapter 26",
+      "release_date": "2024-11-23T13:05:13Z"
+    },
+    {
+      "chapter_id": "27a7608f-e195-462d-aa08-831e4e2006c7",
+      "chapter_number": 27,
+      "title": "Chapter 27",
+      "release_date": "2024-11-23T13:05:32Z"
+    },
+    {
+      "chapter_id": "957351cf-b55f-4a4b-973c-7d85a6a2518a",
+      "chapter_number": 28,
+      "title": "Chapter 28",
+      "release_date": "2024-11-23T13:05:59Z"
+    },
+    {
+      "chapter_id": "14accd36-8e33-4ceb-871e-cd8667deedcd",
+      "chapter_number": 29,
+      "title": "Chapter 29",
+      "release_date": "2024-11-23T13:06:32Z"
+    },
+    {
+      "chapter_id": "42ec0fa2-e795-4122-9349-2a4df716b250",
+      "chapter_number": 30,
+      "title": "Chapter 30",
+      "release_date": "2024-11-23T13:06:59Z"
+    },
+    {
+      "chapter_id": "954be56e-28de-40c3-ae34-6ff0959607db",
+      "chapter_number": 31,
+      "title": "Chapter 31",
+      "release_date": "2024-11-23T13:07:28Z"
+    },
+    {
+      "chapter_id": "2634b4ba-3f87-48fd-be30-cedcba7a9c91",
+      "chapter_number": 32,
+      "title": "Chapter 32",
+      "release_date": "2024-11-23T13:08:34Z"
+    },
+    {
+      "chapter_id": "fdc7a9a4-d7d8-48d4-aa56-acbbc2e82ec4",
+      "chapter_number": 33,
+      "title": "Chapter 33",
+      "release_date": "2024-11-23T13:09:03Z"
+    },
+    {
+      "chapter_id": "4246b9e8-df94-4021-9320-9b6414aadf63",
+      "chapter_number": 34,
+      "title": "Chapter 34",
+      "release_date": "2024-11-23T13:09:29Z"
+    },
+    {
+      "chapter_id": "073f0dee-51f3-46f3-8b98-617a2f03d889",
+      "chapter_number": 35,
+      "title": "Chapter 35",
+      "release_date": "2024-11-23T13:09:55Z"
+    },
+    {
+      "chapter_id": "2f489758-b913-43af-8ea8-74560054218f",
+      "chapter_number": 36,
+      "title": "Chapter 36",
+      "release_date": "2024-11-23T13:10:25Z"
+    },
+    {
+      "chapter_id": "1bb1c983-0036-4fe5-b58e-379d9079b5c0",
+      "chapter_number": 37,
+      "title": "Chapter 37",
+      "release_date": "2024-11-23T13:10:42Z"
+    },
+    {
+      "chapter_id": "9b6e761c-939d-4507-98b3-5a3bc9efeb36",
+      "chapter_number": 38,
+      "title": "Chapter 38",
+      "release_date": "2024-11-23T13:11:08Z"
+    },
+    {
+      "chapter_id": "bc322348-3c0e-44f8-a235-6128c7406b2c",
+      "chapter_number": 39,
+      "title": "Chapter 39",
+      "release_date": "2024-11-23T13:11:31Z"
+    },
+    {
+      "chapter_id": "eda06997-d9ad-4b31-a80a-697442de992b",
+      "chapter_number": 40,
+      "title": "Chapter 40",
+      "release_date": "2024-11-28T04:00:49Z"
+    },
+    {
+      "chapter_id": "2707a745-72c8-43e0-8c77-c3e4280b6fcd",
+      "chapter_number": 41,
+      "title": "Chapter 41",
+      "release_date": "2024-11-23T13:12:35Z"
+    },
+    {
+      "chapter_id": "63bd7ed9-e06d-4d13-801b-45990eb5631d",
+      "chapter_number": 42,
+      "title": "Chapter 42",
+      "release_date": "2024-11-23T13:13:01Z"
+    },
+    {
+      "chapter_id": "da65dac0-2a91-4330-b6e3-17530768d62f",
+      "chapter_number": 43,
+      "title": "Chapter 43",
+      "release_date": "2024-11-28T04:00:52Z"
+    },
+    {
+      "chapter_id": "dcfb2fbe-d78d-4a70-9d7a-fbc8357f3a90",
+      "chapter_number": 44,
+      "title": "Chapter 44",
+      "release_date": "2024-11-23T13:13:44Z"
+    },
+    {
+      "chapter_id": "87f4243f-d60d-4292-bb84-39f9ce233cd9",
+      "chapter_number": 45,
+      "title": "Chapter 45",
+      "release_date": "2024-11-23T13:14:13Z"
+    },
+    {
+      "chapter_id": "2c7fa8bf-b64d-482c-b186-30db5641e45b",
+      "chapter_number": 46,
+      "title": "Chapter 46",
+      "release_date": "2024-11-23T13:14:42Z"
+    },
+    {
+      "chapter_id": "377dbceb-124a-498e-bcb1-119437ef5a0b",
+      "chapter_number": 47,
+      "title": "Chapter 47",
+      "release_date": "2024-11-23T13:14:55Z"
+    },
+    {
+      "chapter_id": "21ac7cf4-d4c3-4121-9a13-f5f71b6c8239",
+      "chapter_number": 48,
+      "title": "Chapter 48",
+      "release_date": "2024-11-23T13:15:09Z"
+    },
+    {
+      "chapter_id": "41ff283b-12e1-4328-b30f-e697516bf928",
+      "chapter_number": 49,
+      "title": "Chapter 49",
+      "release_date": "2024-11-23T13:15:39Z"
+    },
+    {
+      "chapter_id": "f4b3d5c9-abff-4b51-9146-6b97a110cb4d",
+      "chapter_number": 50,
+      "title": "Chapter 50",
+      "release_date": "2024-11-23T13:16:09Z"
+    },
+    {
+      "chapter_id": "fb1b943f-8acf-4736-9d2a-64a2bcbc59e7",
+      "chapter_number": 51,
+      "title": "Chapter 51",
+      "release_date": "2024-11-23T13:16:29Z"
+    },
+    {
+      "chapter_id": "58e8a2fa-fab7-4579-8573-234ecfb7044d",
+      "chapter_number": 52,
+      "title": "Chapter 52",
+      "release_date": "2024-11-23T13:16:52Z"
+    },
+    {
+      "chapter_id": "e03359e4-f8b7-41bf-a7fd-bcc40de45e21",
+      "chapter_number": 53,
+      "title": "Chapter 53",
+      "release_date": "2024-11-23T13:17:24Z"
+    },
+    {
+      "chapter_id": "1e7ef10a-f74c-4b68-84a4-aca919c3b2db",
+      "chapter_number": 54,
+      "title": "Chapter 54",
+      "release_date": "2024-11-23T13:18:33Z"
+    },
+    {
+      "chapter_id": "a27ba996-607a-4245-85b0-13747c77877d",
+      "chapter_number": 55,
+      "title": "Chapter 55",
+      "release_date": "2024-11-23T13:19:04Z"
+    },
+    {
+      "chapter_id": "da1141eb-df16-481c-920c-0d50c785bf74",
+      "chapter_number": 56,
+      "title": "Chapter 56",
+      "release_date": "2024-11-23T13:19:32Z"
+    },
+    {
+      "chapter_id": "f73e7cf9-aaa1-449e-a5f4-0abb0f1c3cc6",
+      "chapter_number": 57,
+      "title": "Chapter 57",
+      "release_date": "2024-11-23T13:19:56Z"
+    },
+    {
+      "chapter_id": "ca7e73ed-f4fb-438b-b3d0-e8166b16ef4c",
+      "chapter_number": 58,
+      "title": "Chapter 58",
+      "release_date": "2024-11-23T13:20:18Z"
+    },
+    {
+      "chapter_id": "4666fa9c-e968-48cd-9895-014a553aebea",
+      "chapter_number": 59,
+      "title": "Chapter 59",
+      "release_date": "2024-11-23T13:20:36Z"
+    },
+    {
+      "chapter_id": "25da4823-dcf6-4555-9556-c4efbbfc9409",
+      "chapter_number": 60,
+      "title": "Chapter 60",
+      "release_date": "2024-11-23T13:20:57Z"
+    },
+    {
+      "chapter_id": "d65ca113-477b-4e63-9b0b-0bbe95e82abd",
+      "chapter_number": 61,
+      "title": "Chapter 61",
+      "release_date": "2024-11-28T04:00:59Z"
+    },
+    {
+      "chapter_id": "a25551b1-659d-43ff-ba4e-282d088b59d5",
+      "chapter_number": 62,
+      "title": "Chapter 62",
+      "release_date": "2024-11-28T04:01:01Z"
+    },
+    {
+      "chapter_id": "b565354a-8115-4d7a-838b-89382017cee5",
+      "chapter_number": 63,
+      "title": "Chapter 63",
+      "release_date": "2024-11-23T13:22:34Z"
+    },
+    {
+      "chapter_id": "0eaba4b2-7247-4d38-a00a-681c97eea87d",
+      "chapter_number": 64,
+      "title": "Chapter 64",
+      "release_date": "2024-11-23T13:22:49Z"
+    },
+    {
+      "chapter_id": "73b71078-26d4-46f0-a804-60d083827757",
+      "chapter_number": 65,
+      "title": "Chapter 65",
+      "release_date": "2024-11-23T13:23:17Z"
+    },
+    {
+      "chapter_id": "64bf8b8f-ca06-4407-b4b4-e2e66eb91593",
+      "chapter_number": 66,
+      "title": "Chapter 66",
+      "release_date": "2024-11-23T13:23:35Z"
+    },
+    {
+      "chapter_id": "ca3cfc1b-673b-4cfb-bffd-25f00463d006",
+      "chapter_number": 67,
+      "title": "Chapter 67",
+      "release_date": "2024-11-23T13:24:00Z"
+    },
+    {
+      "chapter_id": "70b0a49b-b1b7-4fb4-829c-3139210d8da4",
+      "chapter_number": 68,
+      "title": "Chapter 68",
+      "release_date": "2024-11-23T13:24:17Z"
+    },
+    {
+      "chapter_id": "1db52dc0-1244-4471-85bb-4bbb3a1f10f2",
+      "chapter_number": 69,
+      "title": "Chapter 69",
+      "release_date": "2024-11-28T04:01:07Z"
+    },
+    {
+      "chapter_id": "6e959eb1-07f5-43e3-8969-47fbd5d88df6",
+      "chapter_number": 70,
+      "title": "Chapter 70",
+      "release_date": "2024-11-23T13:25:22Z"
+    },
+    {
+      "chapter_id": "8d512f76-01cf-4962-99ae-c29efbae2e60",
+      "chapter_number": 71,
+      "title": "Chapter 71",
+      "release_date": "2024-11-23T13:25:47Z"
+    },
+    {
+      "chapter_id": "751ac8fe-2830-4eed-86dd-08abee59dfe8",
+      "chapter_number": 72,
+      "title": "Chapter 72",
+      "release_date": "2024-11-23T13:26:08Z"
+    },
+    {
+      "chapter_id": "a37ff39f-f1e2-4b56-a3ab-a9abfd68727e",
+      "chapter_number": 73,
+      "title": "Chapter 73",
+      "release_date": "2024-11-23T13:26:27Z"
+    },
+    {
+      "chapter_id": "d7fcc790-0562-422d-bd3e-2f3b4572cc3e",
+      "chapter_number": 74,
+      "title": "Chapter 74",
+      "release_date": "2024-11-23T13:26:54Z"
+    },
+    {
+      "chapter_id": "438e7fdf-8587-458c-a122-52150b34d9ca",
+      "chapter_number": 75,
+      "title": "Chapter 75",
+      "release_date": "2024-11-23T13:27:12Z"
+    },
+    {
+      "chapter_id": "5340682f-130e-474f-bc6e-30ab7236246c",
+      "chapter_number": 76,
+      "title": "Chapter 76",
+      "release_date": "2024-11-23T13:27:40Z"
+    },
+    {
+      "chapter_id": "ba55496a-b09c-4f56-a0da-ef86b51ed2fd",
+      "chapter_number": 77,
+      "title": "Chapter 77",
+      "release_date": "2024-11-23T13:28:23Z"
+    },
+    {
+      "chapter_id": "17752219-a319-435a-a02e-5a8d246a71d8",
+      "chapter_number": 78,
+      "title": "Chapter 78",
+      "release_date": "2024-11-23T13:28:48Z"
+    },
+    {
+      "chapter_id": "03781f8d-e468-4bd7-9a64-f95218473784",
+      "chapter_number": 79,
+      "title": "Chapter 79",
+      "release_date": "2024-11-23T13:29:15Z"
+    },
+    {
+      "chapter_id": "684e9e3f-1168-4127-a26d-fb0b422a253a",
+      "chapter_number": 80,
+      "title": "Chapter 80",
+      "release_date": "2024-11-23T13:29:29Z"
+    },
+    {
+      "chapter_id": "34ecd525-b9c2-4aca-90ea-883b7facb41d",
+      "chapter_number": 81,
+      "title": "Chapter 81",
+      "release_date": "2024-11-23T13:29:55Z"
+    },
+    {
+      "chapter_id": "5804245e-9ec3-402a-a6b1-eea627f06c56",
+      "chapter_number": 82,
+      "title": "Chapter 82",
+      "release_date": "2024-11-23T13:30:09Z"
+    },
+    {
+      "chapter_id": "d05a7f2c-ad35-4e49-a71f-fdbe1d8de042",
+      "chapter_number": 83,
+      "title": "Chapter 83",
+      "release_date": "2024-11-23T13:30:18Z"
+    },
+    {
+      "chapter_id": "44c080c4-1bc4-4621-9bbd-2e119c5b332b",
+      "chapter_number": 84,
+      "title": "Chapter 84",
+      "release_date": "2024-11-23T13:30:47Z"
+    },
+    {
+      "chapter_id": "32e7fe6d-e9b3-4491-9a12-e29664ef909a",
+      "chapter_number": 85,
+      "title": "Chapter 85",
+      "release_date": "2024-11-23T13:31:10Z"
+    },
+    {
+      "chapter_id": "11a9b66e-6ccd-4d68-b212-49feed001835",
+      "chapter_number": 86,
+      "title": "Chapter 86",
+      "release_date": "2024-11-28T04:01:10Z"
+    },
+    {
+      "chapter_id": "c91db22c-a28d-4faa-a8d0-e38c82e36e34",
+      "chapter_number": 87,
+      "title": "Chapter 87",
+      "release_date": "2024-11-23T13:32:16Z"
+    },
+    {
+      "chapter_id": "80c6b6e5-e6b1-46ca-b2f9-0c8a1e269af4",
+      "chapter_number": 88,
+      "title": "Chapter 88",
+      "release_date": "2024-11-23T13:32:49Z"
+    },
+    {
+      "chapter_id": "28a5862b-0bde-4d9b-bc10-bc6edb75dd0c",
+      "chapter_number": 89,
+      "title": "Chapter 89",
+      "release_date": "2024-11-23T13:33:21Z"
+    },
+    {
+      "chapter_id": "71cf7f63-00e6-4e08-931b-bb917d697f0c",
+      "chapter_number": 90,
+      "title": "Chapter 90",
+      "release_date": "2024-11-23T13:33:36Z"
+    },
+    {
+      "chapter_id": "02ac5a5a-6486-4f8b-a3a8-61e5c311c078",
+      "chapter_number": 91,
+      "title": "Chapter 91",
+      "release_date": "2024-11-28T04:01:12Z"
+    },
+    {
+      "chapter_id": "e209de6b-75e2-439f-afa7-338d02db0367",
+      "chapter_number": 92,
+      "title": "Chapter 92",
+      "release_date": "2024-11-23T13:34:32Z"
+    },
+    {
+      "chapter_id": "b81a5fa2-0397-4e77-a842-d2acc8526e78",
+      "chapter_number": 93,
+      "title": "Chapter 93",
+      "release_date": "2024-11-23T13:34:50Z"
+    },
+    {
+      "chapter_id": "30bf092d-544c-4469-832c-6d16b2c8b603",
+      "chapter_number": 94,
+      "title": "Chapter 94",
+      "release_date": "2024-11-23T13:35:15Z"
+    },
+    {
+      "chapter_id": "c79ac03b-c63a-4ee4-ac71-7c51823e970e",
+      "chapter_number": 95,
+      "title": "Chapter 95",
+      "release_date": "2024-11-23T13:35:36Z"
+    },
+    {
+      "chapter_id": "fc56a1d4-18bb-4314-9c37-942a6a5777b1",
+      "chapter_number": 96,
+      "title": "Chapter 96",
+      "release_date": "2024-11-23T13:36:06Z"
+    },
+    {
+      "chapter_id": "71cf1d42-edbd-4771-bd11-786e6f4ee457",
+      "chapter_number": 97,
+      "title": "Chapter 97",
+      "release_date": "2024-11-23T13:36:36Z"
+    },
+    {
+      "chapter_id": "479703d1-087d-4f27-932b-9a9fa3a9d504",
+      "chapter_number": 98,
+      "title": "Chapter 98",
+      "release_date": "2024-11-28T04:01:14Z"
+    },
+    {
+      "chapter_id": "457d1f59-c451-4963-aec4-b7edfbbeb621",
+      "chapter_number": 99,
+      "title": "Chapter 99",
+      "release_date": "2024-11-23T13:37:41Z"
+    },
+    {
+      "chapter_id": "4de686fa-1b23-4e66-b906-403c58f8a162",
+      "chapter_number": 100,
+      "title": "Chapter 100",
+      "release_date": "2024-11-23T13:38:35Z"
     }
   ]
 }
