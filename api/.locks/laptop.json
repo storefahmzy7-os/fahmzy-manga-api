@@ -1,0 +1,400 @@
+{
+  "device": "laptop",
+  "updated_at": 1796833830,
+  "target_chapters": 10,
+  "total_locked": 98,
+  "series": [
+    {
+      "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
+      "folder": "Legend Of Heavenly Chaos Demon"
+    },
+    {
+      "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
+      "folder": "The Heavenly Demon Can’t Live A Normal Life"
+    },
+    {
+      "manga_id": "1ab9b3e4-bf99-4a9d-92f6-77570035d7e3",
+      "folder": "I Turn Skills Into Broken Ones With a Single Word"
+    },
+    {
+      "manga_id": "87a629a5-07ad-4ef5-8504-7f46cb15aa31",
+      "folder": "Endless Yearning"
+    },
+    {
+      "manga_id": "9c415bd1-bc00-4b29-9d18-0d5f2f94aa6f",
+      "folder": "Shangri-La Frontier ~ Kusoge Hunter, Kamige ni Idoman to su~"
+    },
+    {
+      "manga_id": "370e56ca-2bc3-49f5-a435-6363866c27fd",
+      "folder": "The Youngest Hides Way Too Much"
+    },
+    {
+      "manga_id": "f8280fcf-a0db-40f1-b7d1-9c0a453e3b42",
+      "folder": "Rainbow Bridge Watchman"
+    },
+    {
+      "manga_id": "68ddf8ef-2d12-4161-a0ba-a556a15d3c6d",
+      "folder": "Brother, Am I Cute"
+    },
+    {
+      "manga_id": "c6082f01-2ce9-4595-bbe1-b4be67843f16",
+      "folder": "The Demon Slayer’s Restaurant"
+    },
+    {
+      "manga_id": "a6053ad2-808c-4690-b4af-62308bd2bbf8",
+      "folder": "The Grand Duke’s New Daughter-in-Law Is a Little Fierce"
+    },
+    {
+      "manga_id": "db8dec25-87f8-4d07-b390-1906a7270a0c",
+      "folder": "Godeokchun’s Food Truck"
+    },
+    {
+      "manga_id": "3f44620b-53ed-41ca-adf7-10b500ffb5e7",
+      "folder": "The Scandal Maker Has Returned"
+    },
+    {
+      "manga_id": "bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+      "folder": "The Academy’s Weapon Replicator"
+    },
+    {
+      "manga_id": "935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+      "folder": "Solo Leveling Ragnarok"
+    },
+    {
+      "manga_id": "fc727dec-d1f5-43e8-a77d-37382f636659",
+      "folder": "The Return of The Disaster Class Hero"
+    },
+    {
+      "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
+      "folder": "The Forgotten Field"
+    },
+    {
+      "manga_id": "18bca7dc-f463-40bf-b4fb-75d3d45f315e",
+      "folder": "Genius Hitter Hits Fastball"
+    },
+    {
+      "manga_id": "c09e113a-bbf8-423a-b1eb-71613049dcd4",
+      "folder": "The Terminally Ill Baby Healer Doesn’t Hide Her Genius"
+    },
+    {
+      "manga_id": "34ffe330-1ce5-4e53-afb0-ebf3d8f15dfc",
+      "folder": "Lord of Summons! Sudden Mutation"
+    },
+    {
+      "manga_id": "bbc375cf-0de8-42f6-a889-833d9e872e39",
+      "folder": "Unveiling the Emperor’s Secret"
+    },
+    {
+      "manga_id": "2117a402-4b65-479b-9e2f-400537016127",
+      "folder": "Archmage Restaurant"
+    },
+    {
+      "manga_id": "a08f8407-1156-4248-8995-93462a1aa01a",
+      "folder": "The Magic Tower's Problem Child"
+    },
+    {
+      "manga_id": "460c343b-a875-4d54-b442-ba79051a824d",
+      "folder": "Infinite Evolution Starting From Zero"
+    },
+    {
+      "manga_id": "a038e647-00f8-43bd-8558-4cd562cbde62",
+      "folder": "Looking for the Villainess’s Contract Husband"
+    },
+    {
+      "manga_id": "f2b5a913-8ea1-4f5b-b37e-a8c4831b1222",
+      "folder": "King Account At The Start"
+    },
+    {
+      "manga_id": "d935454d-982a-48d8-b779-2973061e19ac",
+      "folder": "Reincarnator"
+    },
+    {
+      "manga_id": "db64192e-f547-42cf-b302-b40060870ab1",
+      "folder": "What’s Wrong With Being the Villainess"
+    },
+    {
+      "manga_id": "97b9e807-a363-4bba-a5dd-7ec883c18ab7",
+      "folder": "Underworld Monarch I Am the Abyss"
+    },
+    {
+      "manga_id": "aa01aeec-f55b-4754-9818-6c68ba0015ef",
+      "folder": "Unbeknownst to Me, I am Secretly Dating the Emperor"
+    },
+    {
+      "manga_id": "f2d34a9b-09a1-4be7-b61d-66002a464bc2",
+      "folder": "Tsue to Tsurugi no Wistoria"
+    },
+    {
+      "manga_id": "3a77b638-407c-44ac-a842-3722ce664126",
+      "folder": "The Villain’s Daughter in law is Inherently Powerful"
+    },
+    {
+      "manga_id": "397b201a-9155-4eb8-9c3e-c5438d004446",
+      "folder": "The Baby Raises a Villain"
+    },
+    {
+      "manga_id": "14423a1b-8d7e-41e2-af00-ba0ba655d5f9",
+      "folder": "Regressor Instruction Manual"
+    },
+    {
+      "manga_id": "06f81bef-3156-4781-b0d0-0008d916408d",
+      "folder": "Never Mind the Heir, I’ll Focus On Healing"
+    },
+    {
+      "manga_id": "56fba5b2-6e4c-420c-b687-f1c98994e1df",
+      "folder": "Money Keeps Piling Up No Matter How Much I Spend"
+    },
+    {
+      "manga_id": "4541d8fc-02f6-4fbc-9b85-1fe2348717d0",
+      "folder": "Is It Bad That the Main Character’s a Roleplayer"
+    },
+    {
+      "manga_id": "83bcbeb8-0388-4514-a683-c3e28f879be6",
+      "folder": "I Became The Master Of The Weakest Demon King"
+    },
+    {
+      "manga_id": "fcb01247-83a3-4c75-9418-d68d59f3c047",
+      "folder": "Healing Life Through Camping in Another World"
+    },
+    {
+      "manga_id": "f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
+      "folder": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning"
+    },
+    {
+      "manga_id": "a805d734-0db7-4a63-bfc9-0dedd690eb4d",
+      "folder": "Genius Grandson of the Loan Shark King"
+    },
+    {
+      "manga_id": "ae79b70b-c4fc-4e32-af35-b29e0b1682d0",
+      "folder": "Evolution Begins With A Big Tree"
+    },
+    {
+      "manga_id": "e233554c-dfd2-4052-955f-81c0b9e432ca",
+      "folder": "Even the Absolute Being Is a First-Time Dad"
+    },
+    {
+      "manga_id": "ea32dfb4-08cf-4d21-b470-d2ac6b2219a2",
+      "folder": "Disastrous Necromancer"
+    },
+    {
+      "manga_id": "7d9ed930-ebb4-436e-91e3-5b130cff7b73",
+      "folder": "Chronicle of Runes"
+    },
+    {
+      "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
+      "folder": "Blue Lock"
+    },
+    {
+      "manga_id": "fc4958a5-bc61-4c34-8492-e29a4df8ce3e",
+      "folder": "All My Summons Have SSS-Rank Talents"
+    },
+    {
+      "manga_id": "965b599c-54d5-4f91-820a-750d8f252a04",
+      "folder": "A Bad Person"
+    },
+    {
+      "manga_id": "a3ea51f3-eb48-4e50-9bfb-8adc83fc8588",
+      "folder": "Martial Emperor Beyond Transcendence"
+    },
+    {
+      "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
+      "folder": "The Sword Saint Reincarnated Into A Noble Mage Family"
+    },
+    {
+      "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
+      "folder": "The Regressed Mercenary’s Machinations"
+    },
+    {
+      "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
+      "folder": "Talent Swallowing Magician"
+    },
+    {
+      "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
+      "folder": "Ranker's Return (Remake)"
+    },
+    {
+      "manga_id": "6c767153-d1ed-44e2-8804-0cb32030ff01",
+      "folder": "Return Of The Apocalypse-Class Death Knight"
+    },
+    {
+      "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
+      "folder": "Omniscient Reader’s Viewpoint"
+    },
+    {
+      "manga_id": "7f37b8bb-20a4-4cbc-b21f-0d96365806c7",
+      "folder": "Starting with a Mythic Talent, I Cut Down Gods!"
+    },
+    {
+      "manga_id": "1f6df19c-98c6-4dd6-8cd6-c358d33ddae6",
+      "folder": "The Male Lead I Raised Is Obsessed With Me"
+    },
+    {
+      "manga_id": "f32c876f-ebe6-42fa-8eec-8cb32eecd5b2",
+      "folder": "The Regressor And The Blind Saintess"
+    },
+    {
+      "manga_id": "13050c20-70b3-4daa-b430-50919611f87b",
+      "folder": "Riches Can’t Buy Loyalty"
+    },
+    {
+      "manga_id": "6915ddaf-380a-47d8-aa8a-c48ba8778db5",
+      "folder": "Juvenile Prison"
+    },
+    {
+      "manga_id": "52d488d1-81be-4e16-8ebc-286843e9e1b4",
+      "folder": "Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster"
+    },
+    {
+      "manga_id": "846aad8a-6101-4ad7-8589-05b46afa9066",
+      "folder": "The Genius Who Sees Through the World"
+    },
+    {
+      "manga_id": "6c60bd94-a37f-4cd2-bc2a-b6073c16fac1",
+      "folder": "My Gift LVL 9999 Unlimited Gacha"
+    },
+    {
+      "manga_id": "1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+      "folder": "Return Of The Mount Hua Sect"
+    },
+    {
+      "manga_id": "84544ef7-d906-44af-9019-f3d08c7028b8",
+      "folder": "I’m Being Misunderstood as a Soccer Genius"
+    },
+    {
+      "manga_id": "dd8ac0a4-b6ec-4f46-842c-98871ea3dc43",
+      "folder": "Infinite Mage"
+    },
+    {
+      "manga_id": "906b7e73-e438-44b7-9f77-ba6bb0188d88",
+      "folder": "Regressing As The Reincarnated Bastard Of The Sword Clan"
+    },
+    {
+      "manga_id": "2bae604f-a7da-41a1-9fca-588d699b5507",
+      "folder": "I Became The First Prince"
+    },
+    {
+      "manga_id": "35b9527f-ac8e-4a75-a8ee-eda62cb7a315",
+      "folder": "I Became a Sales Prodigy"
+    },
+    {
+      "manga_id": "60371b6a-0993-4f09-a201-42a0fe490697",
+      "folder": "The Rebirth of the Hero’s Party’s Archmage"
+    },
+    {
+      "manga_id": "059096f7-2a22-4d73-b16b-2df4ab5209a7",
+      "folder": "High School Musical Genius Is Paganini Reincarnated"
+    },
+    {
+      "manga_id": "cb0eb5a8-9984-4eb8-84f1-5fb92438227a",
+      "folder": "Purely Delinquent"
+    },
+    {
+      "manga_id": "98874376-1c95-40ef-bfa0-3e46c8fc61f5",
+      "folder": "Emperor Of Solo Play"
+    },
+    {
+      "manga_id": "e4c56a73-cba6-4686-bc3c-00e472e7846e",
+      "folder": "Star Ginseng Store"
+    },
+    {
+      "manga_id": "db0d7504-5e1f-4159-8966-84dfa07fb08f",
+      "folder": "The Crazy Villain Regains His Sanity"
+    },
+    {
+      "manga_id": "693c1ad3-156b-4cfa-9d6e-464f2f24d47f",
+      "folder": "Dangerous Newlyweds"
+    },
+    {
+      "manga_id": "c4e67c3c-f7ce-4c4b-b0e0-5ef21d524daa",
+      "folder": "The Long Way of the Warrior"
+    },
+    {
+      "manga_id": "ae79b0d9-8af2-458d-a313-0849cb4f1c54",
+      "folder": "A Veteran Player Is Needed In The Apocalypse"
+    },
+    {
+      "manga_id": "760cf270-e37a-4ab8-9273-7430e716539d",
+      "folder": "Genius Martial Arts Trainer"
+    },
+    {
+      "manga_id": "49a10b64-3e62-4c8d-817a-d6d0be026371",
+      "folder": "10,000-Fold Amplification All My Skills Are Forbidden Spells"
+    },
+    {
+      "manga_id": "710b1878-9e42-4d18-a523-c6e690a98426",
+      "folder": "The Little Sprout Who Bloomed in the Villainous Duke’s Family"
+    },
+    {
+      "manga_id": "814ce2df-519f-4d64-b8a1-f106f2d9106a",
+      "folder": "The Supreme Demon Swordmaster"
+    },
+    {
+      "manga_id": "c3a139bc-1391-4c90-8332-95be32f6ce47",
+      "folder": "Fight Delivery"
+    },
+    {
+      "manga_id": "cfbfa453-75b2-42dc-9ac2-34aeeb1b750f",
+      "folder": "Player"
+    },
+    {
+      "manga_id": "ff05bc4d-73b0-42be-b547-325452d01860",
+      "folder": "The Man"
+    },
+    {
+      "manga_id": "f3f71d2d-828a-4a82-ae42-0b43f204b57b",
+      "folder": "The Genius Midfielder’s Pass Is Special"
+    },
+    {
+      "manga_id": "9fdec403-8aef-4ae6-b7cd-7dca57d8ffe7",
+      "folder": "The Genius Decided to Live an Ordinary Life"
+    },
+    {
+      "manga_id": "a40ebf11-4a48-4efb-9583-77b57f9d375a",
+      "folder": "The Chairman Who Just Wants to Slack Off"
+    },
+    {
+      "manga_id": "f74fe88a-5228-4f13-bf7d-4168d0c37a83",
+      "folder": "My Wife Waited for Me in the Wheat Field"
+    },
+    {
+      "manga_id": "771ac688-4e0a-4e4e-9c6c-7be5029239b1",
+      "folder": "Manager Kim"
+    },
+    {
+      "manga_id": "6073d705-cd8b-4b71-a806-7c6ce6501ed3",
+      "folder": "Legend of Star General"
+    },
+    {
+      "manga_id": "7c1e4fe1-654c-40b5-826a-76cae981fad5",
+      "folder": "Home Plate Villain"
+    },
+    {
+      "manga_id": "5fd19e31-f258-41d3-90bd-b91d96b0353f",
+      "folder": "The Black-Haired American Grand Marshal"
+    },
+    {
+      "manga_id": "db6ffd58-4485-44cd-a9af-587fc7840f94",
+      "folder": "Becoming a Legendary Ace Employee"
+    },
+    {
+      "manga_id": "943af057-0f0d-4fcc-8d04-aa5988db65a2",
+      "folder": "The World's Greatest Jegal Academy"
+    },
+    {
+      "manga_id": "2f7d8e13-c8f7-4a5f-a86f-186fbfa8a861",
+      "folder": "Sword God's Livestream"
+    },
+    {
+      "manga_id": "5d56add0-399a-47f6-ba93-12af1d53accf",
+      "folder": "Mount Hua Sect’s Genius Phantom Swordsman"
+    },
+    {
+      "manga_id": "a0ebc4cb-b9c5-4b71-a1c9-41193d2d67be",
+      "folder": "Murim’s Debt King"
+    },
+    {
+      "manga_id": "7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
+      "folder": "Surviving As A Genius On Borrowed Time"
+    }
+  ]
+}
