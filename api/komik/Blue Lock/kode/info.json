@@ -1,0 +1,82 @@
+{
+  "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
+  "title": "Blue Lock",
+  "folder": "Blue Lock",
+  "cover": "api/komik/Blue Lock/Label/cover.jpg",
+  "country_id": "JP",
+  "rating": "9.5",
+  "description": "Cerita berawal dari persatuan sepak bola jepang yang memulai sebuah program pencarian bakat pemain sepak bola SMA yang mulai berlatih untuk piala dunia 2022 Isagi Youichi seorang pemain penyerang mendapatkan undangan untuk program ini setelah kekalahan timnya dan tidak melaju ke tingkat nasional Pelatih program ini adalah Jinpachi yang mempunyai keinginan menghancurkan sepak bola pecundang jepang dengan memperkenalkan jenis pelatihan baru mengisolasi 300 striker muda di dalam penjara yang disebut Blue Lock dan melatih mereka dengan keras untuk menciptakan stiker egois terhebat di dunia",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "50babe6a-4e43-4b95-b987-e6e5d142760b",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 79
+    },
+    {
+      "chapter_id": "7ed134c6-5b5a-4a55-a755-f2cb55029fea",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 76
+    },
+    {
+      "chapter_id": "3675018a-1756-4748-8fdc-78021f738517",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "3ff40628-0f39-4d91-b344-6ecab8522f9f",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "c7e5eb7a-85ea-496f-bb21-bd2dcfcdadde",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "889183bd-de95-4d40-a7ae-f802dad4923e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "cc27eedc-9ddc-4982-a151-13bc60599588",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "f2251d75-f850-405a-b045-fb4f1dec9baf",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "05fd8aa0-cdd8-47f3-8dbb-80d5c56deb93",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "b7a4546d-9ac5-4e77-877e-3c974411cd7a",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 23
+    }
+  ]
+}

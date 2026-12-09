@@ -1,0 +1,82 @@
+{
+  "manga_id": "7d9ed930-ebb4-436e-91e3-5b130cff7b73",
+  "title": "Chronicle of Runes",
+  "folder": "Chronicle of Runes",
+  "cover": "api/komik/Chronicle of Runes/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Di dunia dimana runecraft muncul, ban terlahir dengan rune asura, rune yang paling terkutuk dalam sejarah, dikatakan hanya akan membawa kehancuran. Saat seorang penyihir yang mendambakan kekuatan menyerangnya, ban kehilangan segalanya dan disegel di dalam subspace, terputus dari dunia luar. Tenggelam dalam keputusasaan namun didorong oleh kemarahan yang tak terpadamkan, dia menolak untuk mati. Selama 999 tahun, dia mengasah pisau pembalasannya. Akhirnya, dia membuka kekuatan sejati Rune Asura, merobek penjaranya, dan kembali ke dunia, membawa kehancuran bersamanya.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "c967c2ef-c24a-466c-919a-f6435efbd39b",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 65
+    },
+    {
+      "chapter_id": "8a18136f-da95-472a-a9d3-1d7b0a587926",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "b3d8e715-5408-4a26-8723-fcd6dc4d5838",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "973a4327-67e1-4cfd-adbb-2f5bf0d7be69",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "75958b61-df56-4354-9de5-f04e2de1a54d",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "99356d24-b5a2-4c90-8c5c-b2fc69fea241",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "5769e7b6-5058-4c11-a326-b094cab917d3",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "cba5a381-2b2b-40e6-b487-07cd81f960cd",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "98e94d3b-7b19-4416-8012-ae010229e451",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "2a26868f-2406-42c1-91d2-419d1c478aaf",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 23
+    }
+  ]
+}

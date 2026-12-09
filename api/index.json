@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 46,
+  "total_komik": 51,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -368,6 +368,46 @@
       "title": "Genius Grandson of the Loan Shark King",
       "folder": "Genius Grandson of the Loan Shark King",
       "cover": "api/komik/Genius Grandson of the Loan Shark King/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "ae79b70b-c4fc-4e32-af35-b29e0b1682d0",
+      "title": "Evolution Begins With A Big Tree",
+      "folder": "Evolution Begins With A Big Tree",
+      "cover": "api/komik/Evolution Begins With A Big Tree/Label/cover.png",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "e233554c-dfd2-4052-955f-81c0b9e432ca",
+      "title": "Even the Absolute Being Is a First-Time Dad",
+      "folder": "Even the Absolute Being Is a First-Time Dad",
+      "cover": "api/komik/Even the Absolute Being Is a First-Time Dad/Label/cover.png",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "ea32dfb4-08cf-4d21-b470-d2ac6b2219a2",
+      "title": "Disastrous Necromancer",
+      "folder": "Disastrous Necromancer",
+      "cover": "api/komik/Disastrous Necromancer/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "7d9ed930-ebb4-436e-91e3-5b130cff7b73",
+      "title": "Chronicle of Runes",
+      "folder": "Chronicle of Runes",
+      "cover": "api/komik/Chronicle of Runes/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
+      "title": "Blue Lock",
+      "folder": "Blue Lock",
+      "cover": "api/komik/Blue Lock/Label/cover.jpg",
       "rating": "9.5",
       "total_chapters": 10
     }

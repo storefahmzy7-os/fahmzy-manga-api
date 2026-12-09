@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796840116,
+  "updated_at": 1796840939,
   "target_chapters": 10,
-  "total_locked": 57,
+  "total_locked": 52,
   "series": [
-    {
-      "manga_id": "ae79b70b-c4fc-4e32-af35-b29e0b1682d0",
-      "folder": "Evolution Begins With A Big Tree"
-    },
-    {
-      "manga_id": "e233554c-dfd2-4052-955f-81c0b9e432ca",
-      "folder": "Even the Absolute Being Is a First-Time Dad"
-    },
-    {
-      "manga_id": "ea32dfb4-08cf-4d21-b470-d2ac6b2219a2",
-      "folder": "Disastrous Necromancer"
-    },
-    {
-      "manga_id": "7d9ed930-ebb4-436e-91e3-5b130cff7b73",
-      "folder": "Chronicle of Runes"
-    },
-    {
-      "manga_id": "cd36aacc-23a5-4900-a362-841647151da7",
-      "folder": "Blue Lock"
-    },
     {
       "manga_id": "fc4958a5-bc61-4c34-8492-e29a4df8ce3e",
       "folder": "All My Summons Have SSS-Rank Talents"
