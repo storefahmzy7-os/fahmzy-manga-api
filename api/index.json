@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 51,
+  "total_komik": 56,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -409,6 +409,46 @@
       "folder": "Blue Lock",
       "cover": "api/komik/Blue Lock/Label/cover.jpg",
       "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "fc4958a5-bc61-4c34-8492-e29a4df8ce3e",
+      "title": "All My Summons Have SSS-Rank Talents",
+      "folder": "All My Summons Have SSS-Rank Talents",
+      "cover": "api/komik/All My Summons Have SSS-Rank Talents/Label/cover.jpg",
+      "rating": "7.5",
+      "total_chapters": 5
+    },
+    {
+      "manga_id": "965b599c-54d5-4f91-820a-750d8f252a04",
+      "title": "A Bad Person",
+      "folder": "A Bad Person",
+      "cover": "api/komik/A Bad Person/Label/cover.webp",
+      "rating": "9.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "a3ea51f3-eb48-4e50-9bfb-8adc83fc8588",
+      "title": "Martial Emperor Beyond Transcendence",
+      "folder": "Martial Emperor Beyond Transcendence",
+      "cover": "api/komik/Martial Emperor Beyond Transcendence/Label/cover.jpg",
+      "rating": "8.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
+      "title": "The Sword Saint Reincarnated Into A Noble Mage Family",
+      "folder": "The Sword Saint Reincarnated Into A Noble Mage Family",
+      "cover": "api/komik/The Sword Saint Reincarnated Into A Noble Mage Family/Label/cover.jpg",
+      "rating": "8.5",
+      "total_chapters": 10
+    },
+    {
+      "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
+      "title": "The Regressed Mercenary’s Machinations",
+      "folder": "The Regressed Mercenary’s Machinations",
+      "cover": "api/komik/The Regressed Mercenary’s Machinations/Label/cover.jpg",
+      "rating": "9.7",
       "total_chapters": 10
     }
   ]

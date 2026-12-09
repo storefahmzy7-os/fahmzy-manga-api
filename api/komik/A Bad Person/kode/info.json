@@ -1,0 +1,82 @@
+{
+  "manga_id": "965b599c-54d5-4f91-820a-750d8f252a04",
+  "title": "A Bad Person",
+  "folder": "A Bad Person",
+  "cover": "api/komik/A Bad Person/Label/cover.webp",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Seorang pria baik yang telah berusaha untuk membuat dirinya menjadi tipe pria ideal naksirnya selama sepuluh tahun Tetapi Suatu hari dia mengatakan bahwa dia menyukai anak lakilaki nakal Mulai hari ini dan seterusnya aku akan terlahir kembali sebagai anak nakal",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "f35a8b52-fa5b-4935-804c-aa6bf0eb79b1",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 71
+    },
+    {
+      "chapter_id": "322dab5b-fcb5-4d05-a087-e9217246b3ed",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "540f3249-e28e-454b-a53b-5418a6add725",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "cafad467-8095-40fb-ada6-8f6040f9e5fd",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "0d70dd3a-a774-4309-9685-6559e602e093",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "dda2872f-e4c9-48b7-b0d0-b091390dc8c6",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "e60c3623-19ee-44fc-95bb-294d1802330b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "5cebb0a0-1e38-4cde-8069-a2fc11dd15ca",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "db2acf23-c098-4e71-8f44-db70f8496cec",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "5c3932ca-a13b-440a-b682-abae6a24051c",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 21
+    }
+  ]
+}

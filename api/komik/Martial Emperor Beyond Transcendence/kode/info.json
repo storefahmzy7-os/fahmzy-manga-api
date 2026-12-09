@@ -1,0 +1,82 @@
+{
+  "manga_id": "a3ea51f3-eb48-4e50-9bfb-8adc83fc8588",
+  "title": "Martial Emperor Beyond Transcendence",
+  "folder": "Martial Emperor Beyond Transcendence",
+  "cover": "api/komik/Martial Emperor Beyond Transcendence/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Dunia seni bela diri tempat peperangan telah sirna. Namun, kedamaian pun menuntut tumbalnya sendiri. Di era di mana nasib suatu perguruan bergantung pada hasil sebuah duel, klan-klan bergengsi diam-diam memperdagangkan \"alat latihan hidup\" manusia yang dipaksa menguasai ilmu bela diri milik lawan mereka.&#x20; Dibesarkan semata-mata demi meraih kemenangan, mereka akan dibuang tanpa jejak begitu kegunaannya berakhir. Kini, pembalasan dendam dari mereka yang telah dibuang pun dimulai.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "e9f77e85-c3d0-4093-8337-80bfadf4ecff",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 39
+    },
+    {
+      "chapter_id": "988d6220-537a-4e9b-837f-9125a3943b00",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "85fa7e71-4e39-4942-a7be-f7d371e855ec",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "5c2dd5d5-54c1-4f0c-bb10-c3f947164bc5",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "badf3bdd-60a3-4c00-bc11-0f526beae8bb",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "0f4cd090-3812-45cf-b42f-17c8f996c190",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "620bc804-86d4-438c-a956-476396fb019f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "d3d6a512-aee5-4d9a-9517-53e77531960c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "3dd945c7-7583-46de-8c6e-0ad1219e9b70",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "99c4ff33-5f69-446a-aa5c-ee7b5b080bfa",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 29
+    }
+  ]
+}

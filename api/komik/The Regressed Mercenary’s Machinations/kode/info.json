@@ -1,0 +1,82 @@
+{
+  "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
+  "title": "The Regressed Mercenary’s Machinations",
+  "folder": "The Regressed Mercenary’s Machinations",
+  "cover": "api/komik/The Regressed Mercenary’s Machinations/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.7",
+  "description": "Ghislain Perdium sang Mercenary King dan salah satu orang terkuat di benua memulai perang untuk membalaskan dendam keluarganya Rencana balas dendamnya berjalan dengan lancar sampai dia dihabisi oleh Idun yang tidak disangkasangka malah muncul Ghislain mengira bahwa dia sudah mati namun kembali bangun sebagai dirinya yang masih muda sebelum keluarganya runtuh Dengan kesempatan kedua ini dia memutuskan untuk memperbaiki semua kepingan puzzle yang salah dan menghindari kesalahankesalahan di kehidupan sebelumnya",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "835d97b7-520b-4332-a885-0a9a3c732936",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "c7a137ec-dc16-4a93-aadc-bbaaa98ea7a3",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "b0ec81e8-d3eb-45d9-8844-bcc255d5ea29",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "33ecff1a-8321-4907-ab6d-816f4ee3ffcb",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "ecda841c-d971-49c1-a0b3-8062093e0f29",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "a5d9eefa-cb6d-4ecd-98f4-87461b40053d",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "9b7e1bec-429e-4989-9c32-72ee78d010fe",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "96151408-e882-4ccd-99b3-36fc80093ab9",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "76082bd1-eded-4b43-b349-490be1ea277f",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "2b8db211-7b86-4e36-a9cd-38e5c9b909be",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 20
+    }
+  ]
+}

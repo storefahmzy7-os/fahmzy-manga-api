@@ -1,0 +1,47 @@
+{
+  "manga_id": "fc4958a5-bc61-4c34-8492-e29a4df8ce3e",
+  "title": "All My Summons Have SSS-Rank Talents",
+  "folder": "All My Summons Have SSS-Rank Talents",
+  "cover": "api/komik/All My Summons Have SSS-Rank Talents/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "7.5",
+  "description": "Seratus tahun yang lalu, dunia mengalami transformasi besar-besaran yang membawa umat manusia memasuki Era Kebangkitan Kelas. Chen Lin terbangun sebagai seorang Summoner (Pemanggil), namun makhluk yang ia panggil justru tampak sebagai seekor hewan yang baru lahir dan tidak berdaya. Hal ini membuatnya menjadi bahan tertawaan orang-orang di sekitarnya. Akan tetapi, tidak ada seorang pun yang tahu bahwa setiap makhluk yang ia panggil memiliki bakat luar biasa dengan peringkat SSS! Makhluk-makhluk tersebut tidak hanya mampu tumbuh dengan kecepatan yang mencengangkan, tetapi juga bisa berubah menjadi zirah tempur dan menyatu dengannya, sehingga mereka dapat bertarung sebagai satu kesatuan! Dengan makhluk-makhluk panggilannya yang berevolusi dengan sangat cepat, Chen Lin memulai perjalanan yang tak terbendung—menghancurkan setiap musuh yang menghalangi jalannya dan menaklukkan berbagai dunia yang tak terhitung jumlahnya!",
+  "total_chapters": 5,
+  "chapters": [
+    {
+      "chapter_id": "054b94a9-b83d-46db-8995-934763f9c06e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "309ed4c4-5108-4acf-b095-59a8724724e0",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "491f9782-a70f-4c08-af0d-6b1a0c87603f",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "5b585672-b799-4039-961b-8cb89b213d1c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "4a9a7a41-35e6-4c54-b613-8e9f4afb4a45",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 18
+    }
+  ]
+}

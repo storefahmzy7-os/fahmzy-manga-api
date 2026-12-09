@@ -1,29 +1,9 @@
 {
   "device": "laptop",
-  "updated_at": 1796840939,
+  "updated_at": 1796841908,
   "target_chapters": 10,
-  "total_locked": 52,
+  "total_locked": 47,
   "series": [
-    {
-      "manga_id": "fc4958a5-bc61-4c34-8492-e29a4df8ce3e",
-      "folder": "All My Summons Have SSS-Rank Talents"
-    },
-    {
-      "manga_id": "965b599c-54d5-4f91-820a-750d8f252a04",
-      "folder": "A Bad Person"
-    },
-    {
-      "manga_id": "a3ea51f3-eb48-4e50-9bfb-8adc83fc8588",
-      "folder": "Martial Emperor Beyond Transcendence"
-    },
-    {
-      "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
-      "folder": "The Sword Saint Reincarnated Into A Noble Mage Family"
-    },
-    {
-      "manga_id": "eefbdd4d-a794-43da-9725-180c98114d40",
-      "folder": "The Regressed Mercenary’s Machinations"
-    },
     {
       "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
       "folder": "Talent Swallowing Magician"

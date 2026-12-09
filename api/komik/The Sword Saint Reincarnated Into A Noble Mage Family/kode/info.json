@@ -1,0 +1,82 @@
+{
+  "manga_id": "ebd4fce3-09c3-4fa0-9673-fe9d121f084e",
+  "title": "The Sword Saint Reincarnated Into A Noble Mage Family",
+  "folder": "The Sword Saint Reincarnated Into A Noble Mage Family",
+  "cover": "api/komik/The Sword Saint Reincarnated Into A Noble Mage Family/Label/cover.jpg",
+  "country_id": "JP",
+  "rating": "8.5",
+  "description": "Dalam kehidupan sebelumnya, sang protagonis dipuja sebagai \"Sword Saint\". Puncak absolut ilmu pedang yang mencapai ketinggian tertinggi dalam kemampuan bela diri. Setelah kematiannya, ia bereinkarnasi ke dunia baru sebagai bayi yang baru lahir dari keluarga bangsawan terkemuka dan terkenal karena penguasaan sihirnya yang mutlak. Di dunia ini, sihir dianggap sebagai bentuk kekuatan tertinggi, sementara pertarungan fisik dan ilmu pedang dipandang rendah sebagai seni yang inferior. Meskipun dibesarkan dalam lingkungan yang mengharapkannya untuk unggul murni dalam sihir, ia mempertahankan ingatan dan penguasaan dari kehidupan masa lalunya.&#x20; Berbekal keterampilan tak tertandingi dari pendekar pedang terhebat dan menggabungkannya dengan mekanisme sihir yang halus, ia memulai perjalanan untuk menempa jalan baru—membuktikan kepada dunia yang terobsesi dengan sihir bahwa pedang paling tajam, yang dipegang oleh seorang master sejati, tetap tak tersentuh.",
+  "total_chapters": 10,
+  "chapters": [
+    {
+      "chapter_id": "bb6c42dc-7379-4c02-bf7d-f6cb7b7ec05b",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "e4462260-41a5-4e37-b308-cbfa1e4ea384",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "358251b4-be86-4744-a9a5-35bc1cdb6b5b",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "4e2104f5-b483-4561-a667-5006354cac90",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "168e796e-4d21-4f17-aed8-da09b1e9cd2a",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "c577f8a9-daf4-49e2-a94f-498e5f69e403",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "1c81703e-b8a3-4c51-82e2-a279910bce87",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "f45f0c58-7294-411c-8572-42eb68c66372",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "e69a4b5f-a7bc-4886-9a81-b9700e7398d5",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "f79cceef-047c-48fd-a30a-26d3ea684ba4",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "total_pages": 18
+    }
+  ]
+}
