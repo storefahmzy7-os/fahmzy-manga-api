@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 3,
+  "total_komik": 4,
   "komik": [
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
@@ -25,6 +25,14 @@
       "folder": "Eleceed",
       "cover": "api/komik/Eleceed/Label/cover.jpg",
       "rating": "8.7",
+      "total_chapters": 100
+    },
+    {
+      "manga_id": "703f6c7a-ad78-4d50-b5cc-c768c0a12fdb",
+      "title": "Revenge Of The Iron-Blooded Sword Hound",
+      "folder": "Revenge Of The Iron-Blooded Sword Hound",
+      "cover": "api/komik/Revenge Of The Iron-Blooded Sword Hound/Label/cover.jpg",
+      "rating": "9.7",
       "total_chapters": 100
     }
   ]
