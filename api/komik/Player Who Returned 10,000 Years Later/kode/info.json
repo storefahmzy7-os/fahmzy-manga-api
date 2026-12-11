@@ -1,0 +1,92 @@
+{
+  "manga_id": "d15c374a-4b0a-496b-81a3-359980acd081",
+  "title": "Player Who Returned 10,000 Years Later",
+  "folder": "Player Who Returned 10,000 Years Later",
+  "cover": "api/komik/Player Who Returned 10,000 Years Later/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.8",
+  "description": "Dari Studio yang sama Dengan Damn Reincarnation Suatu Hari Ia Mendapati Dirinya Terjebak di dalam Neraka Namun Dia memiliki Tekad yang kuat Dan Kekuatan yang Kuat pula Setelah 9999 tahun Berlalu Ia telah Menyerap Jutaan Demon Dalam Dirinya dan Menjadi Penguasa neraka Mengalahkan Para Monarch yang ada Di nereka Kenapa Anda ingin Kembali Yang mulia bukankah anda sudah punya Segalanya di sini Ucap Salah satu Monarch Apa yang aku punya di sini Tidak ada yang bisa dimakan tidak ada yang bisa dinikmati Sudah Kuputuskan Aku akan Kembali Ke bumi",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "e6410ecb-37d6-4a46-862b-b6559bf90a71",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "b99437b6-5181-4537-8dc4-ac6fb09e8aae",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "e5e28b59-4fde-47f0-bc2d-d7ae72c4b6c3",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "e1e46f10-dacb-468b-9884-727aebb0b983",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "355506e6-dbe8-49d3-a59c-70904d9e4377",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "ff83c584-8ce7-49ed-8ee7-cadc13910f14",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "fd3a255e-0f2e-49e0-b731-31572d8d4f10",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "457a22fa-f244-4df3-9f97-2c42cc1075b1",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "f47f76ab-823e-4a66-9ab9-63fb5114498a",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "51a3cbed-dd58-4357-82a1-4f28c4bd1062",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 9
+    }
+  ]
+}
