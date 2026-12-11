@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 71,
+  "total_komik": 72,
   "komik": [
+    {
+      "manga_id": "8151dfdd-781c-4fb9-9de5-10375da61b01",
+      "title": "Tougen Anki",
+      "folder": "Tougen Anki",
+      "cover": "api/komik/Tougen Anki/Label/cover.jpg",
+      "country_id": "JP",
+      "rating": "7.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "8a049260-17f3-41a4-b7a6-9168084a5ed5",
       "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
