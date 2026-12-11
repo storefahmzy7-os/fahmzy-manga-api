@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 76,
+  "total_komik": 77,
   "komik": [
+    {
+      "manga_id": "5c612573-fe38-42df-8618-dc3de1c9d04a",
+      "title": "Solo Leveling",
+      "folder": "Solo Leveling",
+      "cover": "api/komik/Solo Leveling/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.9",
+      "total_chapters": 12
+    },
     {
       "manga_id": "eda86a93-42fc-4442-a672-da8f1c2f5624",
       "title": "Shinigami Ranking",
