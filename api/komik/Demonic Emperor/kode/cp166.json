@@ -1,0 +1,19 @@
+{
+  "chapter_id": "9edc1ef6-d48e-499b-a8eb-c1b5e23050dd",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+  "komik": "Demonic Emperor",
+  "folder_chapter": "cp166",
+  "chapter_number": 166,
+  "label": "Chapter 166",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Demonic Emperor/Chapter/cp166/001.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/002.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/003.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/004.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/005.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/006.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/007.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp166/008.jpg"
+  ]
+}
