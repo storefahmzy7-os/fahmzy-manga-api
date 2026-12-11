@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 85,
+  "total_komik": 86,
   "komik": [
+    {
+      "manga_id": "977f5c96-a759-454f-9859-ebf63067a100",
+      "title": "Solo Farming In The Tower",
+      "folder": "Solo Farming In The Tower",
+      "cover": "api/komik/Solo Farming In The Tower/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 12
+    },
     {
       "manga_id": "5aa6a55c-6b3b-4786-bf09-ec5a20f17dcb",
       "title": "The Apex of Dragon Mastery",
