@@ -390,7 +390,8 @@
       "folder": "The Return of The Disaster Class Hero",
       "cover": "api/komik/The Return of The Disaster Class Hero/Label/cover.jpg",
       "rating": "9.5",
-      "total_chapters": 10
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "fb324635-d138-451e-8e24-8feca0bb6380",
