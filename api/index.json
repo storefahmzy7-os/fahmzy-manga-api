@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 83,
+  "total_komik": 84,
   "komik": [
+    {
+      "manga_id": "baa5ae7c-2722-4a0d-ab9b-3e9f248c3a8c",
+      "title": "The End Has Come",
+      "folder": "The End Has Come",
+      "cover": "api/komik/The End Has Come/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "2b614e49-fbc3-49a7-b9c0-0c35fc4caa07",
       "title": "A Regressor’s Tale of Cultivation",
