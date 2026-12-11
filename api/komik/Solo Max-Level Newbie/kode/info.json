@@ -7,5 +7,14 @@
   "rating": "8.8",
   "description": "Jinhyuk, satu-satunya pemain game \\[MENARA UJIAN] yang menyelesaikan sampai akhir meski popularitas game telah menurun. Hingga suatu hari \\[MENARA UJIAN] menjadi kenyataan, Jinhyuk harus menyelesaikannya dengan segala elemen yang ia ketahui tentang game ini!!",
   "total_chapters": 12,
-  "chapters": []
+  "chapters": [
+    {
+      "chapter_id": "61666603-79b3-48c8-a71b-c43292ccb7dd",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
+      "label_image": "",
+      "total_pages": 32
+    }
+  ]
 }
