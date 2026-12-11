@@ -1,0 +1,100 @@
+{
+  "manga_id": "0f1b13dd-f1cb-48a4-93c5-b541207d5cb3",
+  "title": "The Knight King Who Returned With A God",
+  "folder": "The Knight King Who Returned With A God",
+  "cover": "api/komik/The Knight King Who Returned With A God/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Aku kembali ke Bumi setelah berburu Demon selama 300 tahun di dunia lain Tetapi aku tidak kembali sendirian",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "f5c1c428-a4a0-431a-968e-d3e626c5d3c4",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "e1a2fe12-9e62-42a6-beef-dfaa7a827492",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "41fc9d31-579c-45f6-a389-94d5a56f1c28",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "f113c893-0ffc-4a74-89ab-f52277c62ff9",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "62ba004a-8ebf-4c73-8e9d-3e2117902037",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "c2cac8e8-2e01-4cd1-bb9c-fb9afbf92f45",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "18de446e-b5f4-437a-aa9f-adbde2232d63",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "65c332a8-7101-4de3-864a-048244260abf",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "c7ef0ef7-b1bd-4fc4-9b33-2fadcbbcccf0",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "fb7a23a6-34c5-4159-b1d1-57638840ea6d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "755cbc58-8213-4929-886f-4bc1ed0241a6",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 25
+    }
+  ]
+}
