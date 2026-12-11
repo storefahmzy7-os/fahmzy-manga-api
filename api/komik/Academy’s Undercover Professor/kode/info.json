@@ -1,0 +1,108 @@
+{
+  "manga_id": "5b785cc3-edb0-489e-8c78-d199e6543413",
+  "title": "Academy’s Undercover Professor",
+  "folder": "Academy’s Undercover Professor",
+  "cover": "api/komik/Academy’s Undercover Professor/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.7",
+  "description": "Aku tidak dilahirkan kembali dengan bakat ataupun kemampuan tetapi setidaknya pengetahuanku dari bumi memungkinkanku untuk tetap selangkah lebih maju di dunia lain ini Sihir ada di sini dan kemajuan baru dengan cepat dibuat dalam sains sementara perkembangan sihir tersendat karena tradisi Menggunakan pengetahuan dari kehidupanku sebelumnya dan tidak terikat oleh pemikiran ortodok aku dapat melakukan halhal yang bahkan tidak dapat dibayangkan oleh penyihir lain Namun secara tidak sengaja menjadi profesor yang menyamar untuk perkumpulan rahasia misterius di akademi Sren yang terkenal tidak pernah ada dalam daftar tugasku.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "cb07cbb3-dcca-4a2b-bc68-c23aa776db8f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "38aa6893-f46d-4ba7-b5b8-626fd6f7b524",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "32a0b82d-7afd-44af-87bd-75aa97b02bc2",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "1af5c8f8-9e50-43b9-97f2-697e9b799639",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "b4d7fd86-1342-4d11-ba80-0dc16095aaad",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "7504df0f-480c-42f6-b0c0-b87150dcf45c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "9139e4f2-2a68-4400-b49c-7dbd3e1cd461",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "41713c91-f2d3-47eb-919c-e098a39be6dd",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "89112230-bcaf-434b-88c2-64ee8dee1e35",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "bb1576cd-d7e7-40f0-858d-27b6a983b244",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "3be70c95-714e-46de-86c4-0c779e4df7d2",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "a0337c06-50f5-4c02-8c02-26aa1fa913e2",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 13
+    }
+  ]
+}
