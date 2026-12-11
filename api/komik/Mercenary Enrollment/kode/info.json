@@ -9,68 +9,12 @@
   "total_chapters": 12,
   "chapters": [
     {
-      "chapter_id": "18d058f8-7d0f-4e3a-9772-3ac49bb19c78",
-      "chapter_number": 4,
-      "label": "Chapter 4",
-      "folder": "cp4",
+      "chapter_id": "98a6f5a8-813a-4f41-842e-13bbf826bfd5",
+      "chapter_number": 0,
+      "label": "Chapter 0",
+      "folder": "cp0",
       "label_image": "",
-      "total_pages": 54
-    },
-    {
-      "chapter_id": "0c4dd5bc-348b-4795-bbd6-9eb8b73d1084",
-      "chapter_number": 5,
-      "label": "Chapter 5",
-      "folder": "cp5",
-      "label_image": "",
-      "total_pages": 56
-    },
-    {
-      "chapter_id": "9fa8f6df-8859-411d-a542-396d158ccada",
-      "chapter_number": 6,
-      "label": "Chapter 6",
-      "folder": "cp6",
-      "label_image": "",
-      "total_pages": 23
-    },
-    {
-      "chapter_id": "73d03a17-db5c-4392-8a74-b67a8d49f7b3",
-      "chapter_number": 7,
-      "label": "Chapter 7",
-      "folder": "cp7",
-      "label_image": "",
-      "total_pages": 29
-    },
-    {
-      "chapter_id": "ff5d4e4b-b499-4e72-9a7c-fc11b49e8e84",
-      "chapter_number": 8,
-      "label": "Chapter 8",
-      "folder": "cp8",
-      "label_image": "",
-      "total_pages": 83
-    },
-    {
-      "chapter_id": "69c0e0cd-f518-406a-9dbe-d141543c9bd0",
-      "chapter_number": 9,
-      "label": "Chapter 9",
-      "folder": "cp9",
-      "label_image": "",
-      "total_pages": 29
-    },
-    {
-      "chapter_id": "37b07f1f-ae71-4248-9941-2e092ad0d50d",
-      "chapter_number": 10,
-      "label": "Chapter 10",
-      "folder": "cp10",
-      "label_image": "",
-      "total_pages": 23
-    },
-    {
-      "chapter_id": "a2e199cd-c0df-4b59-b6a5-f8e40647f2fd",
-      "chapter_number": 11,
-      "label": "Chapter 11",
-      "folder": "cp11",
-      "label_image": "",
-      "total_pages": 29
+      "total_pages": 62
     }
   ]
 }
