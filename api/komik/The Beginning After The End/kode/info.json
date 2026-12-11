@@ -1,0 +1,92 @@
+{
+  "manga_id": "caf1c938-7512-4850-9b60-9c15f9dca173",
+  "title": "The Beginning After The End",
+  "folder": "The Beginning After The End",
+  "cover": "api/komik/The Beginning After The End/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Raja Gray memiliki kekuatan kekayaan dan prestise yang tak tertandingi di dunia yang diatur oleh kemampuan bela diri Namun kesendirian tetap ada di belakang mereka yang memiliki kekuatan besar Di bawah eksterior glamor seorang raja yang kuat mengintai cangkang manusia tanpa tujuan dan kemauan Bereinkarnasi ke dunia baru yang penuh dengan sihir dan monster raja memiliki kesempatan kedua untuk menghidupkan kembali hidupnya Namun memperbaiki kesalahan masa lalunya tidak akan menjadi satusatunya tantangannya Di bawah kedamaian dan kemakmuran dunia baru adalah arus bawah yang mengancam untuk menghancurkan semua yang telah dia kerjakan mempertanyakan peran dan alasannya untuk dilahirkan kembali",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "c0979073-5810-46cb-88b9-0d701d6f2e0b",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 42
+    },
+    {
+      "chapter_id": "749d1897-68a8-4311-bc72-603db1dba9e9",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 54
+    },
+    {
+      "chapter_id": "4260a09c-6486-45ca-aff4-df4896628588",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "a5b8b025-ba92-4ab4-87f4-52a7096ce002",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 49
+    },
+    {
+      "chapter_id": "6a604072-24e3-43e9-a474-294b7e0e8f72",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 60
+    },
+    {
+      "chapter_id": "cb07521f-bc60-4a4a-9800-f95abaefefcb",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 60
+    },
+    {
+      "chapter_id": "05a79a45-abf9-4628-b73a-657bd99aeb39",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 64
+    },
+    {
+      "chapter_id": "72a1080e-9ca1-45f9-82a9-3a2778fd29b3",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 47
+    },
+    {
+      "chapter_id": "8423fc98-14a4-4a4a-b12c-b73c6acd7539",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 59
+    },
+    {
+      "chapter_id": "0fcef030-7b4a-4c0f-a5b6-77d3b51c81b0",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 55
+    }
+  ]
+}
