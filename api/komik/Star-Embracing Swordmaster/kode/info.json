@@ -1,0 +1,92 @@
+{
+  "manga_id": "4bf6c017-842e-48a1-8a2a-f6160c1d8d44",
+  "title": "Star-Embracing Swordmaster",
+  "folder": "Star-Embracing Swordmaster",
+  "cover": "api/komik/Star-Embracing Swordmaster/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Vlad adalah anak gelandangan dari daerah kumuh yang selalu mengagumi kesatria Setelah sebuah insiden di mana dia tersambar petir hitam dia mulai mendengar suara Suatu hari mendadak kesatria blue moonlight muncul dan kehidupan Vlad di daerah kumuh itu berubah drastis Bahkan sebuah bintang yang redup yang tidak bersinar di puncak langit malam masih sebuah bintang jika ia ingin bersinar",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "6b16a629-9ca5-4dca-a585-9a20cef5d589",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "21197854-6e3c-4846-b8a8-a5091891010a",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "41bbc7c1-a7ee-4da2-886f-117a646e9b35",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "a5d53d63-df41-4435-a383-ec2e0fbb4066",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "b1cbffe3-58cf-4608-93c5-a6e6fd703a7e",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "f7a25702-d6a6-4010-8468-d0ecac9b2fff",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "f5e78108-a885-436d-b2c4-3a0cff0ae40f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "591051d2-db6a-4645-b878-b2ee2782e4ab",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "30360e62-d70b-41a0-9498-5e7e8674aa39",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "bb5b580b-7fcc-464e-9b6e-e3b481529ba2",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 20
+    }
+  ]
+}
