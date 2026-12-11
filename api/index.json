@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 89,
+  "total_komik": 90,
   "komik": [
+    {
+      "manga_id": "17d2e230-e887-481a-8cdd-16e2904702a1",
+      "title": "This Assassin is a Son-in-Law",
+      "folder": "This Assassin is a Son-in-Law",
+      "cover": "api/komik/This Assassin is a Son-in-Law/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
       "title": "Villain to Kill",
