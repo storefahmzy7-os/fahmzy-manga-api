@@ -1,0 +1,92 @@
+{
+  "manga_id": "66c09939-2ad6-4d9f-860e-5917af28ed8a",
+  "title": "The Bully In-Charge",
+  "folder": "The Bully In-Charge",
+  "cover": "api/komik/The Bully In-Charge/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.4",
+  "description": "Setelah putus sekolah Kwon Daegun sedang mempersiapkan ujian kualifikasinya Saat dia sedang bekerja paruh waktu di sebuah toko serba ada dia berkelahi dengan beberapa preman Daegun yang dengan mudah mengalahkan mereka ditawari sebuah proyek yang disebut Iljin in ChargeThe Bully In Charge oleh Yayasan Pendidikan yang telah mengawasinya sejak lama Dia yang menerima tawaran itu setelah banyak pertimbangan memasuki sekolah menengah milik yayasan dan mengalahkan para pembully di sekolah ini satu per satu sesuai dengan perintah yayasan",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "a2a486bb-fe3f-4cdc-81a9-ad2af011c7e5",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "844ed4b4-bb49-4411-a331-3349492ec231",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "4d61bda2-2092-4598-a16b-724906a0b778",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "f025000a-5e74-4a02-ae6c-0d06f8eeb616",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "3ba723d8-7c63-4bb5-8b72-b25b63df3f61",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "2da3cf85-01b9-4dfb-a3ad-8c83821174a4",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "b64355ba-8833-4029-997b-bb3c9b8d1746",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "3f8146c8-c5e9-4de9-9ccf-01d2b58dfe8e",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "9533079b-cf8c-4339-b636-f2562f7e5548",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "4f5f920a-36fa-4342-a563-2f671c52b906",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 21
+    }
+  ]
+}
