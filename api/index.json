@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 77,
+  "total_komik": 78,
   "komik": [
+    {
+      "manga_id": "5b785cc3-edb0-489e-8c78-d199e6543413",
+      "title": "Academy’s Undercover Professor",
+      "folder": "Academy’s Undercover Professor",
+      "cover": "api/komik/Academy’s Undercover Professor/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "5c612573-fe38-42df-8618-dc3de1c9d04a",
       "title": "Solo Leveling",
