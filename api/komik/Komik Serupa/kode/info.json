@@ -1,0 +1,20 @@
+{
+  "manga_id": "aaa1bcc1-ccbe-4289-bd86-8badc575976f",
+  "title": "Komik Serupa",
+  "folder": "Komik Serupa",
+  "cover": "api/komik/Komik Serupa/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.8",
+  "description": "The Youngest Child of the Family Is Preventing the World From Ending",
+  "total_chapters": 557,
+  "chapters": [
+    {
+      "chapter_id": "72a5249e-5ce0-489e-a43a-d58677381e95",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 43
+    }
+  ]
+}
