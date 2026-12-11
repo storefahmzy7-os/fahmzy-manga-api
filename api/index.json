@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 70,
+  "total_komik": 71,
   "komik": [
+    {
+      "manga_id": "8a049260-17f3-41a4-b7a6-9168084a5ed5",
+      "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
+      "folder": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
+      "cover": "api/komik/My Healing Skill Can Copy Anything, so I Conquered the Abyss/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "25c4695d-197e-4022-b136-67c3b8a95031",
       "title": "Uncle Bungeoppang",
