@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 74,
+  "total_komik": 75,
   "komik": [
+    {
+      "manga_id": "727a1e2e-73e9-4a21-a948-2ad2568243d3",
+      "title": "Only I Have An EX-Grade Summon",
+      "folder": "Only I Have An EX-Grade Summon",
+      "cover": "api/komik/Only I Have An EX-Grade Summon/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "a1529ab1-5e71-43d6-bb77-754cb6338b67",
       "title": "Lookism",
