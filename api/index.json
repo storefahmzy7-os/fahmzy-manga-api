@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 90,
+  "total_komik": 91,
   "komik": [
+    {
+      "manga_id": "97a574aa-5746-4353-ab94-9e5ca22b9346",
+      "title": "Scoring the Sacred Body of the Ancients from the Get-go",
+      "folder": "Scoring the Sacred Body of the Ancients from the Get-go",
+      "cover": "api/komik/Scoring the Sacred Body of the Ancients from the Get-go/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "17d2e230-e887-481a-8cdd-16e2904702a1",
       "title": "This Assassin is a Son-in-Law",
