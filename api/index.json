@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 69,
+  "total_komik": 70,
   "komik": [
+    {
+      "manga_id": "25c4695d-197e-4022-b136-67c3b8a95031",
+      "title": "Uncle Bungeoppang",
+      "folder": "Uncle Bungeoppang",
+      "cover": "api/komik/Uncle Bungeoppang/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "84561956-c987-491d-a189-ba1af3c22810",
       "title": "Became The Patron Of Villains",
