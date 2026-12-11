@@ -1,0 +1,108 @@
+{
+  "manga_id": "a1529ab1-5e71-43d6-bb77-754cb6338b67",
+  "title": "Lookism",
+  "folder": "Lookism",
+  "cover": "api/komik/Lookism/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7",
+  "description": "Park Hyungsuk orang yang gendut dan jelek dirundung oleh orangorang di lingkungan sekolahnya setiap hari Namun sebuah keajaiban akan segera terjadi",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "b9d47bca-d5c4-4b53-b53d-419b9e4dd840",
+      "chapter_number": 337,
+      "label": "Chapter 337",
+      "folder": "cp337",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "2ba2733c-18d5-467f-9fc6-df0dc1f10b43",
+      "chapter_number": 338,
+      "label": "Chapter 338",
+      "folder": "cp338",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "d0d0ecb9-1e6b-48ab-8b95-f74a01eb8e73",
+      "chapter_number": 339,
+      "label": "Chapter 339",
+      "folder": "cp339",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "49561d96-f9e8-401c-ae72-0ec5521018fe",
+      "chapter_number": 340,
+      "label": "Chapter 340",
+      "folder": "cp340",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "eca1a374-e6c8-4b2c-aa17-e2d608729143",
+      "chapter_number": 425,
+      "label": "Chapter 425",
+      "folder": "cp425",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "ff7eb183-6300-4591-9455-09f805b16643",
+      "chapter_number": 426,
+      "label": "Chapter 426",
+      "folder": "cp426",
+      "label_image": "",
+      "total_pages": 45
+    },
+    {
+      "chapter_id": "35287c42-c29f-4a3b-a20f-5061865f8063",
+      "chapter_number": 427,
+      "label": "Chapter 427",
+      "folder": "cp427",
+      "label_image": "",
+      "total_pages": 43
+    },
+    {
+      "chapter_id": "1af579e0-9f9f-4484-8970-6364427a0f6f",
+      "chapter_number": 428,
+      "label": "Chapter 428",
+      "folder": "cp428",
+      "label_image": "",
+      "total_pages": 46
+    },
+    {
+      "chapter_id": "4fe297ca-3c6f-4f53-b0fd-d75fca65a6d6",
+      "chapter_number": 429,
+      "label": "Chapter 429",
+      "folder": "cp429",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "cf669492-624f-42be-a880-c767cf8a051d",
+      "chapter_number": 430,
+      "label": "Chapter 430",
+      "folder": "cp430",
+      "label_image": "",
+      "total_pages": 44
+    },
+    {
+      "chapter_id": "e8bf3509-4183-44ab-ae5c-7b19308c88ac",
+      "chapter_number": 431,
+      "label": "Chapter 431",
+      "folder": "cp431",
+      "label_image": "",
+      "total_pages": 40
+    },
+    {
+      "chapter_id": "a6c8981e-d0d9-41a2-9c20-a476e1aebb87",
+      "chapter_number": 432,
+      "label": "Chapter 432",
+      "folder": "cp432",
+      "label_image": "",
+      "total_pages": 54
+    }
+  ]
+}
