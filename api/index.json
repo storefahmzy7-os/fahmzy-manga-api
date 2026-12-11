@@ -392,11 +392,12 @@
     },
     {
       "manga_id": "f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
-      "title": "Global Superpowers: Awakening the Zixiao Divine Thunder at the Beginning",
+      "title": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
       "folder": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
       "cover": "api/komik/Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning/Label/cover.jpg",
       "rating": "7.5",
-      "total_chapters": 10
+      "total_chapters": 12,
+      "country_id": "CN"
     },
     {
       "manga_id": "a805d734-0db7-4a63-bfc9-0dedd690eb4d",
