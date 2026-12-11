@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 73,
+  "total_komik": 74,
   "komik": [
+    {
+      "manga_id": "a1529ab1-5e71-43d6-bb77-754cb6338b67",
+      "title": "Lookism",
+      "folder": "Lookism",
+      "cover": "api/komik/Lookism/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "76ed94ae-9d0e-4004-a034-590a55de568d",
       "title": "Immortal's Way Of Life",
