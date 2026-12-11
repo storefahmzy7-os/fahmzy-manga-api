@@ -1,0 +1,18 @@
+{
+  "chapter_id": "b16fa05e-4286-4022-9ffc-ff3f0dbea54a",
+  "manga_id": "f166beb7-67d8-47ea-9fa2-54aea1df6dd7",
+  "komik": "The Villain Of Destiny",
+  "folder_chapter": "cp2",
+  "chapter_number": 2,
+  "label": "Chapter 2",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/The Villain Of Destiny/Chapter/cp2/001.jpg",
+    "api/komik/The Villain Of Destiny/Chapter/cp2/002.jpg",
+    "api/komik/The Villain Of Destiny/Chapter/cp2/004.jpg",
+    "api/komik/The Villain Of Destiny/Chapter/cp2/005.jpg",
+    "api/komik/The Villain Of Destiny/Chapter/cp2/007.jpg",
+    "api/komik/The Villain Of Destiny/Chapter/cp2/008.jpg",
+    "api/komik/The Villain Of Destiny/Chapter/cp2/009.jpg"
+  ]
+}
