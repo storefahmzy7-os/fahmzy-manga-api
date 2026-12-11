@@ -1,0 +1,29 @@
+{
+  "chapter_id": "96dfd0a1-367a-4751-9b96-306b2751cf73",
+  "manga_id": "8151dfdd-781c-4fb9-9de5-10375da61b01",
+  "komik": "Tougen Anki",
+  "folder_chapter": "cp1_2",
+  "chapter_number": 1.2,
+  "label": "Chapter 1.2",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Tougen Anki/Chapter/cp1_2/001.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/002.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/003.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/004.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/005.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/006.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/007.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/008.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/009.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/010.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/011.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/012.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/013.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/014.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/015.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/016.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/017.jpg",
+    "api/komik/Tougen Anki/Chapter/cp1_2/018.jpg"
+  ]
+}
