@@ -1,0 +1,92 @@
+{
+  "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
+  "title": "Overgeared",
+  "folder": "Overgeared",
+  "cover": "api/komik/Overgeared/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.8",
+  "description": "Shin Youngwoo punya kehidupan yang bernasib sial Ia terpaksa bekerja kasar di sebuah tempat kontruksi untuk membayar biaya sekolah dan uang game yang ia gunakan Bahkan ia juga kerja kasar di VR Game yang bernama Satisfy Namun hidupnya mulai berubah ketika karakternya sebagai Grid di game menemukan Pagmas Rare Book hingga menjadi legendary class player",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "abf4ac81-f6e7-44be-a79a-7b3cbf8b4920",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 6
+    },
+    {
+      "chapter_id": "fb0653b2-83cb-42d9-9e6e-b583351f816d",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "00a37eb8-fbbc-4942-9ca4-2db80135b8b6",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 5
+    },
+    {
+      "chapter_id": "7eb74b3b-63c7-45b4-8b64-888c26ebdb84",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 7
+    },
+    {
+      "chapter_id": "7766b431-2b5a-4648-adcc-d45f7bca2e1b",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 5
+    },
+    {
+      "chapter_id": "fa545656-e64c-4a70-a6ba-98daa1b4597b",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 5
+    },
+    {
+      "chapter_id": "188d868e-b430-4695-8f8a-5d6614962909",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 5
+    },
+    {
+      "chapter_id": "f2f7c7c0-c9b6-40ed-8bb1-2c1dd2ec50a1",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 5
+    },
+    {
+      "chapter_id": "b760eddc-4f4d-4382-a597-2497e4bc4074",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 5
+    },
+    {
+      "chapter_id": "5556af0b-6540-49a6-8c5b-69ab915498b0",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 14
+    }
+  ]
+}
