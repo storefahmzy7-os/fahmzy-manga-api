@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 80,
+  "total_komik": 81,
   "komik": [
+    {
+      "manga_id": "badacf54-5e5e-4548-9470-7f533e88fc77",
+      "title": "Reincarnation Of Suicidal Battle God",
+      "folder": "Reincarnation Of Suicidal Battle God",
+      "cover": "api/komik/Reincarnation Of Suicidal Battle God/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
       "title": "The Return Of the Crazy Demon",
