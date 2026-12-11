@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 86,
+  "total_komik": 87,
   "komik": [
+    {
+      "manga_id": "dfb6bb8a-e703-4038-adbc-c5a330e4f27a",
+      "title": "Shut Up, Evil Dragon! I don’t want to raise a child with you anymore",
+      "folder": "Shut Up, Evil Dragon! I don’t want to raise a child with you anymore",
+      "cover": "api/komik/Shut Up, Evil Dragon! I don’t want to raise a child with you anymore/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "7.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "977f5c96-a759-454f-9859-ebf63067a100",
       "title": "Solo Farming In The Tower",
