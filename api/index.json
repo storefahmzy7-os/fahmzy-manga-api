@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 88,
+  "total_komik": 89,
   "komik": [
+    {
+      "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
+      "title": "Villain to Kill",
+      "folder": "Villain to Kill",
+      "cover": "api/komik/Villain to Kill/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "6cd3ba19-a8b3-4c49-af9a-13e739b432db",
       "title": "Wall Street Genius’s Time-Limited Investment Method",
