@@ -1,0 +1,28 @@
+{
+  "manga_id": "84561956-c987-491d-a189-ba1af3c22810",
+  "title": "Became The Patron Of Villains",
+  "folder": "Became The Patron Of Villains",
+  "cover": "api/komik/Became The Patron Of Villains/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "The Youngest Child of the Family Is Preventing the World From Ending",
+  "total_chapters": 65,
+  "chapters": [
+    {
+      "chapter_id": "8ee8c715-7517-4bce-b14b-d7c97b51db26",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "1c0b652f-727c-40e4-8eeb-a91f22119515",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 28
+    }
+  ]
+}
