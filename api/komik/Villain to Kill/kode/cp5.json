@@ -1,0 +1,18 @@
+{
+  "chapter_id": "fe874564-5650-4b58-bde6-a80cbeee855d",
+  "manga_id": "aec5b7bf-63ca-4ed7-a7da-eea78f227036",
+  "komik": "Villain to Kill",
+  "folder_chapter": "cp5",
+  "chapter_number": 5,
+  "label": "Chapter 5",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Villain to Kill/Chapter/cp5/001.jpg",
+    "api/komik/Villain to Kill/Chapter/cp5/002.jpg",
+    "api/komik/Villain to Kill/Chapter/cp5/003.jpg",
+    "api/komik/Villain to Kill/Chapter/cp5/004.jpg",
+    "api/komik/Villain to Kill/Chapter/cp5/005.jpg",
+    "api/komik/Villain to Kill/Chapter/cp5/006.jpg",
+    "api/komik/Villain to Kill/Chapter/cp5/007.jpg"
+  ]
+}
