@@ -1,26 +1,8 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 71,
+  "total_komik": 69,
   "komik": [
-    {
-      "manga_id": "41953af9-ad52-450b-a736-85d555ce5676",
-      "title": "Dibaca baru saja",
-      "folder": "Dibaca baru saja",
-      "cover": "api/komik/Dibaca baru saja/Label/cover.jpg",
-      "country_id": "KR",
-      "rating": "8.8",
-      "total_chapters": 0
-    },
-    {
-      "manga_id": "aaa1bcc1-ccbe-4289-bd86-8badc575976f",
-      "title": "Komik Serupa",
-      "folder": "Komik Serupa",
-      "cover": "api/komik/Komik Serupa/Label/cover.jpg",
-      "country_id": "KR",
-      "rating": "8.8",
-      "total_chapters": 557
-    },
     {
       "manga_id": "84561956-c987-491d-a189-ba1af3c22810",
       "title": "Became The Patron Of Villains",
