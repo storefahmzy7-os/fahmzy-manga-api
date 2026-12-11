@@ -224,7 +224,8 @@
       "folder": "Pick Me Up",
       "cover": "api/komik/Pick Me Up/Label/cover.jpg",
       "rating": "9.2",
-      "total_chapters": 100
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
