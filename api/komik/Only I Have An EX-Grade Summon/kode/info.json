@@ -1,0 +1,108 @@
+{
+  "manga_id": "727a1e2e-73e9-4a21-a948-2ad2568243d3",
+  "title": "Only I Have An EX-Grade Summon",
+  "folder": "Only I Have An EX-Grade Summon",
+  "cover": "api/komik/Only I Have An EX-Grade Summon/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Makhluk yang dipanggil memiliki peringkat, dari rank F terendah hingga peringkat S tertinggi... tetapi ada yang aneh. “Mengapa makhluk panggilanku EX-Rank?”",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "c39eb788-37a2-4d87-b495-ac5434ac93fd",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "475b1206-5848-4f8a-a973-b44710c9d296",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "99a46bc8-6831-47e0-9ff1-0c1b48da9d49",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "8a848fa9-b6e4-49b9-9c48-ba558481d7de",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "8e5a2f81-dfb7-4703-a9f4-87061ab1c768",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "41100b84-39d8-4818-bfc1-aca9f5f42bc3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "7d08decf-3127-4547-b3fb-d36cd7a52052",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "63d3b868-efb5-44a2-a16f-01d5cb12df73",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "533061ea-fced-4412-b8c8-008a2b7db125",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "2c595e2c-7b6e-4a15-b1f7-f70675483106",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "507661dc-4431-4500-80fc-0098c2e283f3",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 2
+    },
+    {
+      "chapter_id": "18362fb3-4097-4a05-8238-3d641158486f",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 21
+    }
+  ]
+}
