@@ -1,0 +1,108 @@
+{
+  "manga_id": "25c4695d-197e-4022-b136-67c3b8a95031",
+  "title": "Uncle Bungeoppang",
+  "folder": "Uncle Bungeoppang",
+  "cover": "api/komik/Uncle Bungeoppang/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Meng Hoseok, seekor harimau yang bermimpi untuk menjual kue-kue manis. Dia pernah menjadi anggota organisasi yang menakutkan, tapi dia telah membersihkan diri dari organisasi tersebut dan memulai bisnisnya sendiri… menjual roti taiyaki! Tapi kehidupan barunya tidak berjalan mulus… bisakah dia menyesuaikan diri dengan para tetangga dan memenuhi mimpinya untuk berjualan manisan di tengah prasangka buruk dan anggapan buruk? Kisah mengharukan tentang harimau yang besar tapi lembut, Hoseok, dan para tetangganya yang lucu!",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "a62bcd0f-eb94-476e-8b1e-0c6b7d116026",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "68a4faaa-0db8-451b-a0b5-d01c8abb42fa",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "ed793cff-ac5f-4ef8-bd66-e89f9c8c140f",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "9e3eb6f0-96f5-4cbe-8337-e71a630f07d6",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "a573f289-aeb0-41b7-9219-c542e251b3d2",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "9d76314c-7282-4bfd-bad3-a3b887c4977c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "d4f8c2f3-b0ed-4d44-8223-03d95edb9e25",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "a0e71864-48bc-443b-b004-b7c7681bfa00",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "4f0a8c28-0dfe-4f6e-a3d8-61087764fff7",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "27e3f2c4-2bc4-4723-86a6-cac42d2f6ed8",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "49ba201c-62d4-473c-9cc8-2946dc8e5cce",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "b72949f6-3cd7-4f68-a0e7-28e2aa3a823a",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 14
+    }
+  ]
+}
