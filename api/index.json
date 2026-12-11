@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 79,
+  "total_komik": 80,
   "komik": [
+    {
+      "manga_id": "4751525f-359c-423a-9fdb-44d40ac8105d",
+      "title": "The Return Of the Crazy Demon",
+      "folder": "The Return Of the Crazy Demon",
+      "cover": "api/komik/The Return Of the Crazy Demon/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "73a836fe-373e-4645-a5d9-a517922be4d3",
       "title": "SSS-Class Suicide Hunter",
