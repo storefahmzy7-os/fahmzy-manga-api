@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 94,
+  "total_komik": 95,
   "komik": [
+    {
+      "manga_id": "d15c374a-4b0a-496b-81a3-359980acd081",
+      "title": "Player Who Returned 10,000 Years Later",
+      "folder": "Player Who Returned 10,000 Years Later",
+      "cover": "api/komik/Player Who Returned 10,000 Years Later/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
     {
       "manga_id": "4bf6c017-842e-48a1-8a2a-f6160c1d8d44",
       "title": "Star-Embracing Swordmaster",
