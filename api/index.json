@@ -215,7 +215,8 @@
       "folder": "Revenge Of The Iron-Blooded Sword Hound",
       "cover": "api/komik/Revenge Of The Iron-Blooded Sword Hound/Label/cover.jpg",
       "rating": "9.7",
-      "total_chapters": 100
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "f96af365-8bf3-4b23-ab53-7bb6994a375d",
