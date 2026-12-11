@@ -1,0 +1,14 @@
+{
+  "chapter_id": "88c0f67e-b10b-4df5-bcfd-6d74ffe80131",
+  "manga_id": "eda86a93-42fc-4442-a672-da8f1c2f5624",
+  "komik": "Shinigami Ranking",
+  "folder_chapter": "cp2",
+  "chapter_number": 2,
+  "label": "Chapter 2",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Shinigami Ranking/Chapter/cp2/001.jpg",
+    "api/komik/Shinigami Ranking/Chapter/cp2/002.jpg",
+    "api/komik/Shinigami Ranking/Chapter/cp2/003.jpg"
+  ]
+}
