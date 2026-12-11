@@ -1,0 +1,108 @@
+{
+  "manga_id": "73a836fe-373e-4645-a5d9-a517922be4d3",
+  "title": "SSS-Class Suicide Hunter",
+  "folder": "SSS-Class Suicide Hunter",
+  "cover": "api/komik/SSS-Class Suicide Hunter/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.7",
+  "description": "Di Menara misterius yang mirip dengan dungeon RPG Kim Gongja menjalani kehidupan duniawi yang membuat iri semua star hunter Suatu hari ketamakannya dikabulkan dengan legendary skill untuk menyalin kemampuan orang lain dengan mengorbankan nyawanya sendiri Sebelum dia sadar dia dibunuh oleh hunter 1 Flame Emperor Tapi hal itu mengaktifkan Skill nya dan kemampuan untuk melakukan perjalanan kembali ke masa lalu setelah kematian Bagaimana Gongja menggunakan keterampilan ini untuk mengalahkan kompetisi dan naik ke puncak",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "d676ac4e-8f4a-4699-9e53-ea2de268c990",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "e525e29b-7462-4707-ad94-5ae4f6b83436",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "fea3404c-d2ac-4fe2-9f73-8b8b413f4b95",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 90
+    },
+    {
+      "chapter_id": "e547cc7d-fe63-4fe1-990c-5589111afdde",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 80
+    },
+    {
+      "chapter_id": "cb103c4f-46dd-4007-8510-a2859955ae38",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "9e5255ba-0e77-46a9-8b14-1872447bcbd8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 71
+    },
+    {
+      "chapter_id": "2fec275a-6f02-407c-9857-6a97548ca2cf",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 44
+    },
+    {
+      "chapter_id": "902f9de1-4cac-459b-9977-adb60131c1d0",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 40
+    },
+    {
+      "chapter_id": "95eec006-8b80-4f2e-ac96-662984d31cbd",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "eb163faa-5089-4473-b945-480a1c376653",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 40
+    },
+    {
+      "chapter_id": "3522dc40-4b70-45b7-96d5-16a6b3bb9f6a",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "42b1ac48-1232-49ed-a20e-d639dcee0d0c",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 11
+    }
+  ]
+}
