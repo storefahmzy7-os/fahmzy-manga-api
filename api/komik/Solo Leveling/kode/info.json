@@ -1,0 +1,100 @@
+{
+  "manga_id": "5c612573-fe38-42df-8618-dc3de1c9d04a",
+  "title": "Solo Leveling",
+  "folder": "Solo Leveling",
+  "cover": "api/komik/Solo Leveling/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.9",
+  "description": "Manhwa Solo Leveling yang dibuat oleh komikus bernama Chugong ini bercerita tentang 10 tahun yang lalu setelah Gerbang yang menghubungkan dunia nyata dengan dunia monster terbuka beberapa orang biasa setiap hari menerima kekuatan untuk berburu monster di dalam Gerbang Mereka dikenal sebagai Pemburu Namun tidak semua Pemburu kuat Nama saya Sung JinWoo seorang Pemburu peringkatE Saya seseorang yang harus mempertaruhkan nyawanya di ruang bawah tanah paling rendah Terlemah di Dunia Tidak memiliki keterampilan apa pun untuk ditampilkan saya hampir tidak mendapatkan uang yang dibutuhkan dengan bertarung di ruang bawah tanah berlevel rendah Setidaknya sampai saya menemukan ruang bawah tanah tersembunyi dengan kesulitan tersulit dalam ruang bawah tanah peringkatD Pada akhirnya saat aku menerima kematian tibatiba aku menerima kekuatan aneh log pencarian yang hanya bisa kulihat rahasia untuk naik level yang hanya aku yang tahu Jika saya berlatih sesuai dengan pencarian saya dan monster yang diburu level saya akan naik Berubah dari Hunter terlemah menjadi Hunter Srank terkuat",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "d3016bcc-ad3e-43c5-b621-4b9cdd17df3f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 7
+    },
+    {
+      "chapter_id": "68a5e913-f8b6-42fa-8722-b680e99cd0a7",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 6
+    },
+    {
+      "chapter_id": "c4b79852-9584-4d5f-9684-6a778671d91d",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "d401394b-1cc2-43d7-8f4d-1c2e0ffcc33f",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "bad05d22-da07-4e14-8339-e97e41e505a9",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "d8168c40-4528-4f46-a866-537a2659be2d",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "50ee5cac-7fc2-4288-9261-da8a5d0dab71",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "a0e0f981-53a5-437a-9576-55b842ec9557",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "862c2547-9b8f-4073-9ee4-e4c9844dc019",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "a849db19-1acf-499c-8dae-237c55ca9160",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "cff5a57b-36f6-4864-9d59-60ef814aa2d0",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 12
+    }
+  ]
+}
