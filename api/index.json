@@ -725,13 +725,13 @@
       "total_chapters": 0
     },
     {
-      "manga_id": "",
+      "manga_id": "f166beb7-67d8-47ea-9fa2-54aea1df6dd7",
       "title": "The Villain Of Destiny",
       "folder": "The Villain Of Destiny",
       "cover": "api/komik/The Villain Of Destiny/Label/cover.jpg",
-      "country_id": "KR",
-      "rating": "8.8",
-      "total_chapters": 0
+      "country_id": "CN",
+      "rating": "8.7",
+      "total_chapters": 12
     }
   ]
 }
