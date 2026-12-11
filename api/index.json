@@ -1,8 +1,16 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 60,
+  "total_komik": 61,
   "komik": [
+    {
+      "manga_id": "84561956-c987-491d-a189-ba1af3c22810",
+      "title": "Became The Patron Of Villains",
+      "folder": "Became The Patron Of Villains",
+      "cover": "api/komik/Became The Patron Of Villains/Label/cover.jpg",
+      "rating": "9.5",
+      "total_chapters": 65
+    },
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
       "title": "Global Superpowers Awakening the Zixiao Divine Thunder at the BeginningManhua · Ongoing#171·16.212·7.5Di dunia Blue Star, Binatang Buas merajalela. Setiap orang bisa membangkitkan sebuah Kemampuan dan menjadi pembangkit tenaga listrik, menguasai wilayah mereka sendiri! Namun, Xu Jingming yang telah bertransmigrasi hanya memiliki Kemampuan Peringkat-E. Untungnya, Sistem Biru Tua muncul dan meningkatkan Kemampuan Arus Lemah Peringkat-E miliknya menjadi Petir Ilahi Cakrawala Ungu Peringkat-S! Membunuh Binatang Buas memberinya Poin Kemampuan! 1.500.000 Poin Kemampuan… Petir Ilahi Cakrawala Ungu berevolusi! Petir Ilahi Kekacauan rank-SSS!Chapter 106 · 14 jam",
