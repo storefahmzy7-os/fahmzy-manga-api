@@ -1,0 +1,19 @@
+{
+  "chapter_id": "98d73d6a-70df-447e-935b-f05990818f7d",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+  "komik": "Demonic Emperor",
+  "folder_chapter": "cp134",
+  "chapter_number": 134,
+  "label": "Chapter 134",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Demonic Emperor/Chapter/cp134/001.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/002.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/003.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/004.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/005.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/006.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/007.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp134/008.jpg"
+  ]
+}
