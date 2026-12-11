@@ -1,0 +1,16 @@
+{
+  "chapter_id": "f2f7c7c0-c9b6-40ed-8bb1-2c1dd2ec50a1",
+  "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
+  "komik": "Overgeared",
+  "folder_chapter": "cp8",
+  "chapter_number": 8,
+  "label": "Chapter 8",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Overgeared/Chapter/cp8/001.jpg",
+    "api/komik/Overgeared/Chapter/cp8/002.jpg",
+    "api/komik/Overgeared/Chapter/cp8/003.jpg",
+    "api/komik/Overgeared/Chapter/cp8/004.jpg",
+    "api/komik/Overgeared/Chapter/cp8/005.jpg"
+  ]
+}
