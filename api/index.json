@@ -1,7 +1,7 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 63,
+  "total_komik": 71,
   "komik": [
     {
       "manga_id": "41953af9-ad52-450b-a736-85d555ce5676",
@@ -509,6 +509,78 @@
       "cover": "api/komik/Return Of The Apocalypse-Class Death Knight/Label/cover.jpg",
       "rating": "8.5",
       "total_chapters": 10
+    },
+    {
+      "manga_id": "",
+      "title": "Infinite Mage",
+      "folder": "Infinite Mage",
+      "cover": "api/komik/Infinite Mage/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "Mercenary Enrollment",
+      "folder": "Mercenary Enrollment",
+      "cover": "api/komik/Mercenary Enrollment/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "Return Of The Mount Hua Sect",
+      "folder": "Return Of The Mount Hua Sect",
+      "cover": "api/komik/Return Of The Mount Hua Sect/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "Solo Max-Level Newbie",
+      "folder": "Solo Max-Level Newbie",
+      "cover": "api/komik/Solo Max-Level Newbie/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "The Greatest Estate Developer",
+      "folder": "The Greatest Estate Developer",
+      "cover": "api/komik/The Greatest Estate Developer/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "The Knight King Who Returned With A God",
+      "folder": "The Knight King Who Returned With A God",
+      "cover": "api/komik/The Knight King Who Returned With A God/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "The Three Genius Siblings Of Wudang",
+      "folder": "The Three Genius Siblings Of Wudang",
+      "cover": "api/komik/The Three Genius Siblings Of Wudang/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
+    },
+    {
+      "manga_id": "",
+      "title": "The Villain Of Destiny",
+      "folder": "The Villain Of Destiny",
+      "cover": "api/komik/The Villain Of Destiny/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 0
     }
   ]
 }
