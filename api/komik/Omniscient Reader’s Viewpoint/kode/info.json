@@ -1,0 +1,92 @@
+{
+  "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
+  "title": "Omniscient Reader’s Viewpoint",
+  "folder": "Omniscient Reader’s Viewpoint",
+  "cover": "api/komik/Omniscient Reader’s Viewpoint/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.4",
+  "description": "Kim Dokja adalah pekerja kantoran biasa yang minat satusatunya adalah membaca novel web favoritnya Tiga Cara untuk Bertahan dari Kiamat Tetapi ketika novel itu tibatiba menjadi kenyataan dia adalah satusatunya orang yang tahu bagaimana dunia akan berakhir Berbekal hal tersebut Dokja menggunakan pemahamannya untuk mengubah jalannya cerita dan dunia seperti yang dia tahu",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "2f124f7a-b3e0-400c-9c54-50aff521a0eb",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 45
+    },
+    {
+      "chapter_id": "05f5a3bb-cc45-43eb-9d9b-0bae8e4b6e58",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "aac6745e-0b2e-4d41-86ba-aeef1320b28e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "ae77bc63-ec07-4577-9253-7b1881c36e24",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "2dc6258e-c12d-4232-949a-8029288e1c38",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "6aa95c6e-0e8d-4631-98cd-3a8940a44141",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 46
+    },
+    {
+      "chapter_id": "609587be-0869-4d11-9604-8a35a7b08eff",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "217edc2e-5786-4c13-9a63-88d43769e4e8",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "caa2b572-dd89-4dcb-bc8f-02f1a5c8d109",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "aa69a719-95a3-4030-8cd4-d357cd0bf2db",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 11
+    }
+  ]
+}
