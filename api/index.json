@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 72,
+  "total_komik": 73,
   "komik": [
+    {
+      "manga_id": "76ed94ae-9d0e-4004-a034-590a55de568d",
+      "title": "Immortal's Way Of Life",
+      "folder": "Immortal's Way Of Life",
+      "cover": "api/komik/Immortal's Way Of Life/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 12
+    },
     {
       "manga_id": "8151dfdd-781c-4fb9-9de5-10375da61b01",
       "title": "Tougen Anki",
