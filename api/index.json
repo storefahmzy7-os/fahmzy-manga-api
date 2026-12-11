@@ -233,7 +233,8 @@
       "folder": "Swordmaster’s Youngest Son",
       "cover": "api/komik/Swordmaster’s Youngest Son/Label/cover.jpg",
       "rating": "9.7",
-      "total_chapters": 100
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
