@@ -1,0 +1,92 @@
+{
+  "manga_id": "5ddf5f28-d316-4327-9db6-126db7d754fa",
+  "title": "The Dark Magician Transmigrates After 66666 Years",
+  "folder": "The Dark Magician Transmigrates After 66666 Years",
+  "cover": "api/komik/The Dark Magician Transmigrates After 66666 Years/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.8",
+  "description": "Diablo Volfir seorang penyihir terhebat disegel selama ribuan tahun karena dijebak oleh 12 Dewa tetapi 66666 tahun telah berlalu sejak saat itu dan dia sekali lagi turun ke bumi.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "707e103e-e417-4f2a-99ba-f07e61830d06",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 57
+    },
+    {
+      "chapter_id": "60b85661-9f12-4562-948b-1edfeda3d952",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "4481c47e-3dae-46b2-a812-062e9d1d8bdb",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 61
+    },
+    {
+      "chapter_id": "b8cc3ec2-33ef-4e3e-a3a4-3282fb5b0c80",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "9eb90877-1d00-4f76-afaa-47a74a603752",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "4c6c999b-a797-4a51-bdf7-02a5225504eb",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "427c48c0-0189-4994-b529-eda256888f06",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "0be32c50-0397-463f-8fbb-53fb3fe6fd2a",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "008bdf08-3b8f-4824-af85-85a60ba07e43",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 50
+    },
+    {
+      "chapter_id": "4dadb1bd-5325-4088-b0b1-8e2349bf20df",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 44
+    }
+  ]
+}
