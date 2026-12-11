@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 92,
+  "total_komik": 93,
   "komik": [
+    {
+      "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
+      "title": "Overgeared",
+      "folder": "Overgeared",
+      "cover": "api/komik/Overgeared/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
     {
       "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
       "title": "Omniscient Reader’s Viewpoint",
