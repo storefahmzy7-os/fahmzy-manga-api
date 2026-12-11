@@ -197,7 +197,8 @@
       "folder": "Nano Machine",
       "cover": "api/komik/Nano Machine/Label/cover.jpg",
       "rating": "9.4",
-      "total_chapters": 100
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
