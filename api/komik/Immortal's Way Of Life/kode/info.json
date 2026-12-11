@@ -1,0 +1,100 @@
+{
+  "manga_id": "76ed94ae-9d0e-4004-a034-590a55de568d",
+  "title": "Immortal's Way Of Life",
+  "folder": "Immortal's Way Of Life",
+  "cover": "api/komik/Immortal's Way Of Life/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.6",
+  "description": "\\[DariStudio yang mengerjakan \\<The Regressed Mercenary's Machinations dan A Regressor’s Tale of Cultivation>] Roberta, seorang pendeta wanita gereja, ditunjuk sebagai kepala pendeta wanita di wilayah terpencil di ujung utara—Dithmar. Karena penunjukan itu terjadi segera setelah hilangnya pendahulunya, Roberta tetap waspada dan mulai menyelidiki Duke Ulrich dari Dithmarschen. Menurut rumor, ia telah memerintah wilayah tersebut selama lebih dari 300 tahun, dan bahkan mengaku sebagai makhluk abadi... seseorang yang menjalani kehidupan yang seharusnya tidak mampu dimiliki manusia. Bertekad untuk mengungkap kebenaran, Roberta memutuskan untuk menelusuri jejaknya.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "b91ac2db-e0f2-4053-b4f3-a50cf7649088",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "9398bd04-bc4e-4b17-902f-7ea98b59ef6a",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "a095bfaf-a6bb-48f6-b387-30926f558978",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "d33a466f-af53-4ff8-ab38-9005bf136f90",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "a7b3a2a3-c4dd-4470-9c3c-8b572589a357",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "4a605f9e-323a-4fc9-ad17-42276f50806f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "afd5a1d3-bf5c-40e5-9247-20567cf5d3b7",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "70434f8e-cfe2-4577-a00e-7a694fcd9695",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "aa3bb91e-603a-4dbc-acbd-2f4fbffe9350",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "e6b8d6c4-d3b1-4fdf-b462-545edc2db461",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "81bda376-8864-4eda-a4e4-f5dcf25ff722",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 20
+    }
+  ]
+}
