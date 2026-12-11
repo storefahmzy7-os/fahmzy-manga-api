@@ -1,0 +1,108 @@
+{
+  "manga_id": "eda86a93-42fc-4442-a672-da8f1c2f5624",
+  "title": "Shinigami Ranking",
+  "folder": "Shinigami Ranking",
+  "cover": "api/komik/Shinigami Ranking/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "10",
+  "description": "Haloo gess selamat datang di Shinigami Ranking!!!&#x20; Shinigami Ranking update tiap hari Minggu. Disini buat senang-senang aja! Yang ribut langsung gw ban!!",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "d61c7bc4-28ec-42c2-98e8-3a4c8a0e1dc8",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "88c0f67e-b10b-4df5-bcfd-6d74ffe80131",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 3
+    },
+    {
+      "chapter_id": "75b5b567-b1a0-4138-bad4-8753dbef6d14",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "9613fedb-a0c0-4921-aa2d-02fbbe5683af",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "d0203afa-5015-422d-aee9-b10fef7445b6",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 2
+    },
+    {
+      "chapter_id": "2d3a2f49-4967-49c6-9242-4c262e936449",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "e2813924-6fee-42e0-8024-caac70d281ff",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "e102e9ab-fc2a-4997-8bf9-650aeb295a3b",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "96db2c0d-2b13-4b7d-add1-a56d3c59e148",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "d031789e-98e0-4b20-927b-509de128f524",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 2
+    },
+    {
+      "chapter_id": "36b42f15-ec46-4a2a-ad6f-fc003e5ffffe",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 1
+    },
+    {
+      "chapter_id": "12c2648a-c167-4f0d-9d50-05103dd9d74c",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 1
+    }
+  ]
+}
