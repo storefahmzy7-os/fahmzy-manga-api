@@ -7,22 +7,5 @@
   "rating": "9.7",
   "description": "Ghislain Perdium sang Mercenary King dan salah satu orang terkuat di benua memulai perang untuk membalaskan dendam keluarganya Rencana balas dendamnya berjalan dengan lancar sampai dia dihabisi oleh Idun yang tidak disangkasangka malah muncul Ghislain mengira bahwa dia sudah mati namun kembali bangun sebagai dirinya yang masih muda sebelum keluarganya runtuh Dengan kesempatan kedua ini dia memutuskan untuk memperbaiki semua kepingan puzzle yang salah dan menghindari kesalahankesalahan di kehidupan sebelumnya",
   "total_chapters": 12,
-  "chapters": [
-    {
-      "chapter_id": "502573e4-04c7-4946-b58b-ae64ada698f1",
-      "chapter_number": 11,
-      "label": "Chapter 11",
-      "folder": "cp11",
-      "label_image": "",
-      "total_pages": 19
-    },
-    {
-      "chapter_id": "f57a3c3d-2cb0-4c8c-ac2a-62edc9f6d428",
-      "chapter_number": 12,
-      "label": "Chapter 12",
-      "folder": "cp12",
-      "label_image": "",
-      "total_pages": 20
-    }
-  ]
+  "chapters": []
 }
