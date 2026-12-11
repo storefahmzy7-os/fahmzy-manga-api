@@ -1,0 +1,100 @@
+{
+  "manga_id": "6cd3ba19-a8b3-4c49-af9a-13e739b432db",
+  "title": "Wall Street Genius’s Time-Limited Investment Method",
+  "folder": "Wall Street Genius’s Time-Limited Investment Method",
+  "cover": "api/komik/Wall Street Genius’s Time-Limited Investment Method/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7",
+  "description": "Ha Si-heon adalah seorang investor jenius yang berhasil membangun kekayaan hingga ratusan miliar won di Wall Street. Namun, ketika hidupnya hampir berakhir akibat penyakit langka yang bahkan tidak dapat disembuhkan dengan uang, ia tiba-tiba kembali ke sepuluh tahun yang lalu, tepat saat dirinya masih menjadi pendatang baru di Wall Street. Menyadari bahwa pengembangan obat baru untuk menyembuhkan penyakitnya membutuhkan biaya yang luar biasa besar, Si-heon pun bertekad untuk kembali mengumpulkan kekayaan dalam jumlah fantastis. Namun kali ini, uang bukan sekadar soal kesuksesan. Kelangsungan hidupnya bergantung pada itu…",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "021bde35-db84-4e80-81f7-44d6c1fa7744",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 43
+    },
+    {
+      "chapter_id": "263858a7-9612-4882-bdde-2c18462de829",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "7cb12175-6bc1-4486-a731-c58f31a83b37",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "ce9078f6-e30a-4b51-8746-87724032e2c5",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "55a71deb-7b7b-42fb-a3cd-806f81f523f5",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "eda3200d-144e-4915-b751-b4602c616a68",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "7c9e4cec-a8d6-4023-bea2-2a91cffbc5af",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "bb60dab4-f003-4483-81c8-76bdb9e16e15",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "3c9fbf1c-6591-49be-ae39-c46bf2e0c5f8",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 50
+    },
+    {
+      "chapter_id": "385fa05d-49a5-4ee7-b72a-b292a4f5125a",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 49
+    },
+    {
+      "chapter_id": "0a1b4aa5-70f6-4622-8f0d-788d2a7a320f",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 42
+    }
+  ]
+}
