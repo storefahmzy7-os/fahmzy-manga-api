@@ -1,0 +1,22 @@
+{
+  "chapter_id": "a849db19-1acf-499c-8dae-237c55ca9160",
+  "manga_id": "5c612573-fe38-42df-8618-dc3de1c9d04a",
+  "komik": "Solo Leveling",
+  "folder_chapter": "cp10",
+  "chapter_number": 10,
+  "label": "Chapter 10",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Solo Leveling/Chapter/cp10/001.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/002.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/003.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/004.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/005.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/006.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/007.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/008.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/009.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/010.jpg",
+    "api/komik/Solo Leveling/Chapter/cp10/011.jpg"
+  ]
+}
