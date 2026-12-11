@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 87,
+  "total_komik": 88,
   "komik": [
+    {
+      "manga_id": "6cd3ba19-a8b3-4c49-af9a-13e739b432db",
+      "title": "Wall Street Genius’s Time-Limited Investment Method",
+      "folder": "Wall Street Genius’s Time-Limited Investment Method",
+      "cover": "api/komik/Wall Street Genius’s Time-Limited Investment Method/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "dfb6bb8a-e703-4038-adbc-c5a330e4f27a",
       "title": "Shut Up, Evil Dragon! I don’t want to raise a child with you anymore",
