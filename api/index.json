@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 82,
+  "total_komik": 83,
   "komik": [
+    {
+      "manga_id": "2b614e49-fbc3-49a7-b9c0-0c35fc4caa07",
+      "title": "A Regressor’s Tale of Cultivation",
+      "folder": "A Regressor’s Tale of Cultivation",
+      "cover": "api/komik/A Regressor’s Tale of Cultivation/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "42a015ae-107b-4634-a14c-9b9f9ecbf404",
       "title": "The Youngest Son Of A Rich Family",
