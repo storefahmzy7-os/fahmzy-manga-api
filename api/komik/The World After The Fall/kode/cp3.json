@@ -1,0 +1,26 @@
+{
+  "chapter_id": "e7ff5905-4325-4d34-96a4-23efb57424ee",
+  "manga_id": "daf22638-d5ef-4060-af9a-f7a0b925fcb9",
+  "komik": "The World After The Fall",
+  "folder_chapter": "cp3",
+  "chapter_number": 3,
+  "label": "Chapter 3",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/The World After The Fall/Chapter/cp3/001.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/002.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/003.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/004.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/006.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/005.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/007.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/010.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/009.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/008.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/013.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/015.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/014.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/011.jpg",
+    "api/komik/The World After The Fall/Chapter/cp3/012.jpg"
+  ]
+}
