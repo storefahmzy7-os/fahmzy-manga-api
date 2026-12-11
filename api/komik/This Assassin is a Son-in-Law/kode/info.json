@@ -1,0 +1,100 @@
+{
+  "manga_id": "17d2e230-e887-481a-8cdd-16e2904702a1",
+  "title": "This Assassin is a Son-in-Law",
+  "folder": "This Assassin is a Son-in-Law",
+  "cover": "api/komik/This Assassin is a Son-in-Law/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "7",
+  "description": "Di dunia gelap, dia adalah Assassin King — pemimpin dari organisasi wolf, dikenal sebagai “Wolf King.” karena gagal dalam sebuah misi, dia terluka parah dan kembali ke Huaxia. Demi mengungkap kebenaran di balik masa lalu orang tuanya serta memenuhi wasiat terakhir ayahnya, dia jadi menantu di keluarga Feng. Sejak saat itu, dia bukan lagi Wolf King, melainkan Jiang Hao. Setahun yang lalu, dunia bawah mengumumkan bahwa “Wolf King” telah gugur dalam misi yang gagal. Kini, dengan identitas Jiang Hao, ia menyembunyikan taringnya di dalam kota, dan memulai balas dendam serta pembantaian gila di tengah kota.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "a28b8df0-1ce5-4875-8860-278d4fdd04bd",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "f216bd0f-e167-4b5b-ab03-874f4af831e8",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "5c0438f7-46b8-4d05-8d87-d6bc3f11ec08",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "c0610583-e7a3-4200-bc0c-3e28711b0826",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "6aaa684b-981a-4ce1-a359-e665c4ad8758",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "e21a935c-1900-4bcd-8c54-387cf5436e63",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "70fd27c7-980a-492e-9c13-ab677f6835a1",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "aabce597-6dad-4106-97d3-9c579d5215b4",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "6f7e7334-c499-4a1f-8432-afb3181ea9db",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "4562842a-8fe5-4f2a-90b3-1d94ecc1ba9f",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "e231ff14-2347-41f8-a1fa-ad43b693cdab",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 15
+    }
+  ]
+}
