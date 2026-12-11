@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 75,
+  "total_komik": 76,
   "komik": [
+    {
+      "manga_id": "eda86a93-42fc-4442-a672-da8f1c2f5624",
+      "title": "Shinigami Ranking",
+      "folder": "Shinigami Ranking",
+      "cover": "api/komik/Shinigami Ranking/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "10",
+      "total_chapters": 12
+    },
     {
       "manga_id": "727a1e2e-73e9-4a21-a948-2ad2568243d3",
       "title": "Only I Have An EX-Grade Summon",
