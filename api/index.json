@@ -671,7 +671,8 @@
       "folder": "The Regressed Mercenary’s Machinations",
       "cover": "api/komik/The Regressed Mercenary’s Machinations/Label/cover.jpg",
       "rating": "9.7",
-      "total_chapters": 10
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
