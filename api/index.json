@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 96,
+  "total_komik": 97,
   "komik": [
+    {
+      "manga_id": "caf1c938-7512-4850-9b60-9c15f9dca173",
+      "title": "The Beginning After The End",
+      "folder": "The Beginning After The End",
+      "cover": "api/komik/The Beginning After The End/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7.5",
+      "total_chapters": 12
+    },
     {
       "manga_id": "66c09939-2ad6-4d9f-860e-5917af28ed8a",
       "title": "The Bully In-Charge",
