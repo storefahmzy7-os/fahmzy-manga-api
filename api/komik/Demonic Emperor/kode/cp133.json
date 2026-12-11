@@ -1,0 +1,21 @@
+{
+  "chapter_id": "f8acc810-a15b-46ad-aa96-684cfaf02e2e",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+  "komik": "Demonic Emperor",
+  "folder_chapter": "cp133",
+  "chapter_number": 133,
+  "label": "Chapter 133",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Demonic Emperor/Chapter/cp133/001.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/002.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/003.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/004.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/005.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/006.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/007.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/008.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/009.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp133/010.jpg"
+  ]
+}
