@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 78,
+  "total_komik": 79,
   "komik": [
+    {
+      "manga_id": "73a836fe-373e-4645-a5d9-a517922be4d3",
+      "title": "SSS-Class Suicide Hunter",
+      "folder": "SSS-Class Suicide Hunter",
+      "cover": "api/komik/SSS-Class Suicide Hunter/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.7",
+      "total_chapters": 12
+    },
     {
       "manga_id": "5b785cc3-edb0-489e-8c78-d199e6543413",
       "title": "Academy’s Undercover Professor",
