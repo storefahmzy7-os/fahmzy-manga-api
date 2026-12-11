@@ -206,7 +206,8 @@
       "folder": "Eleceed",
       "cover": "api/komik/Eleceed/Label/cover.jpg",
       "rating": "8.7",
-      "total_chapters": 100
+      "total_chapters": 12,
+      "country_id": "KR"
     },
     {
       "manga_id": "703f6c7a-ad78-4d50-b5cc-c768c0a12fdb",
