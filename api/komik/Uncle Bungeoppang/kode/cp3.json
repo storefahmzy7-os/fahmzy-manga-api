@@ -1,0 +1,23 @@
+{
+  "chapter_id": "ed793cff-ac5f-4ef8-bd66-e89f9c8c140f",
+  "manga_id": "25c4695d-197e-4022-b136-67c3b8a95031",
+  "komik": "Uncle Bungeoppang",
+  "folder_chapter": "cp3",
+  "chapter_number": 3,
+  "label": "Chapter 3",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/001.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/002.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/003.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/004.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/005.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/006.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/007.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/008.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/009.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/010.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/011.jpg",
+    "api/komik/Uncle Bungeoppang/Chapter/cp3/012.jpg"
+  ]
+}
