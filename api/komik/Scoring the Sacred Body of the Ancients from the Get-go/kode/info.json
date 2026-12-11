@@ -1,0 +1,52 @@
+{
+  "manga_id": "97a574aa-5746-4353-ab94-9e5ca22b9346",
+  "title": "Scoring the Sacred Body of the Ancients from the Get-go",
+  "folder": "Scoring the Sacred Body of the Ancients from the Get-go",
+  "cover": "api/komik/Scoring the Sacred Body of the Ancients from the Get-go/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "7",
+  "description": "Jun Xiaoyao dipindahkan ke dunia mistis dan menjadi Divine Child dari Klan Kuno. Dia memiliki latar belakang yang tak terkalahkan, bakat yang tak tertandingi, dan bahkan sistem check-in, yang memungkinkan dia memperoleh Tubuh Suci Kuno yang Tercapai di awal kehidupan barunya. Dia memperoleh Kekuatan Penguasa Gajah Ilahi, hadiah bintang enam, dari check-in di Tablet Lama Taiyue. Dia memperoleh Tulang Supremasi, hadiah bintang tujuh, dengan check-in di Perjamuan Sepuluh Tahun miliknya. Dia memperoleh Kuali Qi Semua Makhluk, hadiah bintang delapan, dengan check in di Aula Mistik Perunggu. Dia memperoleh Metode Besar Penggabungan Kebebasan, hadiah bintang sepuluh, dengan check-in di Samudra Tanpa Batas. Dia duduk di atas awan bertahun-tahun kemudian, dengan pedangnya mengarah ke langit, berkata, “Aku sendiri yang akan memerintah langit dan bumi. Aku akan menjadi puncak di ujung jalan mistik!”",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "5d2e1d4f-f24b-4e40-a948-4dda431b53c6",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "87c53c28-60c5-487d-90d7-950e90e7f58d",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "075783d7-5729-443f-8caa-9d12469c8bb0",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "fbadc3c6-d511-4d0b-a5f9-4906c3b7b51a",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "607fac11-5246-44ac-9420-d4f79970c101",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 25
+    }
+  ]
+}
