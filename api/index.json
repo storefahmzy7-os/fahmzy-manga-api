@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 91,
+  "total_komik": 92,
   "komik": [
+    {
+      "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
+      "title": "Omniscient Reader’s Viewpoint",
+      "folder": "Omniscient Reader’s Viewpoint",
+      "cover": "api/komik/Omniscient Reader’s Viewpoint/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.4",
+      "total_chapters": 100
+    },
     {
       "manga_id": "97a574aa-5746-4353-ab94-9e5ca22b9346",
       "title": "Scoring the Sacred Body of the Ancients from the Get-go",
