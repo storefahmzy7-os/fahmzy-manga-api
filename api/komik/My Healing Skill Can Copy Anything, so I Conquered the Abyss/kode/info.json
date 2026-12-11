@@ -1,0 +1,100 @@
+{
+  "manga_id": "8a049260-17f3-41a4-b7a6-9168084a5ed5",
+  "title": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
+  "folder": "My Healing Skill Can Copy Anything, so I Conquered the Abyss",
+  "cover": "api/komik/My Healing Skill Can Copy Anything, so I Conquered the Abyss/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "7",
+  "description": "Di dunia tempat orang-orang membangkitkan kelas profesional demi melawan invasi monster dan menjelajahi The Abyss yang berbahaya, Lin Ye diberi kesempatan kedua setelah kehidupan sebelumnya yang dipenuhi penyesalan. Bertekad untuk tidak mengulangi kesalahan masa lalu, dia berakhir mengambil peran sebagai seorang healer—hanya untuk menyadari bahwa bakat uniknya mengubah kelas yang seharusnya menjadi pendukung ini menjadi sesuatu yang jauh lebih dahsyat. Dengan memulihkan orang lain, dia dapat menyalin kemampuan, atribut, hingga bakat mereka, memungkinkannya tumbuh menjadi lebih kuat melalui cara-cara yang tak terduga seraya ia menantang kedalaman The Abyss.",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "5be80901-1c5d-41f7-9ed2-44974de9d38e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "6a701ea5-54bf-43dc-8966-8d892f8e40cc",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "b11441e7-002d-4257-98f0-f8da83aee9ec",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "55387e71-aacb-4f7f-997d-e97fd7fd6bc4",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "c236ed9a-f1ec-4cef-8777-8844070d26d3",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "6f937649-9130-4fb8-9f0f-d244c3d273f2",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "79a0fd4f-805c-4c80-82d7-c53d6b7f9ca2",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "032b90cd-93aa-42d0-8ef8-7ba177b2817d",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "43545025-7cc0-4195-8e19-662df2150059",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "d697f0f9-2e4b-4d2c-b57e-d3ef26541e16",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "f0800cc7-b3b1-4f50-be8a-dbd9f94d823b",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 5
+    }
+  ]
+}
