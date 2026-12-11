@@ -1,0 +1,108 @@
+{
+  "manga_id": "f631bb15-c9c2-4442-afc9-0e5bdb4e01e5",
+  "title": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
+  "folder": "Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning",
+  "cover": "api/komik/Global Superpowers Awakening the Zixiao Divine Thunder at the Beginning/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "7.5",
+  "description": "Di dunia Blue Star, Binatang Buas merajalela. Setiap orang bisa membangkitkan sebuah Kemampuan dan menjadi pembangkit tenaga listrik, menguasai wilayah mereka sendiri! Namun, Xu Jingming yang telah bertransmigrasi hanya memiliki Kemampuan Peringkat-E. Untungnya, Sistem Biru Tua muncul dan meningkatkan Kemampuan Arus Lemah Peringkat-E miliknya menjadi Petir Ilahi Cakrawala Ungu Peringkat-S! Membunuh Binatang Buas memberinya Poin Kemampuan! 1.500.000 Poin Kemampuan… Petir Ilahi Cakrawala Ungu berevolusi! Petir Ilahi Kekacauan rank-SSS!",
+  "total_chapters": 12,
+  "chapters": [
+    {
+      "chapter_id": "b687b286-0e6a-461d-b914-4b97bd129b7a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "0f880b0b-7862-4ac3-9eda-c137ddc0dbb8",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "8656d834-a468-4bcc-9773-fbaeaefcb78f",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "d192f631-f03e-4244-a64d-c8a6a9f8485f",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "9d6e38fd-0bdc-404e-a9f7-1363eec63a08",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "8f9b3bf3-f250-4c75-846c-047bd4606d67",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "d09a61a5-7a07-4cf8-9175-cda87e8ae4ee",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "4006a059-c53b-4094-9216-285fb4d1d253",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "fbde82b4-96e6-41ae-9bab-73859fa49f91",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "7d9caf79-3f74-4356-b96e-293e2f940c1b",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "6a68bfbd-4bc7-4ece-a590-4dafad08df76",
+      "chapter_number": 11,
+      "label": "Chapter 11",
+      "folder": "cp11",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "1ee06fc5-f730-4f43-8bdf-1beccbf04cf3",
+      "chapter_number": 12,
+      "label": "Chapter 12",
+      "folder": "cp12",
+      "label_image": "",
+      "total_pages": 21
+    }
+  ]
+}
