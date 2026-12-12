@@ -1,0 +1,92 @@
+{
+  "manga_id": "9397481d-89f0-468b-a60e-01ee5eec1d59",
+  "title": "Killer Peter",
+  "folder": "Killer Peter",
+  "cover": "api/komik/Killer Peter/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7.5",
+  "description": "Kolaborasi dari author White Blood Im Lina dan How to Fight Kim Jeonghyun Si Pembunuh Tua yang dikhianati telah kembali Namun tidak ada yang mengenaliku Kalau begitu akulah yang terkuat",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "b9b6e01d-13ea-42c2-bed0-d74a8022b7f0",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 58
+    },
+    {
+      "chapter_id": "e72095d8-9665-46ac-bb29-39892fe408d9",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "cdab79fd-25ea-43c8-a07f-38421cc390cc",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "a0cdd396-f4bd-4ab9-86ee-1a979986e3e0",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "ef14eb37-a5a5-468b-815e-99d97f681abd",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "fdb5481a-cc80-4ed6-b6ff-cc4ebd9354b1",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "b3b64688-4da9-43bb-9040-281d11dc5764",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "c6d8a79d-a606-4c8e-81f7-32487622d548",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "8c0cfa32-9d63-4cb8-b8aa-8a6e8005986f",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "2a67cb47-9faf-456d-8e13-72f2963d299c",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 20
+    }
+  ]
+}
