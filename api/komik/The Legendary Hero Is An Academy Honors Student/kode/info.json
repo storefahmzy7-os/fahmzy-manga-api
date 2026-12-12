@@ -1,0 +1,92 @@
+{
+  "manga_id": "103ec374-ff4d-411f-96f2-bbd30629e3d1",
+  "title": "The Legendary Hero Is An Academy Honors Student",
+  "folder": "The Legendary Hero Is An Academy Honors Student",
+  "cover": "api/komik/The Legendary Hero Is An Academy Honors Student/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.6",
+  "description": "Aku adalah Hero yang Hebat, Tapi kenapa hanya aku saja yang tidak tercatat dalam sejarah? Saat di Age of Despair, Zaman Keputusasaan, Kyle berhasil mengalahkan Erebos, sang awal mula kejahatan. Kemudian 5000 tahun berlalu, dia bereinkarnasi sebagai Leo bersama dengan ingatan masa lalunya yang masih utuh. Rekan-rekannya ada, The Brave Arron, The Divine Blacksmith Dweno, The Poet of Stars Luna, dan The Wise King Lysinas. Mereka semua disebut-sebut sebagai Hero yang hebat. Akan tetapi pada “Hero Record”, pemberian langit yang mencatat pencapaian para Hero selama berabad-abad, sama sekali tidak mencantumkan nama Kyle, dan orang-orang masa kini menganggapnya sebagai karakter fiksi. Tidak terima dengan kenyataan yang dihadapinya, Leo mendaftar di Akademi Lumene, Akademi Hero yang menyimpan “Hero Record”. “Baiklah. Sepertinya aku akan menjadi siswa terbaik untuk mencari tahu kenapa aku dihapuss dari sejarah.”",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "9935756a-44a0-4915-8fb6-301dcae07e62",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "0ff58b60-e731-4ae4-8ec0-b47d243f9168",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "74f8ad07-4455-4792-99e6-5f0d9fc07e10",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "f8ea0e1e-63e3-4072-857d-41c72b41f0d4",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "e1ce6e2e-fa23-40ad-93f4-d56ac2fb7d05",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "c204fa12-158d-45f1-9ca0-1b963319ff08",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "9f02b252-76c1-43f6-9398-a6891a8a0196",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "4e55ba64-d95c-4018-b7f2-7cc5fa91d028",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "50c2a52c-287f-4241-a964-be2a57d2d129",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "97d727b5-4dba-48c5-b24a-1008f8ac3d9a",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 21
+    }
+  ]
+}
