@@ -1,0 +1,92 @@
+{
+  "manga_id": "67f305ac-d1d7-428a-bb43-67a43f657b59",
+  "title": "Leveling With God",
+  "folder": "Leveling With God",
+  "cover": "api/komik/Leveling With God/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "> [!warning] > **<Despair that reach the skies>** > **<Gloom trapped in a swamp>** > **<One Who Couldnt be Born>** > **<Foolish Calamity>** Hanya dengan menatap mereka saja manusia biasa bisa kehilangan nyawa mereka Mereka membuat dunia jatuh dalam kegelapan. setelah puluhan tahun bertarung survivor terakhir mendapatkan kesimpulan > \"Inner takkan bisa mengalahkan Outer\" Pada Saat itu `Chronos` yang bisa memanipulasi waktu mengorbankan dirinya untuk memutarbalikkan waktu > Jika Begini kita takkan bisa menang. Kembali ke time line dunia lama! Manusia yang dipilih oleh semua `Inner Gods` untuk kembali ke masa lalu, manusia terakhir yang bisa mendaki Tower dan manusia yang juga dapat bertarung dengan dewa hinggal akhir, dialah > Kim Yuwon",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "1a2aa788-cf55-4adc-8e53-7016402e1424",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "84f36d25-ec28-4baf-9417-d8a0efb96d6d",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "92539864-83c4-4c27-8598-4feb6da44bdb",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "f32b7081-9883-4e56-ad35-42409b1c3e88",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "f47c7b36-1d2b-422f-ace3-75955378150c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "fa55beb1-7ee8-4b1c-b9a4-59286f623562",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "179576fd-4f8b-428d-aa7f-ceb721f14f9a",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "6a449d34-f041-478e-95b2-ddb2a88144ae",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 43
+    },
+    {
+      "chapter_id": "dc281568-ab0c-4184-b25a-bd895bedee67",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "b661b6a1-1c4b-4f96-b021-03010f161afe",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 41
+    }
+  ]
+}
