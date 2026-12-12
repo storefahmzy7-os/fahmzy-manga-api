@@ -1,0 +1,20 @@
+{
+  "chapter_id": "e828590a-aed2-42e7-acb3-962d506b2db7",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+  "komik": "Demonic Emperor",
+  "folder_chapter": "cp368",
+  "chapter_number": 368,
+  "label": "Chapter 368",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Demonic Emperor/Chapter/cp368/001.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/002.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/003.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/004.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/005.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/006.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/007.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/008.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp368/009.jpg"
+  ]
+}
