@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 116,
+  "total_komik": 117,
   "komik": [
+    {
+      "manga_id": "a0b5651b-584b-4f5b-a4aa-8a68c15320c0",
+      "title": "Childhood Friend Of The Zenith",
+      "folder": "Childhood Friend Of The Zenith",
+      "cover": "api/komik/Childhood Friend Of The Zenith/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.7",
+      "total_chapters": 100
+    },
     {
       "manga_id": "dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
       "title": "I Took over The Academy With a Single Sashimi Knife",
