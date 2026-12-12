@@ -1,0 +1,92 @@
+{
+  "manga_id": "57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
+  "title": "Legend of Northern Blade",
+  "folder": "Legend of Northern Blade",
+  "cover": "api/komik/Legend of Northern Blade/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.2",
+  "description": "Ketika dunia diliputi kegelapan oleh Malam Sunyi Seniman Bela Diri dari seluruh tempat berkumpul untuk membentuk Sekte Surgawi Utara Dengan kekuatan luar biasa dari Sekte Surgawi Utara Silent Night didesak mundur jauh dan orangorang mulai menikmati kedamaian sekali lagi Namun seiring berjalannya waktu para seniman bela diri dari daratan mulai berkonspirasi melawan Sekte Surgawi Utara dan akhirnya menyebabkan kematian Pemimpin Sekte Generasi Keempat Jin KwanHo Ketika semua orang meninggalkan sekte putra satusatunya Jin KwanHo Jin MuWon tertinggal MuWon tidak pernah belajar apapun tentang seni bela diri tetapi ia akhirnya menemukan Teknik Martial diamdiam ditinggalkan oleh ayahnya dan mulai memperoleh seni bela diri dari Sekte Surgawi Utara Lalu suatu hari seorang gadis misterius muncul di hadapan MuWon",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "fd1bb1da-1087-489a-97fa-edab96cd4804",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "abd5f79f-a19e-425b-8cc2-4513ca81f140",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "51b15728-8eaa-43f0-957d-858d198c9388",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "b72d9eb6-d793-46b8-addc-443befd143ad",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "c10e8803-b3c1-49b6-afdc-dcb5dc7ee629",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "6828d3bc-7d7e-447a-823c-7db6477007f7",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "d29ea057-070a-4cf1-8341-feafb2de91d8",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "1f367209-ac4d-449e-9aae-00bc9a1d8d11",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "a68ce7fb-f2e3-4bcb-81dc-239b057fc0c8",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "a4fcff8d-f7b2-4478-ac68-eeeb2d4fd87b",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 19
+    }
+  ]
+}
