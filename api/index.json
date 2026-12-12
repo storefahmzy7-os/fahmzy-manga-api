@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 105,
+  "total_komik": 106,
   "komik": [
+    {
+      "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
+      "title": "The Great Mage Return After 4000 Years",
+      "folder": "The Great Mage Return After 4000 Years",
+      "cover": "api/komik/The Great Mage Return After 4000 Years/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.1",
+      "total_chapters": 100
+    },
     {
       "manga_id": "e9a591f3-5068-4c2c-b1e0-ee9d6999b652",
       "title": "Standard Of Reincarnation",
