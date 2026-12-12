@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 103,
+  "total_komik": 104,
   "komik": [
+    {
+      "manga_id": "e4e70fb1-c2eb-4b84-be6a-42c1cbe5220c",
+      "title": "Return Of Frozen Player",
+      "folder": "Return Of Frozen Player",
+      "cover": "api/komik/Return Of Frozen Player/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8",
+      "total_chapters": 100
+    },
     {
       "manga_id": "906b7e73-e438-44b7-9f77-ba6bb0188d88",
       "title": "Regressing As The Reincarnated Bastard Of The Sword Clan",
