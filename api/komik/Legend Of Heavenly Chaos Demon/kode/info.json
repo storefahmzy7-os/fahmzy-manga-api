@@ -1,0 +1,92 @@
+{
+  "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
+  "title": "Legend Of Heavenly Chaos Demon",
+  "folder": "Legend Of Heavenly Chaos Demon",
+  "cover": "api/komik/Legend Of Heavenly Chaos Demon/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.4",
+  "description": "Dari studio yang banyak membawakan komik favorit kalian REDICE dan penulis yang membawakan Nano Machine dan Absolute Sword Sense Jeong sang Slaughtering Scythe Demon merasakan kesenangan dalam membunuh orang lain Dia kebetulan terlihat seperti Mok Gyeongwoon Tuan Muda Ketiga dari Mok Sword Manor Kalau kau ingin berpurapura menjadi diriku dan menjalani hidupku aku akan mengeluarkanmu dari penjara ini Apa kau sungguh akan memberikan aku kesempatan itu Ahhh Dia membunuh Tuan Muda Ketiga dan menjalani hidupnya berpurapura menjad dirinya Apakah Mok Gyeongwoon yang palsu akan bertahan di kehidupan ini Sang pembunuh berantai memulai hidupnya sebagai Tuan Muda Ketiga dari Mok Sword Manor yang hebat INPO Legend Of Heavenly Chaos Demon terjadi 800 Tahun lalu sebelum Cheon Yeo Woon Nano Machine Dan Soh Woonhwi Absolute Sword Sense terjadi 1000 Tahun lalu sebelum Cheon Yeo Woon Nano Machine",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "bf740f1f-4765-4390-843b-e9e13bcaf337",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "a7db5491-e6fe-428c-95e4-8fa92ee39b6a",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "ccff6a56-5016-444c-90db-d2d67625a07a",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "256dc069-7ede-4f8d-9ffd-d1dd6a9c03b2",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "22a3f3ad-128d-4b2f-891a-ca0c56863180",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "e213d222-b1dd-4610-933f-e414d41430ff",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "12994aa2-b4b8-4b8a-b5bb-071fc09321f5",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "c2b74f2e-8895-41c4-8efb-ae5e74bc5b54",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "5e88adcf-d1c3-4878-9ce3-844e36ff9ba7",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "94fec1d2-4c81-47cc-9c36-ce1afe1d839d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 21
+    }
+  ]
+}
