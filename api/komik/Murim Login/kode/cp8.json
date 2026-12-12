@@ -1,0 +1,24 @@
+{
+  "chapter_id": "7fd9fcd1-f2ef-493d-a5b7-3395c52fb1a8",
+  "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
+  "komik": "Murim Login",
+  "folder_chapter": "cp8",
+  "chapter_number": 8,
+  "label": "Chapter 8",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Murim Login/Chapter/cp8/001.jpg",
+    "api/komik/Murim Login/Chapter/cp8/002.jpg",
+    "api/komik/Murim Login/Chapter/cp8/003.jpg",
+    "api/komik/Murim Login/Chapter/cp8/004.jpg",
+    "api/komik/Murim Login/Chapter/cp8/005.jpg",
+    "api/komik/Murim Login/Chapter/cp8/006.jpg",
+    "api/komik/Murim Login/Chapter/cp8/007.jpg",
+    "api/komik/Murim Login/Chapter/cp8/008.jpg",
+    "api/komik/Murim Login/Chapter/cp8/009.jpg",
+    "api/komik/Murim Login/Chapter/cp8/010.jpg",
+    "api/komik/Murim Login/Chapter/cp8/011.jpg",
+    "api/komik/Murim Login/Chapter/cp8/012.jpg",
+    "api/komik/Murim Login/Chapter/cp8/013.jpg"
+  ]
+}
