@@ -1,0 +1,92 @@
+{
+  "manga_id": "724e04ff-14cd-4172-9ebf-980eaf6b8510",
+  "title": "Chronicles Of The Martial God’s Return",
+  "folder": "Chronicles Of The Martial God’s Return",
+  "cover": "api/komik/Chronicles Of The Martial God’s Return/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.3",
+  "description": "Manhwa Baru dari Studio DC Webtoon yang juga mengerjakan Leveling With God Ultimate Martial Divine Demon Dan Woohyun disegel karena dia terlalu kuat untuk ditangani dunia Setelah satu milenium berlalu dia dilepaskan dari segelnya dan merasa semuanya tidak ada artinya saat dia berkeliaran di ganggang belakang Tepat saat dia jatuh karena dia muak dengan dunia sebuah tangan kecil muncul di depannya Apa ini tanya Dan Woohyun Sebuah pangsit jawabnya Ini adalah pertama kalinya dalam hidupnya ada seseorang yang bersikap baik padanya tanpa niat tersembunyi dan itu mengubah nasibnya Chronicle dari seorang Martial God yang melintasi ribuan tahun ruang dan waktu",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "ae7b9c3d-624a-49c5-878a-dc416f9d87ee",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "0789718e-09ec-4cae-a3ba-c4a5c11365df",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "ffab4182-5260-497b-bdd2-488fe4dfd834",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "74086e3d-5428-4b1e-9aa4-6f0fc623e68c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "e600f6b2-333f-4143-983f-88454ea01ce1",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 7
+    },
+    {
+      "chapter_id": "e43f9d4b-6780-46c5-9486-8fb91fc38f52",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "7b148f8f-3cf5-4355-a91c-f558af1d4cd8",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 7
+    },
+    {
+      "chapter_id": "ef15a811-6d97-4cc5-ba88-f06b5a27848c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "4a473b5b-08a2-421b-9e88-befd3f71d288",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "05d6dc9d-40f6-472f-9513-e125a790a498",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 10
+    }
+  ]
+}
