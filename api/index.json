@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 131,
+  "total_komik": 132,
   "komik": [
+    {
+      "manga_id": "2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
+      "title": "Superhuman Battlefield",
+      "folder": "Superhuman Battlefield",
+      "cover": "api/komik/Superhuman Battlefield/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.5",
+      "total_chapters": 100
+    },
     {
       "manga_id": "db3daa3b-3799-40c4-b4b7-fc06b0cbba8d",
       "title": "My Disciples Are All Big Villains",
