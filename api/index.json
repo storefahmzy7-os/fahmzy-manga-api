@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 98,
+  "total_komik": 99,
   "komik": [
+    {
+      "manga_id": "11adc193-f845-47c2-9740-1b696ccb5ec7",
+      "title": "Terminally-Ill Genius Dark Knight",
+      "folder": "Terminally-Ill Genius Dark Knight",
+      "cover": "api/komik/Terminally-Ill Genius Dark Knight/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
     {
       "manga_id": "5ddf5f28-d316-4327-9db6-126db7d754fa",
       "title": "The Dark Magician Transmigrates After 66666 Years",
