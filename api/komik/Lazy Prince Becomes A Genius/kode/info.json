@@ -1,0 +1,92 @@
+{
+  "manga_id": "37e72b5f-6a11-4603-9b35-738e4a1d9997",
+  "title": "Lazy Prince Becomes A Genius",
+  "folder": "Lazy Prince Becomes A Genius",
+  "cover": "api/komik/Lazy Prince Becomes A Genius/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.1",
+  "description": "Setelah menyaksikan kematian ibunya yang mengejutkan Airen Farreira muda menggunakan tidur untuk melarikan diri dari kenyataan yang menyakitkan membuatnya mendapat julukan tuan yang malas Namun terlepas dari ejekan dan bisikan orang lain Airen tidak berniat mengubah cara hidupnya Tetapi ketika suatu hari dia terbangun dari mimpi tentang seorang pendekar pedang misterius lintasan hidupnya berubah total",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "2ad6b8ee-2223-4156-b0c7-5b71c4329410",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 57
+    },
+    {
+      "chapter_id": "f7c78a9d-95e2-4381-8b46-1fe05a3289a3",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 42
+    },
+    {
+      "chapter_id": "25a990c1-0980-4999-a9f7-0c0aee79e0b8",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "b9377565-c996-41be-8a7b-2bbaa27151bb",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 50
+    },
+    {
+      "chapter_id": "4e37311f-775d-4d22-a677-40e1ea207811",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 42
+    },
+    {
+      "chapter_id": "0221f649-d1ca-450d-8263-79adb9d73a81",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 46
+    },
+    {
+      "chapter_id": "97febaf8-3734-4de3-8fb7-e3ffb9f62810",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "89f4208c-c737-4a5f-9dc8-12ef98987c50",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 41
+    },
+    {
+      "chapter_id": "99dafe44-523d-48bd-af4f-9199301fd5bb",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "5ea44ddf-4128-4913-a7ea-83612e4dba9d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 46
+    }
+  ]
+}
