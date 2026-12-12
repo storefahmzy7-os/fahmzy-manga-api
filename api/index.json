@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 104,
+  "total_komik": 105,
   "komik": [
+    {
+      "manga_id": "e9a591f3-5068-4c2c-b1e0-ee9d6999b652",
+      "title": "Standard Of Reincarnation",
+      "folder": "Standard Of Reincarnation",
+      "cover": "api/komik/Standard Of Reincarnation/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7",
+      "total_chapters": 100
+    },
     {
       "manga_id": "e4e70fb1-c2eb-4b84-be6a-42c1cbe5220c",
       "title": "Return Of Frozen Player",
