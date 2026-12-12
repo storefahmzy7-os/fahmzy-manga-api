@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 102,
+  "total_komik": 103,
   "komik": [
+    {
+      "manga_id": "906b7e73-e438-44b7-9f77-ba6bb0188d88",
+      "title": "Regressing As The Reincarnated Bastard Of The Sword Clan",
+      "folder": "Regressing As The Reincarnated Bastard Of The Sword Clan",
+      "cover": "api/komik/Regressing As The Reincarnated Bastard Of The Sword Clan/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.4",
+      "total_chapters": 100
+    },
     {
       "manga_id": "2835965e-14ff-4344-9489-222489a384f4",
       "title": "I Obtained a Mythic Item",
