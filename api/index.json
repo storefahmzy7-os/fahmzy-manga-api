@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 108,
+  "total_komik": 109,
   "komik": [
+    {
+      "manga_id": "e08e1f17-f730-4f7d-bdc2-8d912f583e07",
+      "title": "Magic Academy’s Genius Blinker",
+      "folder": "Magic Academy’s Genius Blinker",
+      "cover": "api/komik/Magic Academy’s Genius Blinker/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.7",
+      "total_chapters": 100
+    },
     {
       "manga_id": "c44dc1b4-898d-404c-855e-910940c0496b",
       "title": "The Novel Extra (Remake)",
