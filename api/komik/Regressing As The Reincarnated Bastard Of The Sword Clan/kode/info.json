@@ -1,0 +1,92 @@
+{
+  "manga_id": "906b7e73-e438-44b7-9f77-ba6bb0188d88",
+  "title": "Regressing As The Reincarnated Bastard Of The Sword Clan",
+  "folder": "Regressing As The Reincarnated Bastard Of The Sword Clan",
+  "cover": "api/komik/Regressing As The Reincarnated Bastard Of The Sword Clan/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.4",
+  "description": "The Great Northern Wall The Dragon Knights The Lords of the Winter Mountains The Descendants of the Primordial Dragon Itu adalah berbagai julukan yang dimiliki oleh Grand Ducal Clan Ragnar yang membanggakan sejarah ribuan tahun Theo Ragnar meneguhkan tekadnya untuk mengincar tahta klan itu Rantai terkutuk ini tidak bisa lepas begitu saja Rantai ini harus dihancurkan dengan kekuatanku sendiri",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "73f1e738-a649-4f18-b040-dcc636f57d7b",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "aa51b9dc-902d-4544-8792-695e026c5fbe",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "b661d325-f49d-4cbe-82c3-f81d981e2e04",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "56bd4f5a-f77f-4cc4-ae0b-cf03ab110e98",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "db30e07c-09bb-4390-aa90-e46ee18ba377",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "b2914ed0-358b-42c2-9baf-05e07517a397",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "efc4f425-81ec-4b26-80f9-4eb246f6e3bb",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "0075c401-eec0-4ade-bd1d-1454ca031343",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "2178bc3d-cf54-4a44-9883-4b5b83309e2c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "8ff9aa21-89eb-4d68-bc10-faed30ccc53a",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 18
+    }
+  ]
+}
