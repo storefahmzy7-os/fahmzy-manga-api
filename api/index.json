@@ -790,7 +790,8 @@
       "folder": "Talent Swallowing Magician",
       "cover": "api/komik/Talent Swallowing Magician/Label/cover.jpg",
       "rating": "8.5",
-      "total_chapters": 10
+      "total_chapters": 100,
+      "country_id": "KR"
     },
     {
       "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
