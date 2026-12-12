@@ -1,0 +1,92 @@
+{
+  "manga_id": "e08e1f17-f730-4f7d-bdc2-8d912f583e07",
+  "title": "Magic Academy’s Genius Blinker",
+  "folder": "Magic Academy’s Genius Blinker",
+  "cover": "api/komik/Magic Academy’s Genius Blinker/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.7",
+  "description": "Oleh Studio yang membawakan Murim Login Karakter dengan tingkat kesulitan tertinggi dan performa terburuk Baek Yuseol dianggap sebagai karakter ingame sampah karena dia tidak bisa menggunakan sihir dalam latar fantasi di mana orang lain bisa menggunakannya Akan tetapi Dikarenakan ending yang salah didapatkan 90 dari Aether World telah dihancurkan Tolong raih True Ending Mendadak perkataan itu menggema dalam benakku sebelum aku transmigrasi ke dalam Aether World Anda bisa menggunakan skill Blink Kenapa aku memasuki karakter ini Blink adalah satusatunya sihir yang kupunya Bertahan hidup di antara para mage jenius di Akademi Stella aku menjadi Blink Mage yang terkenal",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "a381891f-1452-43f4-b400-769923ecd933",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "430882a8-4903-440e-9e24-c8c224cd8286",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "62b5eef8-d734-4908-97c7-069dbb5b460e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "ab0efa96-559a-4a7c-b39a-93e572819398",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "d05f0d36-9590-49c2-ad83-fb94c9761c20",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "3b3bf4e5-76c1-441e-9965-e39a6a05ccad",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "e767f63e-da1d-4bd8-b150-953ecdf5650a",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "a5ef91f7-d2f1-491c-bd34-e143624bdc22",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "0018386a-8bde-4073-a1f7-159db33da75f",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "7af8ca6c-3dd1-4bdd-9ac2-2f1ecd1a2020",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 17
+    }
+  ]
+}
