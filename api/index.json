@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 129,
+  "total_komik": 130,
   "komik": [
+    {
+      "manga_id": "82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
+      "title": "The Last Adventurer",
+      "folder": "The Last Adventurer",
+      "cover": "api/komik/The Last Adventurer/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.2",
+      "total_chapters": 100
+    },
     {
       "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
       "title": "The Ultimate of All Ages",
