@@ -1,0 +1,92 @@
+{
+  "manga_id": "dbc2c8b5-11c3-49ce-a04d-b458f1d2c326",
+  "title": "I Became The Tyrant Of A Defense Game",
+  "folder": "I Became The Tyrant Of A Defense Game",
+  "cover": "api/komik/I Became The Tyrant Of A Defense Game/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.7",
+  "description": "RPG Tower Defense Dungeon Attack! Aku Berhasil Menyelesaikan game yang belum pernah di selesaikan. Aku tiba-tiba pingsan dan terbangun di tempat yang tak dikenal. Ternyata aku telah masuk ke dalam game sampah super sulit ini. Aku akan menyelesaikan Game sampah ini apapun yang terjadi",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "1a39acf9-c358-4ee6-a9fe-bf4fd090a13d",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "e4cf5243-8667-4993-be87-bb9721b3e7c3",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "154ca911-eb89-4e88-88ba-82440b0287d5",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "4e641c46-71de-4cf2-9b8e-038a07a960da",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "598a5b75-3311-4f74-af66-3cc9040f64cb",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "02cce956-4458-4018-8ee0-649626bcbf76",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "a17f0a5a-ed9b-4d88-902d-343ac4cf3c80",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "b0a79fc0-8a9c-42f6-9b56-bd11140fa25c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "1eac1139-6bdc-41e1-b1b7-569a26075fa8",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "74941107-8188-45a1-b24a-1b1eb1645aab",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 17
+    }
+  ]
+}
