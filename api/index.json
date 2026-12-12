@@ -377,7 +377,8 @@
       "folder": "Legend Of Heavenly Chaos Demon",
       "cover": "api/komik/Legend Of Heavenly Chaos Demon/Label/cover.jpg",
       "rating": "9.4",
-      "total_chapters": 10
+      "total_chapters": 100,
+      "country_id": "KR"
     },
     {
       "manga_id": "c1b09df6-001d-4eec-ba58-d74d97ca3a36",
