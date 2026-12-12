@@ -1,0 +1,92 @@
+{
+  "manga_id": "e4e70fb1-c2eb-4b84-be6a-42c1cbe5220c",
+  "title": "Return Of Frozen Player",
+  "folder": "Return Of Frozen Player",
+  "cover": "api/komik/Return Of Frozen Player/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8",
+  "description": "Pemain Beku",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "bd4e5579-dedd-491f-8856-94e39890d833",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "897ed9d8-b363-4f2f-8a71-a8f424164f0f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "eb14dc9b-4151-475e-8814-9075949c07fe",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "42622753-1a41-47da-a6b5-e5b4f4a4a09a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "263e32ca-5e43-4b1d-9ece-6bc124ea1da0",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "130d241b-f8f9-4deb-8904-74eacdc27388",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "2f04f107-5bc6-4730-8fc8-dcf53603ba78",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "195e6ed5-ca39-4d77-8a00-702edf416754",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "1f428363-2737-481e-bc73-90c02ccdd4a9",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "28e3889c-2f69-4864-98f1-7ac1596c48c8",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 14
+    }
+  ]
+}
