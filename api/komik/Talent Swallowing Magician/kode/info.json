@@ -1,0 +1,92 @@
+{
+  "manga_id": "0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
+  "title": "Talent Swallowing Magician",
+  "folder": "Talent Swallowing Magician",
+  "cover": "api/komik/Talent Swallowing Magician/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Elric Melvinger Pewaris kekuasan dari keluarga sihir terkemuka Dia tidak memiliki Talent dari lahir sebagai akibatnya dia tidak bisa mempelajari ilmu sihir namun dia mendapatkan Blessing dari leluhurnya. Makan Demon Telan Demon Akan aku Kumpulkan Sebanyakbanyaknya demon dalam diriku dan dapatkan Sihir baru. Aku akan bertambah kuat. Sangat kuat sampai tidak ada yang mampu mengalahkanku.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "be6d7aeb-14a8-45dc-ada4-a5e626c06c71",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "e7f47a14-dbfa-4ec4-87b7-1672be4b2e69",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "469316b5-3e36-4c41-a8b2-804d41b7a025",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "213523c6-970b-44a5-b931-492d19190947",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "7595171d-49b3-4fef-9768-df8d2cf43c24",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "1718acf3-bfb0-4d58-9275-9164b0e7fdfb",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 7
+    },
+    {
+      "chapter_id": "c6ae64ce-d75a-44cf-bf22-f0f4d3a1d5f6",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 7
+    },
+    {
+      "chapter_id": "4c6f73a0-5f58-42c3-b4b6-d932d7b98488",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "6b943659-4f50-4ecc-9860-28a788144758",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "8ac77038-953b-44eb-ad30-759d0bcb657a",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 9
+    }
+  ]
+}
