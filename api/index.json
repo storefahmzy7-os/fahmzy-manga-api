@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 115,
+  "total_komik": 116,
   "komik": [
+    {
+      "manga_id": "dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
+      "title": "I Took over The Academy With a Single Sashimi Knife",
+      "folder": "I Took over The Academy With a Single Sashimi Knife",
+      "cover": "api/komik/I Took over The Academy With a Single Sashimi Knife/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
     {
       "manga_id": "68c84e47-3920-4c33-b004-fddf0e34c59f",
       "title": "Reaper Of The Drifting Moon",
