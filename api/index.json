@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 113,
+  "total_komik": 114,
   "komik": [
+    {
+      "manga_id": "224a765b-244a-42ff-8e63-c213f7c092a8",
+      "title": "Regressor Of The Fallen Family",
+      "folder": "Regressor Of The Fallen Family",
+      "cover": "api/komik/Regressor Of The Fallen Family/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.4",
+      "total_chapters": 100
+    },
     {
       "manga_id": "27eaf36a-fb72-4a73-b5f9-d53c03f88dd0",
       "title": "Leveling In The Future",
