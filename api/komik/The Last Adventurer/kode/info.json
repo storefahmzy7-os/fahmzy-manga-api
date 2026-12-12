@@ -1,0 +1,92 @@
+{
+  "manga_id": "82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
+  "title": "The Last Adventurer",
+  "folder": "The Last Adventurer",
+  "cover": "api/komik/The Last Adventurer/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.2",
+  "description": "Dari studio yang membawakan Solo Leveling dan Revenge of the IronBlooded Sword Hound The World After The End dan masih banyak lagi Sebuah Gate terbuka dan era petualangan pun dimulai Era ketakutan keputusasaan dan kesengsaraan saat di mana semuanya ambruk Dan era di mana semua orang menyerah untuk melawan Tetapi ada satu Adventurer yang tidak menyerah hingga akhir Hanya tersisa kau saja El Plaume Kau lah Adventurer terakhir Saat era petualangan berakhir sang Adventurer terakhir membawa keseluruhan cerita kembali ke titik awalnya",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "231d6a12-bdf8-45a3-b3f2-a6831ae570dc",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "a1832c9c-b411-428e-88fc-0a560551ba13",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "620df0a0-8a28-4f32-95d8-3a85adea4522",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "177ecec4-4561-45eb-b63f-97f46e6f1d8a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "8fe41db3-1427-4888-9e65-9631842fca62",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "7ab51d4b-0ee0-40fa-9bfb-0cd3fa450eb8",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "05303274-ad50-41ac-b797-27d4ddd67fdc",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "873540ce-c56f-4c48-8ab9-8101db7ec2f5",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "2fec2b7c-7c55-4bfb-bf03-79f4b2bf8410",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "d2f01ca0-197c-49e2-ac60-f28e858cb38f",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 15
+    }
+  ]
+}
