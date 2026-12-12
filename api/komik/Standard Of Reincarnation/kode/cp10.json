@@ -1,0 +1,19 @@
+{
+  "chapter_id": "bdaca438-11b8-44a1-98d4-a284d78c624d",
+  "manga_id": "e9a591f3-5068-4c2c-b1e0-ee9d6999b652",
+  "komik": "Standard Of Reincarnation",
+  "folder_chapter": "cp10",
+  "chapter_number": 10,
+  "label": "Chapter 10",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/001.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/002.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/003.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/004.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/005.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/006.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/007.jpg",
+    "api/komik/Standard Of Reincarnation/Chapter/cp10/008.jpg"
+  ]
+}
