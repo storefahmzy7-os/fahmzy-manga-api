@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 120,
+  "total_komik": 121,
   "komik": [
+    {
+      "manga_id": "9c356f48-035c-40b4-9834-c491e031fb0f",
+      "title": "From Goblin To Goblin God",
+      "folder": "From Goblin To Goblin God",
+      "cover": "api/komik/From Goblin To Goblin God/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "9.4",
+      "total_chapters": 100
+    },
     {
       "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
       "title": "Murim Login",
