@@ -1,0 +1,27 @@
+{
+  "chapter_id": "fdb5481a-cc80-4ed6-b6ff-cc4ebd9354b1",
+  "manga_id": "9397481d-89f0-468b-a60e-01ee5eec1d59",
+  "komik": "Killer Peter",
+  "folder_chapter": "cp6",
+  "chapter_number": 6,
+  "label": "Chapter 6",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Killer Peter/Chapter/cp6/001.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/002.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/003.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/004.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/005.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/006.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/007.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/008.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/009.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/010.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/011.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/012.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/013.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/014.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/015.jpg",
+    "api/komik/Killer Peter/Chapter/cp6/016.jpg"
+  ]
+}
