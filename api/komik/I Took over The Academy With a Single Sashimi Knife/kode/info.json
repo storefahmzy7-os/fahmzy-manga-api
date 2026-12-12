@@ -1,0 +1,92 @@
+{
+  "manga_id": "dbe6a27e-7757-4175-86b9-4d9e2d0b3aab",
+  "title": "I Took over The Academy With a Single Sashimi Knife",
+  "folder": "I Took over The Academy With a Single Sashimi Knife",
+  "cover": "api/komik/I Took over The Academy With a Single Sashimi Knife/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.6",
+  "description": "Target akan langsung terpotong jika aku menebasnya Aku yang dulu pernah disebut sebagai pemotong sashimi terhebat di Korea Selatan telah terperosok ke dalam mobile game yang membuatku menghabiskan banyak uang Bahkan sudah topup pun game ampas ini masih membuatku kesulitan menyelesaikannya Apesnya aku malah jadi mob ampas disana tapi yang mengejutkannya aku juga dianugerahi Sword Gods Blessing",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "779e8c77-3774-42bd-8b72-b1c1d8bb9355",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 44
+    },
+    {
+      "chapter_id": "5dde5e36-1fb9-4f91-9d98-f3c2ee9eab6a",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "33e932ba-473d-414f-9c84-3c65e7ffa480",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "d0cf1d93-c621-4bf7-bc6f-ac65bbf6325e",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "1a66e427-8d33-4e28-9520-9de26bc24d0c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "633cec86-7748-4c5a-b3c0-db9d3853c8c3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "88ea7eb2-a321-4ee5-ba04-ff4dacf3fba3",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "98a1f484-7efb-4d76-9d41-1942d84d90b4",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "625aea8a-bac1-42f4-b9f6-802ae8e10116",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "aabd2c28-f97b-40ea-a0e3-068aa5254938",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 23
+    }
+  ]
+}
