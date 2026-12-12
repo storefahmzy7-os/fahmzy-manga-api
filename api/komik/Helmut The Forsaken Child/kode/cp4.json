@@ -1,0 +1,21 @@
+{
+  "chapter_id": "3ebe7358-0192-46b9-bfb5-dcb7ddced228",
+  "manga_id": "4f2f2720-15ed-460e-aa2b-45d6353de3b7",
+  "komik": "Helmut The Forsaken Child",
+  "folder_chapter": "cp4",
+  "chapter_number": 4,
+  "label": "Chapter 4",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/001.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/002.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/003.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/004.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/005.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/006.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/007.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/008.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/009.jpg",
+    "api/komik/Helmut The Forsaken Child/Chapter/cp4/010.jpg"
+  ]
+}
