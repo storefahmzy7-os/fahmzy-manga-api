@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 122,
+  "total_komik": 123,
   "komik": [
+    {
+      "manga_id": "5458871a-88ca-4197-8b21-756b199d8b0a",
+      "title": "Second Life Ranker",
+      "folder": "Second Life Ranker",
+      "cover": "api/komik/Second Life Ranker/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "7",
+      "total_chapters": 100
+    },
     {
       "manga_id": "fa2897c2-9805-409e-a952-e5e25329b44f",
       "title": "A Dragonslayer’s Peerless Regression",
