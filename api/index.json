@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 114,
+  "total_komik": 115,
   "komik": [
+    {
+      "manga_id": "68c84e47-3920-4c33-b004-fddf0e34c59f",
+      "title": "Reaper Of The Drifting Moon",
+      "folder": "Reaper Of The Drifting Moon",
+      "cover": "api/komik/Reaper Of The Drifting Moon/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.5",
+      "total_chapters": 100
+    },
     {
       "manga_id": "224a765b-244a-42ff-8e63-c213f7c092a8",
       "title": "Regressor Of The Fallen Family",
