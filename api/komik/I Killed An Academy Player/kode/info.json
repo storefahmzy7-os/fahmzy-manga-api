@@ -1,0 +1,92 @@
+{
+  "manga_id": "e113cf28-241b-46f8-b27c-deb8e17b15eb",
+  "title": "I Killed An Academy Player",
+  "folder": "I Killed An Academy Player",
+  "cover": "api/komik/I Killed An Academy Player/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Dari author series The Knight King Who Returned with a God Aku sudah membunuh sang player Dia adalah bajingan yang sangat menyebalkan",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "45253163-32a4-41a3-bb1f-5610b7f0c46c",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "1b0d8f42-5e60-4808-a6ad-78821400c380",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "e2dcf6d3-13b7-4cb6-9e73-30c901af9f70",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "97871908-4a6c-438f-a9e2-891511075a1f",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "87bdb87c-275a-4334-b003-544f027db620",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "9a09753a-8c97-4bba-a3c5-05ca19e28ce3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "fb6d5e7a-261b-4760-84e4-a6fffc0378bf",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "fb3744e2-d122-4e84-ade3-77b821ae0161",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "0f3157e1-aa99-45a4-a732-82038d0934f1",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "3f3cc36a-3d45-4d2a-9754-2713bc392c65",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 30
+    }
+  ]
+}
