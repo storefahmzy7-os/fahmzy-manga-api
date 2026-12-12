@@ -1,0 +1,92 @@
+{
+  "manga_id": "9c356f48-035c-40b4-9834-c491e031fb0f",
+  "title": "From Goblin To Goblin God",
+  "folder": "From Goblin To Goblin God",
+  "cover": "api/komik/From Goblin To Goblin God/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "9.4",
+  "description": "Lin Tian bereinkarnasi menjadi goblin makhluk sihir terlemah di dunia dan awalnya dia harus bersembunyi Namun dia berhasil membangkitkan potensi penuhnya sebagai goblin Dia diberkahi dengan banyak keturunan dan semakin banyak anak yang dia miliki Lin Tian akan semakin kuat berkat bantuan dari para dewa",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "0c85dd6b-bf3d-40f1-bb61-daaae6bf790f",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "e9ccd35a-9b37-43bf-83d6-5e51dff4cd6c",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "933ea040-ea70-44b5-9567-af9421dc2afa",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "3a88e373-d054-4fa7-96a0-e57bb4d59853",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "8a831126-bb66-4619-aa5b-37a1949c2f1d",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "ae401c07-c7f8-48b7-b9f2-5000cd76f38f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "85b5d253-d717-48e4-9823-527194f36d65",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "33e5eca0-d265-4620-b9a4-b6af31a11460",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "eea8d52a-c9b0-4c13-a697-46d983c382bf",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "25fd7021-486a-4319-8727-23a7b870e41f",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 12
+    }
+  ]
+}
