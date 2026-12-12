@@ -1,0 +1,21 @@
+{
+  "chapter_id": "5aa5ffc8-e206-4075-95e5-496dc66eee38",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+  "komik": "Demonic Emperor",
+  "folder_chapter": "cp400",
+  "chapter_number": 400,
+  "label": "Chapter 400",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Demonic Emperor/Chapter/cp400/001.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/002.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/003.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/004.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/005.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/006.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/007.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/008.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/009.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp400/010.jpg"
+  ]
+}
