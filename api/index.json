@@ -932,9 +932,10 @@
       "manga_id": "ae79b70b-c4fc-4e32-af35-b29e0b1682d0",
       "title": "Evolution Begins With A Big Tree",
       "folder": "Evolution Begins With A Big Tree",
-      "cover": "api/komik/Evolution Begins With A Big Tree/Label/cover.png",
-      "rating": "9.5",
-      "total_chapters": 10
+      "cover": "api/komik/Evolution Begins With A Big Tree/Label/cover.jpg",
+      "rating": "8.8",
+      "total_chapters": 100,
+      "country_id": "CN"
     },
     {
       "manga_id": "e233554c-dfd2-4052-955f-81c0b9e432ca",
