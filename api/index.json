@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 128,
+  "total_komik": 129,
   "komik": [
+    {
+      "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
+      "title": "The Ultimate of All Ages",
+      "folder": "The Ultimate of All Ages",
+      "cover": "api/komik/The Ultimate of All Ages/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
     {
       "manga_id": "9397481d-89f0-468b-a60e-01ee5eec1d59",
       "title": "Killer Peter",
