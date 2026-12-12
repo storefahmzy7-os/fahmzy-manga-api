@@ -1,0 +1,92 @@
+{
+  "manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
+  "title": "The Ultimate of All Ages",
+  "folder": "The Ultimate of All Ages",
+  "cover": "api/komik/The Ultimate of All Ages/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "8.8",
+  "description": "Pertama di antara sepuluh kaisar bela diri Kaisar Bela Diri Peerless Gu Feiyang menemui ajalnya di pegunungan Tiandang Dia bereinkarnasi lima belas tahun kemudian sebagai Li Yun Xiao dari Bangsa Tianshui dan dengan demikian memulai pertempuran yang menantang surga dengan talenta yang tak terhitung jumlahnya dari generasi saat ini Seni bela diri dari sembilan surga dan sepuluh realm suci Sejak saat itu seluruh dunia dibakar",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "a7eedb5a-5b47-45d9-978c-ac45d6d8bf00",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "988b0645-0567-40a1-a91e-fdf0d3a61bd3",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "ffcb6f04-6d88-4843-96b0-71df0d745d7b",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "8ea2f641-5053-4e69-9b42-631a95c16080",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "a6a8a4ac-3b26-40d4-b76b-07b932c8bb91",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "e8dc7b55-9422-481d-8f94-bdb0ff89876e",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "06df8e15-11b1-49d2-9fbc-d7e363658911",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "b73703e5-735c-4d12-9588-58eb1ed28cda",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "743f153f-9fbe-490a-b033-d8f54e62a2e8",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "d8e71f46-979d-4ddf-bed9-f243b797d104",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 28
+    }
+  ]
+}
