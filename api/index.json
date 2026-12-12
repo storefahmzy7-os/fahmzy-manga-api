@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 110,
+  "total_komik": 111,
   "komik": [
+    {
+      "manga_id": "e113cf28-241b-46f8-b27c-deb8e17b15eb",
+      "title": "I Killed An Academy Player",
+      "folder": "I Killed An Academy Player",
+      "cover": "api/komik/I Killed An Academy Player/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.5",
+      "total_chapters": 100
+    },
     {
       "manga_id": "57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
       "title": "Legend of Northern Blade",
