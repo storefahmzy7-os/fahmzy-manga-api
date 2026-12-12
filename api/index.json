@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 112,
+  "total_komik": 113,
   "komik": [
+    {
+      "manga_id": "27eaf36a-fb72-4a73-b5f9-d53c03f88dd0",
+      "title": "Leveling In The Future",
+      "folder": "Leveling In The Future",
+      "cover": "api/komik/Leveling In The Future/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
     {
       "manga_id": "2a6bd6e1-9afe-4242-8a77-58da7cb77b4f",
       "title": "Absolute Regression",
