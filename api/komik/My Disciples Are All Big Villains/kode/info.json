@@ -1,0 +1,92 @@
+{
+  "manga_id": "db3daa3b-3799-40c4-b4b7-fc06b0cbba8d",
+  "title": "My Disciples Are All Big Villains",
+  "folder": "My Disciples Are All Big Villains",
+  "cover": "api/komik/My Disciples Are All Big Villains/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "8.8",
+  "description": "Lu Zhou bangun untuk menjadi Patriark jahat paling kuat dan tertua di dunia dan menemukan bahwa dia memiliki sembilan murid terkenal yang penuh dengan kejahatan Murid tertuanya adalah pemimpin Sekte Nether dengan ribuan antekantek dan murid keduanyaPedang Iblisselalu membantai orang lain dengan perselisihan sekecil apa pun Tanpa basis kultivasinya bagaimana dia akan menangani muridmurid jahat ini Murid tertuanya Yu Zhenghai berkata Saya tidak pernah memiliki saingan dalam hidup saya dan tidak seorang pun kecuali Guru yang dapat membuat saya menundukkan kepala Murid ketujuhnya Si Wuya berkata Kita tidak bisa makan atau tidur dengan tenang selama Guru belum mati Murid kesembilannya Yuaner berkata Saya akan mengingat apa yang Guru katakan dan menjadi orang baik",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "5181039d-3d63-487c-8669-3a4bcc7d0d0a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "4eee015a-bb39-4d81-a396-6894a6c67031",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "27bc2ed2-86a9-4478-babf-129397cf098d",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "eae49e3a-ab2f-4f8e-990c-f100151d920b",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "363fd064-0b30-4f26-8bf5-edbe043c0399",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "54aa6ce4-52b9-4988-a608-30c07ba61fdc",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "d5f40c93-6723-47b4-96ac-c18c88f1f328",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "1efac53d-abc3-45ce-ac7a-153f6d9921f4",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "0a0d0932-7e81-4fcb-a6bc-e62296090b1f",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "c8664e45-7d7f-473e-bad2-04d156c185a3",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 34
+    }
+  ]
+}
