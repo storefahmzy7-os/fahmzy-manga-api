@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 109,
+  "total_komik": 110,
   "komik": [
+    {
+      "manga_id": "57e1ddf3-50c4-4baa-9685-85cb53c7f5fb",
+      "title": "Legend of Northern Blade",
+      "folder": "Legend of Northern Blade",
+      "cover": "api/komik/Legend of Northern Blade/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.2",
+      "total_chapters": 100
+    },
     {
       "manga_id": "e08e1f17-f730-4f7d-bdc2-8d912f583e07",
       "title": "Magic Academy’s Genius Blinker",
