@@ -1,0 +1,92 @@
+{
+  "manga_id": "2d31d5d6-ff85-4fc2-8d69-04d63fedf89c",
+  "title": "Superhuman Battlefield",
+  "folder": "Superhuman Battlefield",
+  "cover": "api/komik/Superhuman Battlefield/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Seo Moonyeob pahlawan yang menyelamatkan umat manusia denga mengorbankan dirinya superhuman terkuat Saat dia tibatiba kembali ke dunia yang damai 17 tahun kemudian yang telah menganggapnya mati dunia sudah berubah dan sekarang orangorang bersaing dalam olahraga Superhuman Battlefield Webtoon Menarik Fantasi X sports X action",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "338a0bbc-c9cb-4811-8f1a-fbe8bc863227",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "f9ba3d0f-f944-4a78-9f51-d9e0f063250f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "e9913b0b-ee5f-4431-bcc4-93ca127764ac",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "c4ba8bec-16df-49e7-a451-a9731445b1d9",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "2d75fa81-2b1c-4470-aff6-edbc06b8e8cf",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "dbbc68c4-8688-4c37-a1e0-d2a885e68d1d",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "3655a237-d265-46e3-afbc-efeb9a4d2cf3",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "35a211d0-42de-4183-b0fe-c888ded40885",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "f4e79b6b-4ef7-41f9-b7cf-5ff2e66302ef",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "21ebc1d6-14c6-4536-8bf5-5815da300458",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 18
+    }
+  ]
+}
