@@ -1,0 +1,92 @@
+{
+  "manga_id": "2a6bd6e1-9afe-4242-8a77-58da7cb77b4f",
+  "title": "Absolute Regression",
+  "folder": "Absolute Regression",
+  "cover": "api/komik/Absolute Regression/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.6",
+  "description": "Oleh studio yang membawakan The Return of the Crazy Demon Dan artist yang membawakan The Breaker Tolong kirim aku ke masa lalu Jika dia tidak bisa membunuh orang itu di era sekarang dia hanya perlu kembali ke masa lalu Pria itu menggunakan Great Regression Technique untuk melintasi waktu kembali ke masa lalu yang sangat dia idamidamkan Unrivaled Swordsman yang telah kehilangan segalanya keluarganya temantemannya dan kehidupannya Ini adalah langkah pertamanya untuk mendapatkan balas dendamnya",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "43c8a1f3-3413-4a1d-aa9b-5b896642aacd",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 33
+    },
+    {
+      "chapter_id": "1e941147-c80f-4e03-8056-612477c41e89",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "cd69ebd6-0201-472f-9892-4556755da497",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "fe22d164-633c-4b45-97d8-06575bb5e7bf",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "d05ef31b-21a7-418d-a164-0eb08cdba9bf",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "fa38ac90-52f0-4f8c-8977-d646c9f21680",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "7b4f0c27-e507-4362-95ba-8c69aede061b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "df9310db-7b7d-4bb6-82cd-09ca6c24e6b7",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "ff497a2f-6bc3-422c-896c-a11ccad0f9b9",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "046daa5d-253e-41e1-b433-70571290c096",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 21
+    }
+  ]
+}
