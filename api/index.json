@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 106,
+  "total_komik": 107,
   "komik": [
+    {
+      "manga_id": "67f305ac-d1d7-428a-bb43-67a43f657b59",
+      "title": "Leveling With God",
+      "folder": "Leveling With God",
+      "cover": "api/komik/Leveling With God/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9.5",
+      "total_chapters": 100
+    },
     {
       "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
       "title": "The Great Mage Return After 4000 Years",
