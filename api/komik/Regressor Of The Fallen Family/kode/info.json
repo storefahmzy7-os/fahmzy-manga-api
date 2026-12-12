@@ -1,0 +1,92 @@
+{
+  "manga_id": "224a765b-244a-42ff-8e63-c213f7c092a8",
+  "title": "Regressor Of The Fallen Family",
+  "folder": "Regressor Of The Fallen Family",
+  "cover": "api/komik/Regressor Of The Fallen Family/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.4",
+  "description": "Hidup yang penuh penyesalan Setelah dia menyadari kesalahannya dan memutuskan untuk menjalani hidup yang baru semuanya sudah terlambat Keluarga dia sudah tiada Dia menjalani setiap hari murni dengan amarah Akhirnya pada akhir kesengsaraannya harapan dia meraih langitharapan yang tak dapat diampuni Dia menentang takdirnya untuk mengangkat pedangnya",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "d9811525-1cb8-40de-a886-1b62963b9553",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "f52fcd1d-a453-40a8-820d-5d07f94b7c50",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 29
+    },
+    {
+      "chapter_id": "f227fa25-6c0c-4161-9b14-6e4e8f7d32a8",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "5270da03-37f3-40f4-adb4-da1a44de410e",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "027747c2-e39a-4dfd-b9df-a3f663b19d68",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "48b08246-ec0d-4a04-97b9-038b7377ebbb",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "71f1765b-4b1e-43e4-a6d4-07a7f329c55c",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 23
+    },
+    {
+      "chapter_id": "a76897e0-b5a2-4d54-88da-92b4829b4448",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "2994785f-fec4-4973-8a3b-53578e6a4300",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "e5f87f16-9885-412f-8b6d-635caed4d9d5",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 22
+    }
+  ]
+}
