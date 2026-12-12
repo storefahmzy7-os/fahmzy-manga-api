@@ -1,0 +1,92 @@
+{
+  "manga_id": "4f2f2720-15ed-460e-aa2b-45d6353de3b7",
+  "title": "Helmut The Forsaken Child",
+  "folder": "Helmut The Forsaken Child",
+  "cover": "api/komik/Helmut The Forsaken Child/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Dari studio Player Who Cant Level Up Helmut adalah seorang anak yang telah ditinggalkan di Hutan Demonic Beast saat lahir Dibesarkan oleh Demonic Beast manusia pertama yang dia temui adalah Sword Saint Darien Helmut Tak menyadari Kalau pertemua itu akan mengubah nasibnya Tumbuhlah lebih kuat jika kau ingin keluar dari sini Anak lakilaki yang selama ini hidup seperti binatang buas itu terlempar ke dunia manusia Dia memiliki Swordmanship yang luar biasa penampilan yang luar biasa dan kecerdasan yang tajam tetapi ada satu hal yang tidak dimilikinya Kemanusiaan Aku bukan lagi mangsa Aku adalah predator",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "d575a2e2-4b69-4312-b215-f78d396f9a5e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "a8074cc6-d3c7-4e00-ab96-5403d0532cd6",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "6746dd99-030c-4206-b9d1-a1b356765c7e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "3ebe7358-0192-46b9-bfb5-dcb7ddced228",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "dbce8d4f-c469-401f-8493-17495c60972c",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "17f1b73d-771a-490a-ad20-25822707e3f5",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "120f7063-da98-48e9-a97c-1851613774f2",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "407aff36-b26e-47a0-aba4-e6b577361c81",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "d85b929e-fba0-4ed0-ab91-771918f08867",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "78657b75-6db3-4baa-bd10-984ab2d44f7c",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 13
+    }
+  ]
+}
