@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 118,
+  "total_komik": 119,
   "komik": [
+    {
+      "manga_id": "103ec374-ff4d-411f-96f2-bbd30629e3d1",
+      "title": "The Legendary Hero Is An Academy Honors Student",
+      "folder": "The Legendary Hero Is An Academy Honors Student",
+      "cover": "api/komik/The Legendary Hero Is An Academy Honors Student/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
     {
       "manga_id": "95886aae-6a51-4f78-882e-15a18b191753",
       "title": "Eternally Regressing Knight",
