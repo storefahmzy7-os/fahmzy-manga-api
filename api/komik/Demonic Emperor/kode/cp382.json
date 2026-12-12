@@ -1,0 +1,20 @@
+{
+  "chapter_id": "5a19b52d-f7b6-4e48-8b67-538f028d1943",
+  "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+  "komik": "Demonic Emperor",
+  "folder_chapter": "cp382",
+  "chapter_number": 382,
+  "label": "Chapter 382",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Demonic Emperor/Chapter/cp382/001.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/002.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/003.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/004.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/005.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/006.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/007.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/008.jpg",
+    "api/komik/Demonic Emperor/Chapter/cp382/009.jpg"
+  ]
+}
