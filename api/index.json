@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 123,
+  "total_komik": 124,
   "komik": [
+    {
+      "manga_id": "dbc2c8b5-11c3-49ce-a04d-b458f1d2c326",
+      "title": "I Became The Tyrant Of A Defense Game",
+      "folder": "I Became The Tyrant Of A Defense Game",
+      "cover": "api/komik/I Became The Tyrant Of A Defense Game/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.7",
+      "total_chapters": 100
+    },
     {
       "manga_id": "5458871a-88ca-4197-8b21-756b199d8b0a",
       "title": "Second Life Ranker",
