@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 130,
+  "total_komik": 131,
   "komik": [
+    {
+      "manga_id": "db3daa3b-3799-40c4-b4b7-fc06b0cbba8d",
+      "title": "My Disciples Are All Big Villains",
+      "folder": "My Disciples Are All Big Villains",
+      "cover": "api/komik/My Disciples Are All Big Villains/Label/cover.jpg",
+      "country_id": "CN",
+      "rating": "8.8",
+      "total_chapters": 100
+    },
     {
       "manga_id": "82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
       "title": "The Last Adventurer",
