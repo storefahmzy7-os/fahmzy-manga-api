@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 99,
+  "total_komik": 100,
   "komik": [
+    {
+      "manga_id": "b5f07831-f952-4919-af7c-aae4cadeb607",
+      "title": "The Regressed Son Of A Duke Is An Assassin",
+      "folder": "The Regressed Son Of A Duke Is An Assassin",
+      "cover": "api/komik/The Regressed Son Of A Duke Is An Assassin/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "9",
+      "total_chapters": 100
+    },
     {
       "manga_id": "11adc193-f845-47c2-9740-1b696ccb5ec7",
       "title": "Terminally-Ill Genius Dark Knight",
