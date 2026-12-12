@@ -1,0 +1,92 @@
+{
+  "manga_id": "68c84e47-3920-4c33-b004-fddf0e34c59f",
+  "title": "Reaper Of The Drifting Moon",
+  "folder": "Reaper Of The Drifting Moon",
+  "cover": "api/komik/Reaper Of The Drifting Moon/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.5",
+  "description": "Dia Terjebak di Sisi Gelap Dunia Murim nan kelam dan kejam Sebagai Seorang Assassin Bukalah Matamu yang lebar dan Teruslah Waspada Jika kau tak ingin Diseret Kedalam Kegelapan Abadi",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "62a4b4d0-8c08-48eb-9eb9-e559c705185c",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "6d224ff9-0c61-4198-be12-abf15fc8fdef",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "91f54f1f-064a-404d-be7b-3dbb7370b6d6",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "411266cd-67b1-4213-8f5b-798dab901c37",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "bf7fa0c5-b4b8-453e-b2c4-dcc97da4ea2f",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "1387781d-a777-4cff-9ed8-acef8e44fc69",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "9667dd4e-99a4-42aa-9462-a20b8d41c00e",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 10
+    },
+    {
+      "chapter_id": "f680aa47-5cbd-4753-b6f9-8ab44d8e3e3d",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "3f1176d6-cd79-4999-86dc-7317b00a7a46",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "e4a76ba8-1707-4241-a037-5478cc4152af",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 16
+    }
+  ]
+}
