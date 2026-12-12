@@ -1,0 +1,92 @@
+{
+  "manga_id": "11adc193-f845-47c2-9740-1b696ccb5ec7",
+  "title": "Terminally-Ill Genius Dark Knight",
+  "folder": "Terminally-Ill Genius Dark Knight",
+  "cover": "api/komik/Terminally-Ill Genius Dark Knight/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.6",
+  "description": "Dari author yang sama dengan I Obtained a Mythic Item Inner Lunatic adalah game fantasy RPG yang terkenal karena tingkat kesulitannya yang ekstrim Bagi Yoochan seorang anak muda yang didiagnosis amnesia beserta penyakit parah Game seperti ini adalah satusatunya tempat pelarian untuknya Namun sekarang hal itu malah menjadi kenyataan Dia harus hidup sebagai Knox von Reinhaver Penjahat utama yang ada di game itu Apakah dia akan tetap hidup sampai akhir cerita",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "3c78f2fb-f1b1-48d4-b056-f05f43b65ebd",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "2fe37c1f-62d3-4983-b6be-d470c1dd4a27",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "5bb67bd2-c8ec-40b9-977d-2785d65c4791",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "a55a9f1c-a4e7-4ac6-bffa-7a1ac9b23174",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "069407ae-844f-4eac-ad6b-17e594e4a9a2",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "4f9da24f-b54e-48c1-a39a-492a51e1dd4d",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "f5def19e-8e3a-4b08-a2b0-26fd0144503f",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "22ad0f27-090a-4f37-9dbc-15839fb680fe",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "b92b3e37-1b0f-4c55-8177-b444f060f353",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "c6c8cb85-aae7-4a74-8202-60ac579a9d3d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 20
+    }
+  ]
+}
