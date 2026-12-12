@@ -1,0 +1,92 @@
+{
+  "manga_id": "fa2897c2-9805-409e-a952-e5e25329b44f",
+  "title": "A Dragonslayer’s Peerless Regression",
+  "folder": "A Dragonslayer’s Peerless Regression",
+  "cover": "api/komik/A Dragonslayer’s Peerless Regression/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.9",
+  "description": "Zeke Draker adalah orang pertama dari keturunan langsung keluarga Dragon Slayer yang gagal untuk awakening Memiliki bakat sebagai Healer alihalih Swordsman dia diusir oleh keluarganya Saat berjuang untuk bertambah kuat Zeke menemui akhir yang tragis Di saatsaat kematiannya muncul katakata misterius di depan matanya Jiwa dari sesosok Elder Dragon terukir dalam tekad dia yang melawan Kekuatan yang mutlak dan dijanjikan diaktifkan Saat dia tersadar dia menyadari bahwa dirinya berada di keluarga Dragon Slayer yang telah membuangnya 20 tahun sebelumnya Jika aku bisa menjadi kuat aku akan memanfaatkan hal apapun Dilengkapi dengan kekuatan immortal legenda dari seorang Dragon Slayer dengan kelasnya sendiri dimulai.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "b71ed9aa-ad5c-47c4-940d-0eb9b6d14765",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "7f6bd01c-dc7c-46bf-9e52-d3675ddfbe37",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "0801be5e-c9c9-4180-ba2f-f4443106aff3",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "b611e6a5-8674-4258-a451-95455d1d608a",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "699879f7-2974-4af6-a3a3-3cf54133f1c2",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "d66a4010-f27f-4d92-960e-05069979bad4",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "8a004d0f-006a-4c22-ac8e-eddf96b0d35d",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "55db61e9-168e-4dc0-b39b-9651684bc84c",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "bc37012c-9103-4fa5-9e72-b65d2603ea15",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "11fc3fa5-dbe6-4fce-b4b5-170adba3f155",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 22
+    }
+  ]
+}
