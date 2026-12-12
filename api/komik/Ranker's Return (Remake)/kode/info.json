@@ -1,0 +1,92 @@
+{
+  "manga_id": "a7c7a576-f2cc-47c7-b915-bb64212f8b56",
+  "title": "Ranker's Return (Remake)",
+  "folder": "Ranker's Return (Remake)",
+  "cover": "api/komik/Ranker's Return (Remake)/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.7",
+  "description": "Pada Beta testing game VR Arena MeleeGod adalah pemain dengan peringkat terkuat. Dia menghapus karakternya dan tibatiba pergi Untuk memulihkan keluarganya yang bangkrut dia kembali ke Arena.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "194b6363-35c7-4495-941d-50ed37e01cbd",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 44
+    },
+    {
+      "chapter_id": "1911795b-e022-4b49-8df3-7773c8bfd8e4",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "18187255-700a-49b3-a39d-c873f41bfdf7",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "52047ead-de47-4664-9567-daff8cea4e32",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "7cec42a5-aae8-4008-9ca0-ab6cf971eacd",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 37
+    },
+    {
+      "chapter_id": "8f6372e7-425a-40bb-b03e-53983d51e26d",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "ef937826-c1b0-49dc-8fd9-9cef20e51577",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 64
+    },
+    {
+      "chapter_id": "8e237e40-31da-48b0-88ad-32b25eda9177",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 64
+    },
+    {
+      "chapter_id": "02a400bb-0727-44ce-bbe4-cd25aa32023c",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 71
+    },
+    {
+      "chapter_id": "21353226-630e-4d53-aaf0-38526fbb1780",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 45
+    }
+  ]
+}
