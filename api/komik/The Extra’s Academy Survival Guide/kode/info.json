@@ -1,0 +1,92 @@
+{
+  "manga_id": "bd6e8536-6af4-4bf1-b159-8b79284799d0",
+  "title": "The Extra’s Academy Survival Guide",
+  "folder": "The Extra’s Academy Survival Guide",
+  "cover": "api/komik/The Extra’s Academy Survival Guide/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.4",
+  "description": "Dari Studio yang mengerjakan I Killed An Academy Player Aku merasuki karakter villain ekstra kelas tiga dalam game kesukaanku Aku tidak memiliki ambisi dan aku hanya mau menjalani hidup yang tenang Tapi astaga dunia ini tempat yang sulit untuk bertahan hidup Aku akan bertahan hidup sampai akhir cerita ini dengan cara yang tidak bisa dilakukan oleh sang protagonis Aku akan bertahan hidup dengan cara seorang karakter villain kelas tiga",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "26306d8e-f590-4b59-83e7-3a795bb98a28",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "03583f64-55c7-4660-884d-97667dd1b1fa",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "6e0fae6c-fd8c-4c59-b6c2-d683eec385b4",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "4d505464-5eb8-404e-84b0-9bf8e83d21ee",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "9d63cfbe-0059-433b-ac78-a7757ecb99f8",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "d12f90d0-616b-44d5-954e-15c509445956",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "a19b1851-6a08-4c80-b076-300f857f8588",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "7864468a-4153-4f96-82a0-304b7d476b51",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "8c7e6c6e-eb82-4ff5-a52e-9f0c02eb2aac",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "1240cf67-7f02-40db-b910-dbf9b964bc04",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 34
+    }
+  ]
+}
