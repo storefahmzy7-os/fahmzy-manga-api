@@ -1,0 +1,92 @@
+{
+  "manga_id": "e9a591f3-5068-4c2c-b1e0-ee9d6999b652",
+  "title": "Standard Of Reincarnation",
+  "folder": "Standard Of Reincarnation",
+  "cover": "api/komik/Standard Of Reincarnation/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7",
+  "description": "Keluarga bela diri terbesar Samion Daven anggota keluarga Samion adalah seorang Ahli Bela diri berlengan satu Terlepas dari ejekan dan penghinaan yang dia dapatkan karena hanya memiliki lengan kiri dia melampaui garis keturunan langsung keluarga Samion seperti seorang jenius Namun Pada Akhirnya dia dikhianati oleh keluarga dan orang tuanya Dan mati dalam keadaan mengenaskan Namun dia bereinkarnasi Aku punya Tangan kanan Dia memiliki keluarga baru Tubuh yang berbakat secara alami Pengalaman dari kehidupan masa lalunya Semuanya berubah setelah reinkarnasinya petualangan baru ditubuhnya yang baru Serta Balas Dendamnya dimulai",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "1d5e48d3-4531-45ff-8acc-fbc51ebe417a",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "d73e7b0f-4280-46c1-abdc-618fb38b5de0",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "89f5d36b-eee6-4553-8156-8a2d48d813fd",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "d43f3d14-fd42-42be-a3d2-afd6a72017ea",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "662e4a98-65cc-47ae-8b95-564250c03448",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "f7392c3d-504b-43b1-bec6-9c3e915d8d67",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "69ba9a02-d00a-47c7-b38b-104ebf9573bf",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "67a0f741-84df-4ca6-b335-d14599b029f2",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 9
+    },
+    {
+      "chapter_id": "86c8c2d8-1af0-4910-90c0-a03608a9c495",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 8
+    },
+    {
+      "chapter_id": "bdaca438-11b8-44a1-98d4-a284d78c624d",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 8
+    }
+  ]
+}
