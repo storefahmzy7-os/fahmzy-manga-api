@@ -1,0 +1,92 @@
+{
+  "manga_id": "c44dc1b4-898d-404c-855e-910940c0496b",
+  "title": "The Novel Extra (Remake)",
+  "folder": "The Novel Extra (Remake)",
+  "cover": "api/komik/The Novel Extra (Remake)/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9.4",
+  "description": "Dimana aku Ahh aku tau tempat ini Ini adalah duniaku Dunia yang aku buat sendiri Tapi kenapa Kenapa aku bisa ada di sini",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "8f6f6238-6b78-4ddc-91e2-cdf289c904e7",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "e261d270-de5b-4e7a-8e1f-2fec7b98e80f",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "215ffa63-5f78-44a5-baa8-507e62250c79",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "f51b5253-84e4-4ffd-af3a-13e486dd7d53",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "7c378981-f65b-4037-a35a-27e441ce62d9",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "2599ad2f-5386-435e-8538-ef502ed8ebd4",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 15
+    },
+    {
+      "chapter_id": "61d87160-49f8-4a5b-a12c-4a547f2ed82b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "81c4805b-19cf-4cc8-ac3f-b55b7586bb61",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 11
+    },
+    {
+      "chapter_id": "08f7c307-665e-4336-9b61-f2b10b991736",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "43cd4de6-7acf-41dc-b5bd-05274c829901",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 11
+    }
+  ]
+}
