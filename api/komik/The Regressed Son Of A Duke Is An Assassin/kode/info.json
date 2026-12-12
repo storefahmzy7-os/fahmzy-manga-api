@@ -1,0 +1,92 @@
+{
+  "manga_id": "b5f07831-f952-4919-af7c-aae4cadeb607",
+  "title": "The Regressed Son Of A Duke Is An Assassin",
+  "folder": "The Regressed Son Of A Duke Is An Assassin",
+  "cover": "api/komik/The Regressed Son Of A Duke Is An Assassin/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "9",
+  "description": "Dari studio yang membawakan Solo Leveling Revenge of the IronBlooded Sword Hound dan Solo MaxLevel Newbie dan masih banyak lagi Cyan Vert pembunuh terbaik di benua menemui ajalnya yang menyedihkan setelah dikhianati oleh saudaranya sendiri orang yang paling dia percayai sepanjang hidupnya Seandainya aku diberi kesempatan kedua untuk hidup aku pasti akan menjalaninya dengan cara yang berbeda Hanya diri sendiri yang akan kupercayai dan segala hal yang kuinginkan akan kugapai oleh tanganku sendiri Ajaibnya keinginanku pun dikabulkan Tak ada lagi Cyan Vert bayangan yang hidup demi orang lain Sekarang akan kuukir jalan hidup ini dengan kedua tanganku sendiri",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "57daca47-85c8-4de3-8d71-f71f27f8ea66",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "58e02322-eac8-4a34-9a9d-938cbee04116",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 19
+    },
+    {
+      "chapter_id": "a95ef693-1764-4979-973e-190d77ac872e",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "7a018a97-1bf3-4ef8-b05a-565aaaa491f2",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "fccc2940-1c11-4211-ab35-f9e6af396757",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "871c2ae8-e870-47ea-abb1-9278374e37b3",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "9bcb17c6-b25a-42fc-98fe-f0a0e225e0a7",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "1c98aab1-2725-40d6-879c-e95203d37a1f",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "6dc7504d-8ebd-416b-ad4f-dd007852fe38",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "a58d5339-19f7-4d49-80b7-e04fe2a46158",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 20
+    }
+  ]
+}
