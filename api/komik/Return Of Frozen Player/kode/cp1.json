@@ -1,0 +1,23 @@
+{
+  "chapter_id": "bd4e5579-dedd-491f-8856-94e39890d833",
+  "manga_id": "e4e70fb1-c2eb-4b84-be6a-42c1cbe5220c",
+  "komik": "Return Of Frozen Player",
+  "folder_chapter": "cp1",
+  "chapter_number": 1,
+  "label": "Chapter 1",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/Return Of Frozen Player/Chapter/cp1/001.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/002.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/003.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/004.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/005.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/006.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/007.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/008.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/009.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/010.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/011.jpg",
+    "api/komik/Return Of Frozen Player/Chapter/cp1/012.jpg"
+  ]
+}
