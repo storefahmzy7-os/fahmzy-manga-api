@@ -1,0 +1,92 @@
+{
+  "manga_id": "5458871a-88ca-4197-8b21-756b199d8b0a",
+  "title": "Second Life Ranker",
+  "folder": "Second Life Ranker",
+  "cover": "api/komik/Second Life Ranker/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "7",
+  "description": "Yeonwoo memiliki saudara kembar yang menghilang lima tahun lalu. Suatu hari sebuah jam saku yang ditinggalkan oleh saudaranya kembali menjadi miliknya. Di dalam dia menemukan buku harian tersembunyi yang di dalamnya tertulis saat kau membaca ini kurasa aku sudah mati.",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "e6f55a0c-ef8f-4195-8884-661e71cc3229",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 55
+    },
+    {
+      "chapter_id": "a5d85e09-a1ed-4d98-9866-5b4e725d5330",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 36
+    },
+    {
+      "chapter_id": "69ec6d34-b0f8-44e7-bae1-23e34ccfe0bd",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 39
+    },
+    {
+      "chapter_id": "923a4ec9-5bb5-4def-932e-99858664e98d",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "55a3c1bb-5431-4923-8edc-c9c731c4e3fc",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "0f5719ea-3dcd-47fb-81c6-5d8cac581c3f",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "9d65186d-7b77-441d-be3e-5caa63cad3ad",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 28
+    },
+    {
+      "chapter_id": "a0afb35a-2968-423b-92c5-e4cb0ac666c9",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 34
+    },
+    {
+      "chapter_id": "45a9a47f-1958-469d-9241-0c4c1097ff14",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 22
+    },
+    {
+      "chapter_id": "c16faf9e-7a56-4026-b362-56d996eeee8c",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 11
+    }
+  ]
+}
