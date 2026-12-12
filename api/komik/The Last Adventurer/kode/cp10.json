@@ -1,0 +1,26 @@
+{
+  "chapter_id": "d2f01ca0-197c-49e2-ac60-f28e858cb38f",
+  "manga_id": "82a64744-d5c9-4cdb-8e5e-895b2aeae50d",
+  "komik": "The Last Adventurer",
+  "folder_chapter": "cp10",
+  "chapter_number": 10,
+  "label": "Chapter 10",
+  "chapter_label_image": "",
+  "pages": [
+    "api/komik/The Last Adventurer/Chapter/cp10/001.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/002.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/003.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/004.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/005.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/006.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/007.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/008.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/009.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/010.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/011.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/012.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/013.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/014.jpg",
+    "api/komik/The Last Adventurer/Chapter/cp10/015.jpg"
+  ]
+}
