@@ -1,0 +1,84 @@
+{
+  "manga_id": "27eaf36a-fb72-4a73-b5f9-d53c03f88dd0",
+  "title": "Leveling In The Future",
+  "folder": "Leveling In The Future",
+  "cover": "api/komik/Leveling In The Future/Label/cover.jpg",
+  "country_id": "CN",
+  "rating": "8.8",
+  "description": "Pada awal dao bela diri binatang buas yang tidak normal menyerbu dunia Bela diri umat manusia harus mundur dalam kekalahan berkalikali Lu Sheng bertransmigrasi ke masa itu tetapi dalam mimpinya dia memasuki dunia 10000 tahun kemudian Metode pemurnian tubuh dasar dari 10 ribu tahun ke depan beberapa ribu kali lebih efektif daripada yang sekarang Lalu ada metode pernapasan formula pil pemurnian tubuh dan darurat militer suci dari 10 ribu tahun kemudian Meskipun seni bela diri berkembang selama 10 ribu tahun umat manusia dimusnahkan Peradaban seni bela diri mereka mencapai puncaknya namun tidak ada yang tersisa untuk mewarisinya Kecuali Lu Sheng dia adalah percikan harapan terakhir",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "651a2d4c-2af9-44b4-9ad6-d349552c00f2",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 80
+    },
+    {
+      "chapter_id": "f2703c53-41c1-4ba1-ab2c-53d7753d4976",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 95
+    },
+    {
+      "chapter_id": "8741be07-87ad-4946-84b4-ee8125fa945a",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 90
+    },
+    {
+      "chapter_id": "0034d9fa-c138-4c38-95dc-297d113c4b5c",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 12
+    },
+    {
+      "chapter_id": "553e58b0-c6ef-4584-a34f-eb0ec7db67ab",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "edaacf00-8d0c-4f2c-b530-c18b67ad7143",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 90
+    },
+    {
+      "chapter_id": "a124d2c5-43e2-409f-873d-7347d4d245cf",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 50
+    },
+    {
+      "chapter_id": "02fe0e7a-6641-497f-a2c8-8ee8ac8b4926",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 61
+    },
+    {
+      "chapter_id": "4399051c-a105-416d-a5ab-d11f188f9fb9",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 60
+    }
+  ]
+}
