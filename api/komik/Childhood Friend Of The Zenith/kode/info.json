@@ -1,0 +1,92 @@
+{
+  "manga_id": "a0b5651b-584b-4f5b-a4aa-8a68c15320c0",
+  "title": "Childhood Friend Of The Zenith",
+  "folder": "Childhood Friend Of The Zenith",
+  "cover": "api/komik/Childhood Friend Of The Zenith/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.7",
+  "description": "Gu Yangchun orang yang mengkhianati sektesekte ortodoks menjadi Demonic Human dibawah Heavenly Demon Hidup sebagai Demonic Human dia menjalani kehidupan yang penuh penyesalan Dia melakukan banyak kejahatan sampai tak terhitung jumlahnya bukan atas kemauannya sendiri tapi karena perintah dari Heavenly Demon Dalam perang besar Ortodoks melawan Demon berkat Wi SeolAh yang berhasil menebas Heavenly Demon yang sudah membuat 3 petinggi pasukan Ortodoks bertekuk lutut Gu Yangchun ditawan oleh pasukan Ortodoks dan menderita karena dosadosanya Dengan moral yang masih tersisa di dalam dirinya dia mati dengan memberikan informasi kepada Wi SeolAh tentang Kultus Demon karena ikatan yang diberikan oleh Heavenly Demon kepadanya Setelah itu karena beberapa alasan Gu Yangchun mengalami regresi menuju waktu pada saat dia pertama kali bertemu dengan Wi SeolAh Menyadari bahwa regresi itu bukanlah mimpi Gu Yangchun memutuskan untuk menjalani kehidupan yang tenang Akan tetapi berbagai ikatan buruk dari kehidupan sebelumnya mulai mendekat satu per satu",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "c2ce45fe-d123-468d-b2df-d924b63ca0bb",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 21
+    },
+    {
+      "chapter_id": "5a319e65-4bac-4cd2-9eec-b8f880f45078",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 20
+    },
+    {
+      "chapter_id": "28247f97-722f-4b8a-ac29-c7ea00ec27fe",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "1688045a-fc4c-404d-b33b-7b09538f30a4",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "36f9e428-528c-4818-86a4-5fb7af15ef84",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 16
+    },
+    {
+      "chapter_id": "5193b76f-ed75-4191-84d2-2c3c1d29bf88",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 14
+    },
+    {
+      "chapter_id": "e7e86f3d-be62-4128-bbe9-029a425dc3bf",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 13
+    },
+    {
+      "chapter_id": "5ae2d413-ab7b-43c7-93cd-f2243f4ac887",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 18
+    },
+    {
+      "chapter_id": "9dbc0f21-fc6b-40be-a236-de484963e758",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 17
+    },
+    {
+      "chapter_id": "7e21ff6c-b017-4217-b141-5b8926e61202",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 18
+    }
+  ]
+}
