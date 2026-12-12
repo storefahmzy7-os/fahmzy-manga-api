@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 111,
+  "total_komik": 112,
   "komik": [
+    {
+      "manga_id": "2a6bd6e1-9afe-4242-8a77-58da7cb77b4f",
+      "title": "Absolute Regression",
+      "folder": "Absolute Regression",
+      "cover": "api/komik/Absolute Regression/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
     {
       "manga_id": "e113cf28-241b-46f8-b27c-deb8e17b15eb",
       "title": "I Killed An Academy Player",
