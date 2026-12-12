@@ -1,8 +1,17 @@
 {
   "source": "FAHMZY MANGA",
   "structure": "api/komik/<NamaKomik>/{Label,Chapter/cpX,kode}",
-  "total_komik": 101,
+  "total_komik": 102,
   "komik": [
+    {
+      "manga_id": "2835965e-14ff-4344-9489-222489a384f4",
+      "title": "I Obtained a Mythic Item",
+      "folder": "I Obtained a Mythic Item",
+      "cover": "api/komik/I Obtained a Mythic Item/Label/cover.jpg",
+      "country_id": "KR",
+      "rating": "8.6",
+      "total_chapters": 100
+    },
     {
       "manga_id": "bd6e8536-6af4-4bf1-b159-8b79284799d0",
       "title": "The Extra’s Academy Survival Guide",
