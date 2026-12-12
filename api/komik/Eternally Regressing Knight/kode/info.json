@@ -1,0 +1,92 @@
+{
+  "manga_id": "95886aae-6a51-4f78-882e-15a18b191753",
+  "title": "Eternally Regressing Knight",
+  "folder": "Eternally Regressing Knight",
+  "cover": "api/komik/Eternally Regressing Knight/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.5",
+  "description": "Oleh studio yang merilis The Greatest Estate Develovper Serta oleh author yang membawakan The Story of a LowRank Soldier Becoming a Monarch dan Genius of the Unique Lineage Kau seorang jenius Ucapan yang dia dengar saat kecil merupakan racun Encrid bermimpi untuk menjadi seorang knight namun dia segera menyadari bahwa itu siasia saja Kau mau mengandalkan pedang dengan skill seperti itu Orangorang menertawakannya Menyerah saja Beberapa orang menyarankan sebaliknya Meski begitu mimpinya tetap bertahan Dia tidur lebih sedikit berlari lebih banyak dan berlatih lebih keras Suatu hari dia tewas akibat tusukan di leher Encrid membuka matanya lagi untuk pagi hari ini",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "e3eb88a4-869f-4eb5-9c7f-aa1febf80904",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 46
+    },
+    {
+      "chapter_id": "8eaefd55-97b0-4eca-8c67-d402168669d1",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 31
+    },
+    {
+      "chapter_id": "1af379ae-8669-4981-80ee-dfd4df5b3470",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 39
+    },
+    {
+      "chapter_id": "04ea72e7-b68a-4a98-8a26-fc9e67ec0e35",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "a93f5051-452c-47fa-9a8a-d92f9d43b274",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 25
+    },
+    {
+      "chapter_id": "52db3ef6-6082-4889-94fc-c829787865bb",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "301ae6e6-d651-4ccc-b64f-82895194a002",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "df3a0931-be81-4c04-bda6-b3565dbbc09e",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "03aeee99-21d0-46eb-83cd-e5fa5acf41f3",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "57c146d2-4736-46c2-b7dd-4f9884bc3e55",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 22
+    }
+  ]
+}
