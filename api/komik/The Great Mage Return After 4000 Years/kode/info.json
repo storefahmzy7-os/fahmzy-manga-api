@@ -1,0 +1,92 @@
+{
+  "manga_id": "382c9001-1710-4bfa-83fc-0636142df6ec",
+  "title": "The Great Mage Return After 4000 Years",
+  "folder": "The Great Mage Return After 4000 Years",
+  "cover": "api/komik/The Great Mage Return After 4000 Years/Label/cover.jpg",
+  "country_id": "KR",
+  "rating": "8.1",
+  "description": "Cerita Tentang Lukas Trowman yang merupaka archmage terhebat sepanjang sejarah lalu ia dikutuk oleh demigod untuk menjalani keabadian tanpa akal sehat suatu hari jiwanya pindah kedalam seorang murid sihir bernama frey blake yang dikenal sebagai yang terlemah",
+  "total_chapters": 100,
+  "chapters": [
+    {
+      "chapter_id": "95236a76-8b47-4e02-b7b7-6a0239fae93e",
+      "chapter_number": 1,
+      "label": "Chapter 1",
+      "folder": "cp1",
+      "label_image": "",
+      "total_pages": 38
+    },
+    {
+      "chapter_id": "4b7f0766-c4be-44dd-a596-21be5cbaaaf1",
+      "chapter_number": 2,
+      "label": "Chapter 2",
+      "folder": "cp2",
+      "label_image": "",
+      "total_pages": 32
+    },
+    {
+      "chapter_id": "f80c71d9-c270-46c7-94da-4fda5bf9f1d9",
+      "chapter_number": 3,
+      "label": "Chapter 3",
+      "folder": "cp3",
+      "label_image": "",
+      "total_pages": 35
+    },
+    {
+      "chapter_id": "f15043cf-d0e1-46eb-8b01-5168f50a4912",
+      "chapter_number": 4,
+      "label": "Chapter 4",
+      "folder": "cp4",
+      "label_image": "",
+      "total_pages": 24
+    },
+    {
+      "chapter_id": "fbb6737f-2103-4bef-9018-5dd860af9222",
+      "chapter_number": 5,
+      "label": "Chapter 5",
+      "folder": "cp5",
+      "label_image": "",
+      "total_pages": 26
+    },
+    {
+      "chapter_id": "73a80d9f-7c4c-404f-8a14-4f329dab205c",
+      "chapter_number": 6,
+      "label": "Chapter 6",
+      "folder": "cp6",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "cef3ca85-28aa-45ba-b146-e1bbedda294b",
+      "chapter_number": 7,
+      "label": "Chapter 7",
+      "folder": "cp7",
+      "label_image": "",
+      "total_pages": 27
+    },
+    {
+      "chapter_id": "e5d4a2cc-dd74-42cb-8949-1956ae21b953",
+      "chapter_number": 8,
+      "label": "Chapter 8",
+      "folder": "cp8",
+      "label_image": "",
+      "total_pages": 30
+    },
+    {
+      "chapter_id": "becb5983-d4b2-459d-a940-1f3bdd306e60",
+      "chapter_number": 9,
+      "label": "Chapter 9",
+      "folder": "cp9",
+      "label_image": "",
+      "total_pages": 45
+    },
+    {
+      "chapter_id": "ca649b0a-bef9-4a4e-99cc-1a97a1b1dcce",
+      "chapter_number": 10,
+      "label": "Chapter 10",
+      "folder": "cp10",
+      "label_image": "",
+      "total_pages": 18
+    }
+  ]
+}
